@@ -1,0 +1,22 @@
+{
+  "schema": "native-compile-interruption-v1",
+  "seed": 973802,
+  "arm": "StrictRefresh",
+  "request_id": "research-00007-tactics",
+  "role": "tactics",
+  "request_observation_tick": 19565,
+  "http_status": 200,
+  "receipt_id_sha256": "6d82d37219b9b5e8a326bcfa40366bfc6066baa318c1385c0625d9ff82350300",
+  "normalized_response_sha256": "1fe9b8fc85f806ae9c3e643299db77a6724f8d03d9254c1689d5c397ed57adea",
+  "returned_program_utf8_sha256": "54183569e5cae2bf84da322d38650c9875ba96105057bb4a99e9becc15f0cac1",
+  "native_report_sha256": "b87a18e662a52fdae2c1bc43a623b55a7d90292102d792afe2f263730465715c",
+  "error_type": "SyntaxError",
+  "reported_error": "'break' outside loop (<task-program-54183569e5ca>, line 19)",
+  "engine_last_observed_tick": 19850,
+  "native_game_complete": false,
+  "receipt_count": 7,
+  "controller_result_count": 6,
+  "received_without_controller_result": [
+    "research-00007-tactics"
+  ]
+}

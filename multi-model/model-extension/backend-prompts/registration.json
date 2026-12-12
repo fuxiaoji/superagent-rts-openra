@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    892101,
+    892102,
+    892103,
+    892104,
+    892105,
+    892106,
+    892107,
+    892108,
+    892109,
+    892110,
+    892111,
+    892112,
+    892113,
+    892114,
+    892115,
+    892116,
+    892117,
+    892118,
+    892119,
+    892120,
+    892121,
+    892122,
+    892123,
+    892124
+  ],
+  "units": "48 role prompts on 24 seeds from the original held-out answer bank",
+  "models": [
+    "deepseek-flash",
+    "glm-5.3-flash",
+    "minimax-m3.1-flash"
+  ],
+  "rule": "Secondary extension after seeing the two-provider results. Win is the correct compiled catalog label. Compare all fixed prompts and use seed-paired sign tests with Holm correction over the three contrasts. No additional native play for this extension.",
+  "max_tokens": 512,
+  "cash_reserve_cny": 0.43,
+  "max_charge_cny": 0.4226190000000001
+}

@@ -1,0 +1,35 @@
+{
+  "suite": "natural-unlock-minimax",
+  "acquired_cases": 16,
+  "by_arm": {
+    "StrictWait": {
+      "acquired_cases": 8,
+      "rejected": 20,
+      "fresh_observed": 18,
+      "accepted": 10,
+      "changed_current_returns": 2
+    },
+    "StrictRefresh": {
+      "acquired_cases": 8,
+      "rejected": 9,
+      "fresh_observed": 9,
+      "accepted": 9
+    }
+  },
+  "details": [
+    {
+      "game": "973802-StrictWait",
+      "id": "research-00008-logistics",
+      "receipt": "0758b769b430f99afbd21fd5fc62dbae",
+      "fields": {},
+      "directive": "Maintain 6 harvesters and 3 refineries with 100 reserve; sustain advanced Soviet armor and rocket stocks, raising 3tnk toward 24 and v2rl toward 6 while completing the queued rocket. Preserve the campaign stock floors for e1, e3, and artillery."
+    },
+    {
+      "game": "973805-StrictWait",
+      "id": "research-00022-logistics",
+      "receipt": "07596e72f5384129be50bdf635170bc5",
+      "fields": {},
+      "directive": "Maintain 8 harvesters and 4 refineries with 100 reserve, advanced tech, and replenishment stocks for e1, e3, 3tnk, v2rl, and ftrk. Keep the damaged refinery and power infrastructure covered while continuing production."
+    }
+  ]
+}

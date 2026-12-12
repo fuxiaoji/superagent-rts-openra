@@ -1,0 +1,39 @@
+{
+  "seed": 880302,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "0006b574f6dc07ee0ca5ee2d9a7a0be15a510e6228d141e690b082e76065e324",
+  "request_sha256": "6f88291908b2e45e2b9a9e1a8d607960c67a4375b9d151527bb26e158b94b9c4",
+  "started_utc": "2026-11-27T11:26:42.402855+00:00",
+  "reply": {
+    "id": "07589bf315d63e47310f29c79f075088",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 11546,
+      "total_characters": 0,
+      "prompt_tokens": 10810,
+      "completion_tokens": 736,
+      "completion_tokens_details": {
+        "reasoning_tokens": 170
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 10809
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"dffa88b84b43\",\"observation_tick\":11100,\"role\":\"logistics\",\"task_version\":11,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    eco = state.get(\\\"economy\\\", {})\\n    bal = eco.get(\\\"cash\\\", 0) + eco.get(\\\"ore\\\", 0)\\n    harv = eco.get(\\\"harvester_count\\\", 0)\\n    buildings = state.get(\\\"buildings\\\", [])\\n    procs = len([b for b in buildings if b.get(\\\"type\\\") == \\\"proc\\\"])\\n    metrics = state.get(\\\"metrics\\\", {})\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    wake = False\\n    if metrics.get(\\\"base_hp_drop\\\", 0) > 0 or metrics.get(\\\"harvester_loss\\\", 0) > 0:\\n        wake = True\\n    if harv < 6 or procs < 3 or metrics.get(\\\"threat_pressure\\\", 0) > 0.35:\\n        wake = True\\n    if bal > 2500 and harv >= 6 and procs >= 3:\\n        plan[\\\"reserve\\\"] = 0\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries are already present, with 1166 spendable ore and a damaged refinery. Keep the campaign stock floors and 100 reserve, prioritize repairs and continued production, and retain advanced tech. The current enemy contact is a localized threat near the forward force, so request logistics reassessment if threat pressure rises or losses occur.\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:49.567977+00:00",
+  "elapsed_s": 7.172
+}

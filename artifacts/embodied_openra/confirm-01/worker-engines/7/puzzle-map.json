@@ -1,0 +1,155 @@
+{
+  "map_path": "artifacts/embodied_openra/confirm-01/worker-engines/7/support/maps/ra/{DEV_VERSION}/civilian-checkpoints.oramap",
+  "map_name": "civilian-checkpoints.oramap",
+  "map_uid": null,
+  "map_sha256": "a3e48ea5de71559b23092a72b0c5ebcd03abb7e06bf56f8de5260ce6d919490b",
+  "source_root": "artifacts/red_alert/g0/20261111-native/source",
+  "engine_dir": "artifacts/red_alert/g0/20261111-native/source/OpenRA",
+  "engine_bin": "artifacts/red_alert/g0/20261111-native/bin-v7",
+  "support_dir": "artifacts/embodied_openra/confirm-01/worker-engines/7/support",
+  "runtime_check": {
+    "passed": true,
+    "engine_commit": "9b271c1a5562a07deeb1c3f81d9a556cd563a676",
+    "lock_path": "configs/red_alert/engine.repair-v7.lock.json",
+    "lock_sha256": "bd99dceccc5a22cfe7a94bcb4ba69b128bf248cba457bcf1f28ae8e95cd2e434",
+    "checked_files": [
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.dll",
+        "sha256": "476705de7b50fa655dd8f932494782afb696d4b2d4355179672f7a20b7192e6c"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.Game.dll",
+        "sha256": "9545c29bd303ae668d719f3364d49a75568793be88046300b2688d83af430b7b"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.Mods.Cnc.dll",
+        "sha256": "436df7423fdf99875bafcfcbc88b1d39eb4591e7a3f993afd52be677c329f8d2"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.Mods.Common.dll",
+        "sha256": "ae693f38a94527008b85de67bba4fd17b271f3941301ff4c6f83102557c68879"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.Platforms.Null.dll",
+        "sha256": "aa5d17f47284107be8b79d0779b5fd4b96a0ebf0cdbc12310ddd928e4fb2e1c5"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Game/Server/Server.cs",
+        "sha256": "f049141e815334c11adcc717b4be7bae98aca63b5d1bec0df68761b3842685b3"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Game/Traits/TraitsInterfaces.cs",
+        "sha256": "bc832be42b11f8623009b2b2af29bc3ae1280b0c82589fda208b92380ea741de"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Game/World.cs",
+        "sha256": "d2d2464bc4b2da1899259d88f15b76d9cc535597d1c75ad346527d497a98239c"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Mods.Cnc/Traits/Disguise.cs",
+        "sha256": "53761e1391a37b8cfdfeccfcdb6049e36fe97a47e98ee2b2597d20dfbb928c6b"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs",
+        "sha256": "d40803bcbfac215727cfb0ac57ef8f99619173b6a0778a8f73c3c911f6c0c6b9"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs",
+        "sha256": "5fbd9fbb49e1fe82e0f5bd1c6c0ea0b66edbbef85bc9175e69a8316124b90c2b"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Platforms.Null/NullPlatform.cs",
+        "sha256": "d1ddf6fba8fb5abd776568546f93914b0bbbfee95cfde5da26a8bd66a112ef14"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/mods/ra/rules/rl-bot.yaml",
+        "sha256": "1b04a3956194508e0ca8501ecdd45a61fee65cbd3feefbc5076c2551b9708c60"
+      },
+      {
+        "path": "artifacts/red_alert/g0/20261111-native/source/OpenRA/OpenRA.Mods.Common/Traits/Player/ActionHandler.cs",
+        "sha256": "fcbc59c60eed38a368a4d5c598dc59dadae4904ac972a2089a3ac9e930e4804f"
+      }
+    ]
+  },
+  "launch_args": [
+    "Launch.Map=civilian-checkpoints.oramap",
+    "Launch.Bots=Multi1:rl-agent"
+  ],
+  "roles": {
+    "A": {
+      "actor_type": "c2",
+      "spawn": [
+        8,
+        8
+      ],
+      "checkpoints": {
+        "amber_circle": [
+          5,
+          5
+        ],
+        "amber_square": [
+          8,
+          5
+        ],
+        "azure_circle": [
+          11,
+          5
+        ],
+        "azure_square": [
+          5,
+          11
+        ],
+        "jade_circle": [
+          8,
+          11
+        ],
+        "jade_square": [
+          11,
+          11
+        ]
+      }
+    },
+    "B": {
+      "actor_type": "c3",
+      "spawn": [
+        24,
+        8
+      ],
+      "checkpoints": {
+        "amber_circle": [
+          21,
+          5
+        ],
+        "amber_square": [
+          24,
+          5
+        ],
+        "azure_circle": [
+          27,
+          5
+        ],
+        "azure_square": [
+          21,
+          11
+        ],
+        "jade_circle": [
+          24,
+          11
+        ],
+        "jade_square": [
+          27,
+          11
+        ]
+      }
+    }
+  },
+  "dimensions": [
+    34,
+    20
+  ],
+  "only_actor_types": [
+    "c2",
+    "c3"
+  ],
+  "owner": "Multi1"
+}

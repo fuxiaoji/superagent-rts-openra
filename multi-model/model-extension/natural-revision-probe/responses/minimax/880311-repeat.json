@@ -1,0 +1,39 @@
+{
+  "seed": 880311,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "d4a1950e89011e85a80af7aed7d8909e9265bf7c93020625139ffadbd5b77a8d",
+  "request_sha256": "0d11aaa1d8951b953d9f7bdf5a2325dd38858723fa42012093c06b5c28981dbf",
+  "started_utc": "2026-11-27T11:28:48.639052+00:00",
+  "reply": {
+    "id": "07589c7101272a99cf2095c7bc146e2b",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12420,
+      "total_characters": 0,
+      "prompt_tokens": 11436,
+      "completion_tokens": 984,
+      "completion_tokens_details": {
+        "reasoning_tokens": 432
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"e6bba4b4ca07\",\"observation_tick\":15655,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":8,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    plan[\\\"harvester_target\\\"] = 8\\n    plan[\\\"refinery_target\\\"] = 4\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    m = state.get(\\\"metrics\\\", {})\\n    economy = state.get(\\\"economy\\\", {})\\n    wake = False\\n    power_margin = economy.get(\\\"power_provided\\\", 0) - economy.get(\\\"power_drained\\\", 0)\\n    if power_margin <= 50:\\n        wake = True\\n    if m.get(\\\"base_hp_drop\\\", 0) > 0 or m.get(\\\"harvester_loss\\\", 0) > 0:\\n        wake = True\\n    if m.get(\\\"visible_enemy_count\\\", 0) > 0:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\", {})\\n    if isinstance(te, dict):\\n        for task in te.values():\\n            if task.get(\\\"stalled\\\"):\\n                wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": bool(wake)}\",\"valid_for_seconds\":120,\"reason\":\"The base has 6 harvesters and 3 refineries, 3498 spendable ore, advanced structures including fix and radar, and 3 tanks plus 16 infantry. Request 8 harvesters and 4 refineries for covered expansion while retaining a small reserve and persistent unit floors. Power is nearly saturated, so wake logistics to add power before expanding production. The current assault is assembling but not stalled.\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:57.649838+00:00",
+  "elapsed_s": 9.0
+}

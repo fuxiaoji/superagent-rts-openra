@@ -1,0 +1,62 @@
+{
+  "all": {
+    "seeds": 2,
+    "available": 4,
+    "reserve": 3,
+    "rollout": 4,
+    "paired_win": 1,
+    "paired_loss": 0,
+    "delta95_per_template": [
+      0,
+      1
+    ],
+    "calls": {
+      "reserve": 3,
+      "rollout": 3
+    },
+    "compute_p95_ms": {
+      "reserve": 0.06748999949195422,
+      "rollout": 0.2497650020814035
+    }
+  },
+  "cross-role": {
+    "seeds": 1,
+    "available": 2,
+    "reserve": 2,
+    "rollout": 2,
+    "paired_win": 0,
+    "paired_loss": 0,
+    "delta95_per_template": [
+      0,
+      0
+    ],
+    "calls": {
+      "reserve": 1,
+      "rollout": 1
+    },
+    "compute_p95_ms": {
+      "reserve": 0.06907999922987074,
+      "rollout": 0.14276000147219747
+    }
+  },
+  "separate": {
+    "seeds": 1,
+    "available": 2,
+    "reserve": 1,
+    "rollout": 2,
+    "paired_win": 1,
+    "paired_loss": 0,
+    "delta95_per_template": [
+      1,
+      1
+    ],
+    "calls": {
+      "reserve": 2,
+      "rollout": 2
+    },
+    "compute_p95_ms": {
+      "reserve": 0.058719998924061656,
+      "rollout": 0.25566000113030896
+    }
+  }
+}

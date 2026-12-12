@@ -1,0 +1,39 @@
+{
+  "seed": 880302,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "9d7f1432d56b0ffac1d45134960f6336066fffb0c84c2979ae3c1cde8c171b6f",
+  "request_sha256": "217b7859fd7bc41fd457f2d8dac6de9c4324b5d41366e66aa73380e6ffbf7072",
+  "started_utc": "2026-11-27T11:26:23.338043+00:00",
+  "reply": {
+    "id": "07589be0c091ae67b65a9ba290b774be",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 11705,
+      "total_characters": 0,
+      "prompt_tokens": 10802,
+      "completion_tokens": 903,
+      "completion_tokens_details": {
+        "reasoning_tokens": 291
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"dffa88b84b43\",\"observation_tick\":11100,\"role\":\"logistics\",\"task_version\":11,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Maintain six harvesters, three refineries, 100 reserve, advanced tech, and campaign stock floors. The base has a damaged refinery and nearby enemy combat, while one 1tnk and e3 queue are already paid/producing. Continue parallel growth and request review if threat or production stalls.\",\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    eco = state.get(\\\"economy\\\", {})\\n    metrics = state.get(\\\"metrics\\\", {})\\n    units = state.get(\\\"units\\\", [])\\n    buildings = state.get(\\\"buildings\\\", [])\\n    balance = eco.get(\\\"cash\\\", 0) + eco.get(\\\"ore\\\", 0)\\n    harv = eco.get(\\\"harvester_count\\\", 0)\\n    procs = len([b for b in buildings if b.get(\\\"type\\\") == \\\"proc\\\"])\\n    damaged = any(b.get(\\\"type\\\") == \\\"proc\\\" and b.get(\\\"hp_percent\\\", 1.0) < 0.7 for b in buildings)\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100 if balance < 2200 else 0\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\":18,\\\"e3\\\":12,\\\"1tnk\\\":2,\\\"2tnk\\\":18,\\\"3tnk\\\":18,\\\"arty\\\":5,\\\"v2rl\\\":5,\\\"ftrk\\\":2}\\n    wake = False\\n    if metrics.get(\\\"harvester_loss\\\", 0) > 0:\\n        wake = True\\n    if metrics.get(\\\"base_hp_drop\\\", 0) > 0 or damaged:\\n        wake = True\\n    if metrics.get(\\\"threat_pressure\\\", 0) > 0.4:\\n        wake = True\\n    if harv < 6 or procs < 3:\\n        wake = True\\n    if metrics.get(\\\"idle_combat_ratio\\\", 0) > 0.35:\\n        wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:30.829449+00:00",
+  "elapsed_s": 7.5
+}

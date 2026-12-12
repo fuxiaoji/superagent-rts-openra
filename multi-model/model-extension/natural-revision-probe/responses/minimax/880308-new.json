@@ -1,0 +1,39 @@
+{
+  "seed": 880308,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00038-logistics",
+  "messages_sha256": "928279418970055f653460e1a29933b0530c82a03c63c675feeccf4a5a3c1206",
+  "request_sha256": "30b41f7fe55517937a202754bad0e4be6874c571a6d963cdf994849774770448",
+  "started_utc": "2026-11-27T11:27:48.589161+00:00",
+  "reply": {
+    "id": "07589c35c57accdaddf09efee5afa57f",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14825,
+      "total_characters": 0,
+      "prompt_tokens": 14211,
+      "completion_tokens": 614,
+      "completion_tokens_details": {
+        "reasoning_tokens": 130
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00038-logistics\",\"episode_id\":\"6a29b70db7b3\",\"observation_tick\":13360,\"role\":\"logistics\",\"task_version\":13,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    m = state.get(\\\"metrics\\\", {})\\n    wake = False\\n    if m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\", {})\\n    for tid in (\\\"main-assault\\\", \\\"scout-alpha\\\"):\\n        info = te.get(tid, {})\\n        if info.get(\\\"stalled\\\") and info.get(\\\"blocked_readiness\\\") is None:\\n            wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"wake\":false,\"valid_for_seconds\":120,\"reason\":\"Maintain the campaign economy at 6 harvesters, 3 refineries, 100 reserve, advanced tech, and faction-filtered stock floors. Current queues already build the advanced power plant and heavy tank; preserve these queues and reinvest the 4580 spendable balance into covered mobile forces. No harvester loss or base HP drop requires an immediate logistics wake.\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:56.513079+00:00",
+  "elapsed_s": 7.922
+}

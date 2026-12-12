@@ -1,0 +1,63 @@
+{
+  "all": {
+    "templates": 32,
+    "wins": 7,
+    "losses": 1,
+    "ties": 24,
+    "mean_delta": 0.1875,
+    "delta_distribution": {
+      "-1": 1,
+      "0": 24,
+      "1": 7
+    },
+    "paired_bootstrap_95": [
+      0.03125,
+      0.34375
+    ],
+    "two_sided_exact_sign_p": 0.0703125,
+    "team_holds": 111,
+    "local_holds": 105,
+    "team_calls": 62,
+    "local_calls": 62
+  },
+  "transfer-opportunity": {
+    "templates": 16,
+    "wins": 7,
+    "losses": 0,
+    "ties": 9,
+    "mean_delta": 0.4375,
+    "delta_distribution": {
+      "0": 9,
+      "1": 7
+    },
+    "paired_bootstrap_95": [
+      0.1875,
+      0.6875
+    ],
+    "two_sided_exact_sign_p": 0.015625,
+    "team_holds": 58,
+    "local_holds": 51,
+    "team_calls": 31,
+    "local_calls": 31
+  },
+  "separate": {
+    "templates": 16,
+    "wins": 0,
+    "losses": 1,
+    "ties": 15,
+    "mean_delta": -0.0625,
+    "delta_distribution": {
+      "-1": 1,
+      "0": 15
+    },
+    "paired_bootstrap_95": [
+      -0.1875,
+      0
+    ],
+    "two_sided_exact_sign_p": 1.0,
+    "team_holds": 53,
+    "local_holds": 54,
+    "team_calls": 31,
+    "local_calls": 31
+  }
+}

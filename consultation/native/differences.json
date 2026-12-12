@@ -1,0 +1,482 @@
+[
+  {
+    "seed": 81801,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81802,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81805,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81808,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81810,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81811,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81812,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "delta": 1,
+    "revised": 1
+  },
+  {
+    "seed": 81815,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81818,
+    "family": "cross-role",
+    "paths": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81820,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81822,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81823,
+    "family": "separate",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81826,
+    "family": "separate",
+    "paths": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "delta": 1,
+    "revised": 1
+  },
+  {
+    "seed": 81833,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81836,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "delta": 1,
+    "revised": 1
+  },
+  {
+    "seed": 81837,
+    "family": "separate",
+    "paths": [
+      [
+        0
+      ],
+      []
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81841,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81842,
+    "family": "separate",
+    "paths": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81845,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81846,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": -1,
+    "revised": 0
+  },
+  {
+    "seed": 81848,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81850,
+    "family": "separate",
+    "paths": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81852,
+    "family": "cross-role",
+    "paths": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81854,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "delta": -1,
+    "revised": 0
+  },
+  {
+    "seed": 81855,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81860,
+    "family": "cross-role",
+    "paths": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81862,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81869,
+    "family": "separate",
+    "paths": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81873,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81877,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 0
+  },
+  {
+    "seed": 81879,
+    "family": "cross-role",
+    "paths": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        3
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  },
+  {
+    "seed": 81889,
+    "family": "cross-role",
+    "paths": [
+      [
+        0
+      ],
+      [
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "study": "natural-unlock-minimax",
+  "purpose": "External validity in uninterrupted stock OpenRA games, with no actors, bank balances, opponent state, or midgame events injected.",
+  "map": "crossfire.oramap",
+  "opponent": "rush",
+  "cases": [
+    {
+      "seed": 973801,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973802,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973803,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973804,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973805,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973806,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973807,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973808,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    }
+  ],
+  "arms": [
+    "StrictWait",
+    "StrictRefresh"
+  ],
+  "model": "MiniMax-M3.1-Flash",
+  "model_config": {
+    "temperature": 1,
+    "reasoning_effort": "low",
+    "max_output_tokens": 8192,
+    "workers": 3,
+    "shared_call_ceiling_after_unlock": 60
+  },
+  "native_ticks_per_second": 25,
+  "max_native_ticks_from_start": 75000,
+  "max_wall_seconds_safeguard": 3180,
+  "design_note": "Distinct from the reconstructed mature starts. Fixed order of seed pairs and balanced within-pair launch order set before games. Native continuous stock start; retain every seed irrespective of unlock, crosses, calls or outcome. Same ordinary resident V9 before observed native economic permission, no LLM calls before unlock. All three real roles become eligible upon unlock. Their initial requests establish a common admission rule for first plans; later strict validation refuses old downstream returns in both arms. The refresh arm may reconsult once per role and current version after rejection; wait follows ordinary wakes. Record realized gate behavior from logs. Pairing matches scenario and seed, not a claim of identical latent native state. No outcome-dependent replacement. Native game ends or reaches study horizon with standing programs still executing after call exhaustion. Technical failures after engine play remain assigned and are separated from natural outcomes. Setup retries only if no usable native observation and logged.",
+  "primary": "Native win by horizon per assigned start, count wins, losses, administrative cap, technical missing per arm; paired win difference, discordant seeds and exact paired sign test; a genuine cap is a nonwin, record both bounds for technically unobserved win indicators.",
+  "secondary": "Per assigned start count accepted logistics returns changing an established, effective economic target after native unlock. Report paired changes in these counts, economic production orders and observable new objects attributable at the source-evidence level, with ambiguous chains separate; stronger physical endpoint requires expansion beyond the binding old target. Measure native assets as descriptive, no invented terminal zero. Record exposed starts, fresh-reply latency, distinct receipts, calls and tokens. Analyze opportunity denominators descriptively; no pooling with reconstructed starts as if exchangeable.",
+  "stopping": "All 16 assigned native starts. No outcome-dependent replacement; a confirmed native winner is an endpoint even when the last legal asset sample precedes the terminal tick.",
+  "created_utc": "2026-11-27T13:09:50.155481+00:00",
+  "wire_model": "MiniMax-M3.1-Flash",
+  "provider": "minimax-official-coding",
+  "base_port": 48840,
+  "service": "Direct MiniMax mainland official Coding Plan credential only, shared four HTTP slots for the two MiniMax studies, wait time counts within native play. No cash or provider change. Responses without paid-cost fields have unknown per-call amounts.",
+  "sampling": "First eight seeds of the fixed stock Crossfire roster selected in numerical order. This is a separate replication under another model after the GLM monthly quota interruption, without selecting on any finished natural-cohort game. Analyze the model separately.",
+  "gate": "After genuine native econ unlock wait 125 ticks for observation, first requests only to +750 ticks. First role requests receive ordinary checks thereafter as well. Strict gates after +750. All effective logistics decisions count in the descriptive total; gate-active and ordinary-stage decisions are tabulated separately.",
+  "runner_sha256": "b6b8f8b3a291a89527f750e66567979aeee0f5a4bb3f43886bdd6a4e9ac084c0",
+  "native_parent_sha256": "01bf7b584385b05ad88c54de2b6250093795c2a8b8da61b36b4c9c4c8c174de9",
+  "previous_protocol_sha256": "211fef6799f48c372b4f0bb6ed04c26646d9793be7a0516de23be8a005ce4da6"
+}

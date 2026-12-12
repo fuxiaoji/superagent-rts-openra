@@ -1,0 +1,39 @@
+{
+  "seed": 880304,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00056-logistics",
+  "messages_sha256": "af266d61ec5fad4835b0a154dc83f809c691dec5a3270329b37adc6055a13b47",
+  "request_sha256": "ba48ddbc49ee0328c2412c603c41f1bb230df9eff23118bc701a20831912f164",
+  "started_utc": "2026-11-27T11:26:49.576430+00:00",
+  "reply": {
+    "id": "07589bfad9bc4a3b2de50ce6d50d6521",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 13256,
+      "total_characters": 0,
+      "prompt_tokens": 12531,
+      "completion_tokens": 725,
+      "completion_tokens_details": {
+        "reasoning_tokens": 298
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 186
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00056-logistics\",\"episode_id\":\"55a7de4f70a5\",\"observation_tick\":20095,\"role\":\"logistics\",\"task_version\":19,\"plan\":{\"harvester_target\":7,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Allied base is stable with 6 harvesters and 3 refineries, advanced technology, fix, radar, and combat production already queued. Expand to a covered fourth refinery and one additional harvester while preserving the campaign stock floors and a modest reserve; keep the stable main assault and reconnaissance tasks untouched. Visible enemy infantry and damaged tanks justify maintaining the current production priority and avoiding unnecessary reserve depletion.\",\"python_program\":\"def decide(state):\\n    plan = state.get('economy_plan', {}).copy()\\n    plan['harvester_target'] = 7\\n    plan['refinery_target'] = 4\\n    plan['reserve'] = 100\\n    plan['tech_level'] = 'advanced'\\n    plan['unit_targets'] = {'e1': 18, 'e3': 12, '1tnk': 2, '2tnk': 18, '3tnk': 18, 'arty': 5, 'v2rl': 5, 'ftrk': 2}\\n    m = state.get('metrics', {})\\n    wake = m.get('harvester_loss', 0) > 0 or m.get('base_hp_drop', 0) > 0\\n    for t in (state.get('task_execution') or {}).values():\\n        if t.get('stalled'):\\n            wake = True\\n            break\\n    return {'plan': plan, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:57.554249+00:00",
+  "elapsed_s": 7.985
+}

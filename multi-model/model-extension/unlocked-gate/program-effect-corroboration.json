@@ -1,0 +1,5 @@
+{
+  "frozen_utc": "2026-11-27T13:29:07Z",
+  "status": "Additional validation after observing that the first 16 GLM games had ten source-interval receipts and none had a matching same-tick control sample. The candidate action and attributed program counts, classification and thresholds remain fixed.",
+  "check": "For each program receipt, take the FIRST later sampled enabled logistics program in this game, only before the next program-output normalization, accepted logistics result, or logistics source replacement/disable. Report whether that sample has the identical installed request ID, SHA and complete requested plan with a positive successful-call count. Preserve the time difference in ticks. No search past a first mismatching sample. This corroborates continued matching output; it does not convert a later sample into a same-tick observation or change the original source tier."
+}

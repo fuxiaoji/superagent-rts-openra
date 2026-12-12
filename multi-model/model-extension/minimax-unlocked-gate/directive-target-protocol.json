@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-11-28T02:46:51.664922+00:00",
+  "status": "Exploratory descriptive audit added during collection after inspection of seed 938402 and three additional mature-start replies. It is not a preregistered primary endpoint.",
+  "studies": [
+    "minimax-unlocked-gate",
+    "natural-unlock-minimax"
+  ],
+  "population": "For every acquired assigned start, take the first observed same-role request at or after each gated logistics rejection that had at least its rejection-time strategy version. Deduplicate a reply within game across preceding rejections. Report opportunities, fresh requests and accepted replies, then read all accepted first-current replies changing a normalized numeric logistics plan in the policy-active stage. Verify inbox strategy version is current at acceptance.",
+  "measure": "For each changed harvester or refinery field, extract only an unambiguous literal number in a keep/hold/maintain/preserve/target clause. Exclude conditional, bounds, range and approximate clauses detected by the frozen grammar. Retain unclassified fields and replies that changed only other plan fields. Compare before and after against the extracted number, keep full directive and exact normalized values for human inspection. These observations describe textual agreement and physical decisions, not global plan optimality, general language understanding or causal policy value.",
+  "source": "Real role input and provider receipt, accepted V9 normalization versus installed target, linked model request ID and version. Outcomes and wins are not inputs to classification. No new inference or external charge.",
+  "scorer_sha256": "29436c89a380f45ea7b85cebec26d166cce16d697a1901e116905e8429ee2cfd",
+  "already_in_initial_scoring": {
+    "minimax-unlocked-gate": {
+      "acquired": 25,
+      "changed_request_ids": [
+        [
+          "938402-StrictRefresh",
+          "research-00029-logistics"
+        ],
+        [
+          "938403-StrictWait",
+          "research-00011-logistics"
+        ],
+        [
+          "938411-StrictWait",
+          "research-00010-logistics"
+        ],
+        [
+          "938411-StrictRefresh",
+          "research-00007-logistics"
+        ]
+      ]
+    },
+    "natural-unlock-minimax": {
+      "acquired": 11,
+      "changed_request_ids": [
+        [
+          "973802-StrictWait",
+          "research-00008-logistics"
+        ],
+        [
+          "973805-StrictWait",
+          "research-00022-logistics"
+        ]
+      ]
+    }
+  }
+}

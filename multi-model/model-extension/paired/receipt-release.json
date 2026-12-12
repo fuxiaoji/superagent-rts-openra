@@ -1,0 +1,108 @@
+{
+  "rule": "After the first reservation pass closes, reprice closed token receipts at official cache and time-window rates with a 120s boundary guard. Unreceipted API calls retain their full conservative reservation. Fund further complete games in the original shuffled order only if their 2 CNY reservations fit inside the authorized cumulative cap. No change to per-game controls.",
+  "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+  "cap_cny": 36.33,
+  "started": [
+    880316,
+    880302,
+    880320,
+    880310,
+    880307,
+    880308,
+    880304,
+    880324,
+    880306,
+    880314,
+    880319,
+    880318,
+    880322
+  ],
+  "technical_repeat_rule": "Amendment before the receipt pass: fund exact repeats of interrupted open-loop DeepSeek starts first, in initial registration order, if a 2 CNY reservation fits. All primary outcomes stay in their original denominator. Matching incomplete request logs retain the full 2 CNY per-game reserve when any dispatched request is unaccounted for.",
+  "funded_repeats": [
+    880309,
+    880321,
+    880323,
+    880312
+  ],
+  "budget_amendment": {
+    "local_time": "2026-11-23T14:51:54+0800",
+    "previous_cap_cny": 20,
+    "new_total_cap_cny": 35,
+    "reason": "Operator authorized a cumulative limit of 35 CNY to prioritize all 24 shared seeds. The seed order, per-game reservation, model configuration and comparison endpoints remain as registered.",
+    "primary_seeds_already_reserved": 11,
+    "repeat_seeds_already_reserved": [
+      880309,
+      880321,
+      880323,
+      880312
+    ]
+  },
+  "parallel_games": 8,
+  "host_admission_note": {
+    "time": "2026-11-23T15:22:28+0800",
+    "rule": "During the Go subscription outage, reserve available local slots for DeepSeek starts in the same predetermined order. Global host limit remains eight live games; each unclosed DeepSeek game retains its full 2 CNY reservation."
+  },
+  "superseded_tariff_plan": {
+    "timing": {
+      "registered_at": "2026-11-23T16:12:11+0800",
+      "start_epoch": 1795428180.0,
+      "rule": "If the remaining cash cannot simultaneously cover both final 2 CNY reservations, defer their admission to the off-peak window to maximize same-setting seed coverage. Admit both earlier if both reservations fit. Keep existing rounds running and retain the original order."
+    },
+    "guard": {
+      "registered_at": "2026-11-23T16:54:37+0800",
+      "seeds": [
+        880318,
+        880322
+      ],
+      "start_epoch": 1795428180.0,
+      "last_dispatch_epoch": 1795481400.0,
+      "cash_bound_cny": 1,
+      "peak_equivalent_cap_cny": 2,
+      "accounted_before_final_cny": 32.32498,
+      "rule": "Admit both final registered seeds during the half-price window. The provider enforces the dispatch interval and retains the identical uncached peak-equivalent 2 CNY guard, the 60-request ceiling and all model settings. Every outstanding or failed call remains charged to the peak-equivalent guard. A 110-second service timeout fits within the ten-minute buffer before peak time. Each game can consequently incur at most 1 CNY in this window."
+    },
+    "superseded_at": "2026-11-23T16:59:54+0800",
+    "reason": "Operator added 10 CNY and requested immediate launch. Neither game had started with a time guard."
+  },
+  "immediate_final_admission": {
+    "time": "2026-11-23T16:59:54+0800",
+    "seeds": [
+      880318,
+      880322
+    ],
+    "closed_cny_upper": 32.32498,
+    "per_game_reservation_cny": 2,
+    "working_cap_cny": 36.33,
+    "prior_authorized_cap_cny": 35,
+    "additional_deposit_cny": 10
+  },
+  "receipt_upper_cny": 35.40125847999999,
+  "prompt_bank_upper_cny": 0.009239000000000002,
+  "repeat_receipt_upper_cny": 4.74901896,
+  "all_seeds": [
+    880301,
+    880303,
+    880305,
+    880309,
+    880311,
+    880313,
+    880315,
+    880317,
+    880321,
+    880323,
+    880312,
+    880316,
+    880302,
+    880320,
+    880310,
+    880307,
+    880308,
+    880304,
+    880324,
+    880306,
+    880314,
+    880319,
+    880318,
+    880322
+  ]
+}

@@ -1,0 +1,511 @@
+{
+  "n_cases": 24,
+  "opportunities_per_case": 6,
+  "scheduled_sessions": 192,
+  "missing_sessions": [],
+  "methods": {
+    "H": {
+      "score": 0.5,
+      "correct": 72,
+      "opportunities": 144,
+      "perfect": 0,
+      "perfect_rate": 0.0,
+      "exact_installs": 72,
+      "calls_attempted": 0,
+      "actual_calls": 0,
+      "cost_upper": 0,
+      "cache_hits": 0,
+      "cross_tab_hits": 0,
+      "cache_store_origins": {},
+      "cache_hit_origins": {},
+      "dispositions": {},
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 6.992847222222222,
+      "mean_success_elapsed_s": 3.3762222222222222,
+      "family": {
+        "burst": 0.5,
+        "late": 0.5
+      },
+      "phase": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "ci": [
+        0.5,
+        0.5
+      ],
+      "perfect_ci": [
+        0.0,
+        0.0
+      ],
+      "tps_min": 24.99298442542461,
+      "tps_max": 25.0
+    },
+    "P": {
+      "score": 0.7708333333333334,
+      "correct": 111,
+      "opportunities": 144,
+      "perfect": 4,
+      "perfect_rate": 0.16666666666666666,
+      "exact_installs": 111,
+      "calls_attempted": 96,
+      "actual_calls": 96,
+      "cost_upper": 0.11203800000000007,
+      "cache_hits": 0,
+      "cross_tab_hits": 0,
+      "cache_store_origins": {},
+      "cache_hit_origins": {},
+      "dispositions": {
+        "superseded": 53,
+        "installed": 43
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 5.963013888888889,
+      "mean_success_elapsed_s": 4.684972972972973,
+      "family": {
+        "burst": 0.7361111111111112,
+        "late": 0.8055555555555555
+      },
+      "phase": [
+        0.9583333333333334,
+        0.7708333333333334,
+        0.5833333333333334
+      ],
+      "ci": [
+        0.7152777777777777,
+        0.826388888888889
+      ],
+      "perfect_ci": [
+        0.041666666666666664,
+        0.3333333333333333
+      ],
+      "tps_min": 25.0,
+      "tps_max": 25.0
+    },
+    "E": {
+      "score": 0.5138888888888888,
+      "correct": 74,
+      "opportunities": 144,
+      "perfect": 0,
+      "perfect_rate": 0.0,
+      "exact_installs": 74,
+      "calls_attempted": 96,
+      "actual_calls": 96,
+      "cost_upper": 0.10531000000000001,
+      "cache_hits": 0,
+      "cross_tab_hits": 0,
+      "cache_store_origins": {},
+      "cache_hit_origins": {},
+      "dispositions": {
+        "superseded": 71,
+        "installed": 25
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 6.966590277777778,
+      "mean_success_elapsed_s": 3.4814999999999996,
+      "family": {
+        "burst": 0.5,
+        "late": 0.5277777777777778
+      },
+      "phase": [
+        0.5416666666666666,
+        0.5,
+        0.5
+      ],
+      "ci": [
+        0.5,
+        0.5347222222222222
+      ],
+      "perfect_ci": [
+        0.0,
+        0.0
+      ],
+      "tps_min": 25.0,
+      "tps_max": 25.0
+    },
+    "S": {
+      "score": 0.826388888888889,
+      "correct": 119,
+      "opportunities": 144,
+      "perfect": 11,
+      "perfect_rate": 0.4583333333333333,
+      "exact_installs": 119,
+      "calls_attempted": 92,
+      "actual_calls": 92,
+      "cost_upper": 0.107104,
+      "cache_hits": 0,
+      "cross_tab_hits": 0,
+      "cache_store_origins": {},
+      "cache_hit_origins": {},
+      "dispositions": {
+        "installed": 48,
+        "superseded": 44
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 5.699194444444444,
+      "mean_success_elapsed_s": 4.701756302521008,
+      "family": {
+        "burst": 0.7916666666666669,
+        "late": 0.861111111111111
+      },
+      "phase": [
+        0.9583333333333334,
+        0.8541666666666666,
+        0.6666666666666666
+      ],
+      "ci": [
+        0.75,
+        0.8958333333333334
+      ],
+      "perfect_ci": [
+        0.25,
+        0.6666666666666666
+      ],
+      "tps_min": 24.993422783478287,
+      "tps_max": 25.0
+    },
+    "Shared": {
+      "score": 1.0,
+      "correct": 144,
+      "opportunities": 144,
+      "perfect": 24,
+      "perfect_rate": 1.0,
+      "exact_installs": 144,
+      "calls_attempted": 77,
+      "actual_calls": 77,
+      "cost_upper": 0.08917200000000003,
+      "cache_hits": 95,
+      "cross_tab_hits": 50,
+      "cache_store_origins": {
+        "installed": 37,
+        "superseded": 35
+      },
+      "cache_hit_origins": {
+        "installed": 12,
+        "superseded": 83
+      },
+      "dispositions": {
+        "installed": 37,
+        "superseded": 38,
+        "already_installed": 2
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 4.714541666666666,
+      "mean_success_elapsed_s": 4.714541666666666,
+      "family": {
+        "burst": 1.0,
+        "late": 1.0
+      },
+      "phase": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "perfect_ci": [
+        1.0,
+        1.0
+      ],
+      "tps_min": 25.0,
+      "tps_max": 25.00658067912583
+    },
+    "Local": {
+      "score": 0.9583333333333334,
+      "correct": 138,
+      "opportunities": 144,
+      "perfect": 19,
+      "perfect_rate": 0.7916666666666666,
+      "exact_installs": 138,
+      "calls_attempted": 87,
+      "actual_calls": 87,
+      "cost_upper": 0.10125400000000002,
+      "cache_hits": 53,
+      "cross_tab_hits": 0,
+      "cache_store_origins": {
+        "installed": 45,
+        "superseded": 42
+      },
+      "cache_hit_origins": {
+        "superseded": 45,
+        "installed": 8
+      },
+      "dispositions": {
+        "installed": 45,
+        "superseded": 42
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 4.985520833333334,
+      "mean_success_elapsed_s": 4.754876811594203,
+      "family": {
+        "burst": 0.9722222222222223,
+        "late": 0.9444444444444445
+      },
+      "phase": [
+        0.9791666666666666,
+        1.0,
+        0.8958333333333334
+      ],
+      "ci": [
+        0.923611111111111,
+        0.9861111111111112
+      ],
+      "perfect_ci": [
+        0.625,
+        0.9583333333333334
+      ],
+      "tps_min": 24.99298442542461,
+      "tps_max": 25.0
+    },
+    "Installed": {
+      "score": 0.8194444444444443,
+      "correct": 118,
+      "opportunities": 144,
+      "perfect": 11,
+      "perfect_rate": 0.4583333333333333,
+      "exact_installs": 118,
+      "calls_attempted": 92,
+      "actual_calls": 92,
+      "cost_upper": 0.10683400000000001,
+      "cache_hits": 17,
+      "cross_tab_hits": 11,
+      "cache_store_origins": {
+        "installed": 46
+      },
+      "cache_hit_origins": {
+        "installed": 17
+      },
+      "dispositions": {
+        "installed": 46,
+        "superseded": 46
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 5.702805555555556,
+      "mean_success_elapsed_s": 4.671661016949153,
+      "family": {
+        "burst": 0.7916666666666669,
+        "late": 0.8472222222222222
+      },
+      "phase": [
+        0.9375,
+        0.8541666666666666,
+        0.6666666666666666
+      ],
+      "ci": [
+        0.7430555555555555,
+        0.888888888888889
+      ],
+      "perfect_ci": [
+        0.25,
+        0.6666666666666666
+      ],
+      "tps_min": 24.993422783478287,
+      "tps_max": 25.00658067912583
+    },
+    "Serial": {
+      "score": 1.0,
+      "correct": 144,
+      "opportunities": 144,
+      "perfect": 24,
+      "perfect_rate": 1.0,
+      "exact_installs": 144,
+      "calls_attempted": 72,
+      "actual_calls": 72,
+      "cost_upper": 0.08385000000000002,
+      "cache_hits": 91,
+      "cross_tab_hits": 50,
+      "cache_store_origins": {
+        "installed": 39,
+        "superseded": 33
+      },
+      "cache_hit_origins": {
+        "installed": 14,
+        "superseded": 77
+      },
+      "dispositions": {
+        "installed": 39,
+        "superseded": 33
+      },
+      "failures": {},
+      "completed_sessions": 24,
+      "restricted_mean_elapsed_s": 4.674263888888889,
+      "mean_success_elapsed_s": 4.674263888888889,
+      "family": {
+        "burst": 1.0,
+        "late": 1.0
+      },
+      "phase": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "perfect_ci": [
+        1.0,
+        1.0
+      ],
+      "tps_min": 25.0,
+      "tps_max": 25.00658067912583
+    }
+  },
+  "paired_shared": {
+    "H": {
+      "delta": 0.5,
+      "ci": [
+        0.5,
+        0.5
+      ],
+      "p": 9.99990000099999e-06,
+      "test": "mc_sign_flip_100000",
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "joint_success_delta": 1.0,
+      "joint_success_ci": [
+        1.0,
+        1.0
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.5,
+      "p_holm": 6.999930000699993e-05
+    },
+    "P": {
+      "delta": 0.22916666666666666,
+      "ci": [
+        0.17361111111111108,
+        0.2847222222222222
+      ],
+      "p": 9.99990000099999e-06,
+      "test": "mc_sign_flip_100000",
+      "wins": 20,
+      "ties": 4,
+      "losses": 0,
+      "joint_success_delta": 0.8333333333333334,
+      "joint_success_ci": [
+        0.6666666666666666,
+        0.9583333333333334
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.22916666666666666,
+      "p_holm": 6.999930000699993e-05
+    },
+    "E": {
+      "delta": 0.48611111111111116,
+      "ci": [
+        0.46527777777777785,
+        0.5
+      ],
+      "p": 9.99990000099999e-06,
+      "test": "mc_sign_flip_100000",
+      "wins": 24,
+      "ties": 0,
+      "losses": 0,
+      "joint_success_delta": 1.0,
+      "joint_success_ci": [
+        1.0,
+        1.0
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.48611111111111116,
+      "p_holm": 6.999930000699993e-05
+    },
+    "S": {
+      "delta": 0.17361111111111108,
+      "ci": [
+        0.10416666666666667,
+        0.25
+      ],
+      "p": 0.0003199968000319997,
+      "test": "mc_sign_flip_100000",
+      "wins": 13,
+      "ties": 11,
+      "losses": 0,
+      "joint_success_delta": 0.5416666666666666,
+      "joint_success_ci": [
+        0.3333333333333333,
+        0.75
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.17361111111111108,
+      "p_holm": 0.0012399876001239988
+    },
+    "Local": {
+      "delta": 0.041666666666666664,
+      "ci": [
+        0.013888888888888886,
+        0.07638888888888888
+      ],
+      "p": 0.06119938800611994,
+      "test": "mc_sign_flip_100000",
+      "wins": 5,
+      "ties": 19,
+      "losses": 0,
+      "joint_success_delta": 0.20833333333333334,
+      "joint_success_ci": [
+        0.041666666666666664,
+        0.375
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.041666666666666664,
+      "p_holm": 0.12239877601223988
+    },
+    "Installed": {
+      "delta": 0.18055555555555558,
+      "ci": [
+        0.10416666666666667,
+        0.2569444444444445
+      ],
+      "p": 0.0003099969000309997,
+      "test": "mc_sign_flip_100000",
+      "wins": 13,
+      "ties": 11,
+      "losses": 0,
+      "joint_success_delta": 0.5416666666666666,
+      "joint_success_ci": [
+        0.3333333333333333,
+        0.75
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.18055555555555558,
+      "p_holm": 0.0012399876001239988
+    },
+    "Serial": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "p": 1.0,
+      "test": "mc_sign_flip_100000",
+      "wins": 0,
+      "ties": 24,
+      "losses": 0,
+      "joint_success_delta": 0.0,
+      "joint_success_ci": [
+        0.0,
+        0.0
+      ],
+      "complete_case_n": 24,
+      "complete_case_delta": 0.0,
+      "p_holm": 1.0
+    }
+  },
+  "calls": 612,
+  "cost_upper": 0.7055620000000002,
+  "denominator": "all registered cases; unobserved arrivals count as not achieved; failures and missing sessions separately retained",
+  "time_metric": "restricted elapsed time from final release to first actual observed arrival, otherwise full available interval",
+  "complete_case_sensitivity": "pairwise complete sessions with no recorded failure; descriptive comparison"
+}

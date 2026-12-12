@@ -1,0 +1,39 @@
+{
+  "seed": 880310,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00026-logistics",
+  "messages_sha256": "8857fb32a0e66bf4501916458d8568f3ffb9f839a1ff1ce1eadac71fd786f5f7",
+  "request_sha256": "1226d7bb3f6c9a4cacbd7ae35045c6a5abf5010e14bb34c110a5ad86229564e1",
+  "started_utc": "2026-11-27T11:28:44.444674+00:00",
+  "reply": {
+    "id": "07589c6dee0bb66a5d1f0f5d5227255c",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 11396,
+      "total_characters": 0,
+      "prompt_tokens": 10248,
+      "completion_tokens": 1148,
+      "completion_tokens_details": {
+        "reasoning_tokens": 505
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 10240
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00026-logistics\",\"episode_id\":\"92c5e5cb1914\",\"observation_tick\":8860,\"role\":\"logistics\",\"task_version\":9,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Allied base has 6 harvesters and 3 refineries, with power sufficient and a repair facility under construction. Preserve the campaign stock floors, advanced technology, and 100 reserve while queues build tanks and infantry. No enemy is currently visible, but the damaged barracks merits continued defense and repair support.\",\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\") or {}\\n    targets = dict(plan.get(\\\"unit_targets\\\") or {})\\n    floors = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    for key, value in floors.items():\\n        if targets.get(key, 0) < value:\\n            targets[key] = value\\n    p = {\\\"harvester_target\\\": max(6, min(8, plan.get(\\\"harvester_target\\\", 6))), \\\"refinery_target\\\": max(3, min(4, plan.get(\\\"refinery_target\\\", 3))), \\\"reserve\\\": min(100, max(0, plan.get(\\\"reserve\\\", 100))), \\\"unit_targets\\\": targets, \\\"tech_level\\\": \\\"advanced\\\"}\\n    eco = state.get(\\\"economy\\\") or {}\\n    if eco.get(\\\"harvester_count\\\", 0) < p[\\\"harvester_target\\\"]:\\n        p[\\\"reserve\\\"] = 100\\n    metrics = state.get(\\\"metrics\\\") or {}\\n    wake = metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0\\n    enemies = state.get(\\\"visible_enemies\\\") or []\\n    buildings = state.get(\\\"buildings\\\") or []\\n    if enemies and buildings:\\n        for enemy in enemies[:20]:\\n            ex = enemy.get(\\\"cell_x\\\", 0)\\n            ey = enemy.get(\\\"cell_y\\\", 0)\\n            for building in buildings:\\n                if abs(ex - building.get(\\\"cell_x\\\", 0)) <= 8 and abs(ey - building.get(\\\"cell_y\\\", 0)) <= 8:\\n                    wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:54.830489+00:00",
+  "elapsed_s": 10.391
+}

@@ -1,0 +1,17 @@
+{
+  "suite": "unlocked-gate",
+  "evidence_sha256": "f98d1f16b8a36ea6cd77ec7f4849b6bd99eb42b91443ef737a9023dac1581259",
+  "counts": {
+    "assigned_games": 48,
+    "trace_games": 17,
+    "explicit_re_requests_after_active_block": 3,
+    "returned_re_requests": 3,
+    "accepted_unlocked_re_requests": 2,
+    "changed_regular_plans": 0,
+    "changed_plans_with_old_cap_satisfied_order": 0,
+    "qualifying_native_orders": 0,
+    "orders_with_queue_entry": 0,
+    "orders_with_queue_exit_new_actor": 0
+  },
+  "traces": []
+}

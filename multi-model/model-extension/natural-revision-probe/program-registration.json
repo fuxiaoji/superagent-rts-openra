@@ -1,0 +1,292 @@
+{
+  "registered_utc": "2026-11-27T11:42:08.343079+00:00",
+  "parent_sha256": "1986bfd2abd54934490eeb40c4aa6fc2195786c6d81868c4fc8b51fec00e6ec2",
+  "cases": [
+    {
+      "seed": 880301,
+      "arm": "periodic",
+      "dispatch_tick": 15580,
+      "episode_id": "3822adf50728",
+      "receipts": {
+        "old": {
+          "receipt": "07589be03e7bd28ac9a88db1c03c824e",
+          "response_sha256": "b162c44a66f4283cf63f8ec0517c4b3665be75878947f28444da71f8e368d0b9",
+          "program_sha256": "7c1ad1a0a0bb5efdcadb19ceb2af48a621ba3374253d5542970af4ea984a83f6"
+        },
+        "new": {
+          "receipt": "07589be963c2e43d639af743b6270147",
+          "response_sha256": "716b813fa32eb540b2b8b574151d6c4d96bad89a1c7db96cc6e15948821ef98b",
+          "program_sha256": "eedca064e2ab12c8081a09c1512d8f1822d8d79ca08b9a074ecd11b4dd355e00"
+        },
+        "repeat": {
+          "receipt": "07589bf033a8cfe0171a7eb0c56d583a",
+          "response_sha256": "4450b982b7a4e28dc830146a14dd5a6fd4f081fd0e91e6c9877d18d93f2f1fd2",
+          "program_sha256": "d606a84b4ba9f1c5b31fcb903e61b353b522f9028af8391696059eff36534bc2"
+        }
+      }
+    },
+    {
+      "seed": 880302,
+      "arm": "periodic",
+      "dispatch_tick": 11100,
+      "episode_id": "dffa88b84b43",
+      "receipts": {
+        "old": {
+          "receipt": "07589be74a6ca0d60b35c6f0f3ca1bd6",
+          "response_sha256": "7ce1884da833c503223b37c38f3b9e7831e8ebe36294b46fcc1de8f3456b3df2",
+          "program_sha256": "7a9decaada69cc135c1d608eca5865802a1fc2449fcdbd19e11b9edf43d61829"
+        },
+        "new": {
+          "receipt": "07589be0c091ae67b65a9ba290b774be",
+          "response_sha256": "851270fffe1a30486fab8484321884f6222c3783f90fb68af6eb32b7c7c87de5",
+          "program_sha256": "c3b673b329750ab3af3cc8bb0f8ec090c566e50ca48dcfdfa4f602173fe2db84"
+        },
+        "repeat": {
+          "receipt": "07589bf315d63e47310f29c79f075088",
+          "response_sha256": "a62f2b97e2ce4297b2ccb8f0d0cf9734a488f919cc99604e177b72da81ea521e",
+          "program_sha256": "7eafb2bbe7d42b3953f537e9e9fc6461561b5db1acbd04a87468faf93706e5b8"
+        }
+      }
+    },
+    {
+      "seed": 880303,
+      "arm": "periodic",
+      "dispatch_tick": 13385,
+      "episode_id": "461c4caf3b34",
+      "receipts": {
+        "old": {
+          "receipt": "07589c109645ae12c320bfdd88688aeb",
+          "response_sha256": "0cb1500f5cc8b96d5c31451c65c1a422955726daed03eea56e6656dfcc0b646e",
+          "program_sha256": "aecdf8171801550b1f2c2d1c4ea64b628243953badbd2e4354b480e342c093c5"
+        },
+        "new": {
+          "receipt": "07589bf74ece4bc9f18b1cfa545a743c",
+          "response_sha256": "0e7b80815d98441138d1b7d524846a364d37c728187a5525cd5175f942876723",
+          "program_sha256": "4756743037136ac2f9897208f5be7747d74a11add92aa1d3be8bca77b86d8833"
+        },
+        "repeat": {
+          "receipt": "07589c0880006d162aa7d1baba454f06",
+          "response_sha256": "9a93d82fd433d73a3643d1f95b755e83b3ede5f10fad8bdd81ab8a584cc4ea5f",
+          "program_sha256": "3b0478e22c9a9eb84380b5f4647fa5788b84451b9ca6ffbd543c8d2620da8ef3"
+        }
+      }
+    },
+    {
+      "seed": 880304,
+      "arm": "periodic",
+      "dispatch_tick": 20095,
+      "episode_id": "55a7de4f70a5",
+      "receipts": {
+        "old": {
+          "receipt": "07589c099a58acbe7f4b14adc31f1c6d",
+          "response_sha256": "e25a3601c6f68479af17a74d6763ba86a5697ab821543da0de073bff1dfb52a8",
+          "program_sha256": "77829aea8b1c1268db20e8ca61e97077d54ea224a2d5b0942b118a036ad56f1d"
+        },
+        "new": {
+          "receipt": "07589c03d66282afd5962dd2ccdc1887",
+          "response_sha256": "0232a8fb4a08e84b01e328a8b8f830b3c4c3b749eb527be97015c761b7de889c",
+          "program_sha256": "1e6824762d824b509a18f4fa0597472a8f04508326cf965a755948231d505d5a"
+        },
+        "repeat": {
+          "receipt": "07589bfad9bc4a3b2de50ce6d50d6521",
+          "response_sha256": "57b3397d5ec0fccf2161d9a25741735f547a9f944ebad9c56b9dd5528cfb434f",
+          "program_sha256": "3cbfda778c08fe9f9d15e434ea6f2ea6bf6d2437d297a004aec5fa0798744827"
+        }
+      }
+    },
+    {
+      "seed": 880305,
+      "arm": "periodic",
+      "dispatch_tick": 2210,
+      "episode_id": "11eec2eea0b0",
+      "receipts": {
+        "old": {
+          "receipt": "07589c1f7a2ce666fe00f7086ccaf70d",
+          "response_sha256": "3e008d75963d8bc6945a6cf54e4097839fba7156736a51050f344451f5ac964d",
+          "program_sha256": "5854fd76c1a87554673ba40fc91dd937f388b06bad87021b42eb369466a9e1fb"
+        },
+        "new": {
+          "receipt": "07589c133bef735336aa1ab77d39b344",
+          "response_sha256": "f751abd0412f20704f4f75534f793fc9fb8017ece3fb49ae533fbeac2903200b",
+          "program_sha256": "8cb9e6b373e892bdecc8d72d0f8c3f552285e8744a70fc9d3f499bf94b4c4d5a"
+        },
+        "repeat": {
+          "receipt": "07589c190714dd12e1c836871517165e",
+          "response_sha256": "a4b3882513bfd1461f9260793bae676a3a6467a171ca9e1cc5eac47cdf9746eb",
+          "program_sha256": "d39d44b004fc55232859272b882e9fc01216e71ad4fd3485fc6f2820a1d267a3"
+        }
+      }
+    },
+    {
+      "seed": 880306,
+      "arm": "periodic",
+      "dispatch_tick": 11090,
+      "episode_id": "08b50480e9d1",
+      "receipts": {
+        "old": {
+          "receipt": "07589c17d63e243ab529bca50d6d00d4",
+          "response_sha256": "4ffa26609c6792ecd34d7428aea27b3bde2fa6c651f9b778ceebff0cacdcf185",
+          "program_sha256": "4a9b020cf2f5f9fc54818e21a22aed19c2c8b6689d5dc4d9eacb30b9ce1320ba"
+        },
+        "new": {
+          "receipt": "07589c2f75fb60dfe27d34106490d90e",
+          "response_sha256": "5797136b02572d29a1c5736b388ab32203a944c20cd0fad9d9df7d8bfc6efed4",
+          "program_sha256": "115db8a2b0611de87dd971e5bffb7366138a54485195f90040ebcb5c7536e550"
+        },
+        "repeat": {
+          "receipt": "07589c25000dcd201939d5dd5c86e595",
+          "response_sha256": "e97829e292de86d5a72e1aab3c6497f47bc51d0e398d84413153fe096b0869c4",
+          "program_sha256": "9a994ec01d0ef93416b4e2e00c51691e13765696ec18af08633b2718ac389889"
+        }
+      }
+    },
+    {
+      "seed": 880307,
+      "arm": "periodic",
+      "dispatch_tick": 15615,
+      "episode_id": "95a48e1adab3",
+      "receipts": {
+        "old": {
+          "receipt": "07589c27c088b27cccb10040383983cb",
+          "response_sha256": "c56808915424bc147bcb36a30af486e6ada28d21d945d322c24ce9a3869c8dcb",
+          "program_sha256": "000683509d79affbea69310ed341d665237bd55bc1b0ef161b02036ebce7b3af"
+        },
+        "new": {
+          "receipt": "07589c47dfc991fb22a4797694ff3023",
+          "response_sha256": "89f0b5c4c39de4546e352bad5daa77ae0cf25f4173a60f1be9ff913e36be5d25",
+          "program_sha256": "c86c32024e534d7bddb92f07cdea90d763dfe2d92ffe326f64d833825c9349d7"
+        },
+        "repeat": {
+          "receipt": "07589c596817c1bc21eb730326c1c89c",
+          "response_sha256": "f9e00c6e575b27073b818594b15ef7dec25cd5a68a7667f75b96715c5cd0a97c",
+          "program_sha256": "f2258017e3d107d599dcfb892f885ef75733694ca30305dc0b571d0373f18bf1"
+        }
+      }
+    },
+    {
+      "seed": 880308,
+      "arm": "periodic",
+      "dispatch_tick": 13360,
+      "episode_id": "6a29b70db7b3",
+      "receipts": {
+        "old": {
+          "receipt": "07589c3fc35a7ce9764b1a2d06d1b3cb",
+          "response_sha256": "0936d4a919b4f58cc1ae7d5de6580e7346b2b15195032ab8df1478317aa00cdf",
+          "program_sha256": "78b80d8e15c0fe22b98e2f4741ed38f3654228a2020eab0438860a3a91f0b203"
+        },
+        "new": {
+          "receipt": "07589c35c57accdaddf09efee5afa57f",
+          "response_sha256": "85db2523e203af7817396753b8de7b0c8ffbd0d1a01b2c4730061a34203cd3df",
+          "program_sha256": "f279cdc54b4ca94b78b976af9308c396c593462dc4e6071379fba18b7591c7e2"
+        },
+        "repeat": {
+          "receipt": "07589c470e433cefbf94764d57e36a29",
+          "response_sha256": "8cd6b4b91910f5cb091a05da61ab143e35fff3310fa9b6589895836df49f59fe",
+          "program_sha256": "e76542bf047e575fe03e3fe7b9c3887a8c93971c16ecfeab3e4c88241c1d0f04"
+        }
+      }
+    },
+    {
+      "seed": 880309,
+      "arm": "periodic",
+      "dispatch_tick": 2230,
+      "episode_id": "d59bc44bd13b",
+      "receipts": {
+        "old": {
+          "receipt": "07589c584b49a38e74b7bf4617d6dc2b",
+          "response_sha256": "4b720c355abc6ffd61a3e6eff305d9eedd0908c1d5c6d35dccf037527d701e1a",
+          "program_sha256": "b14a363754ab8256746050b7cd537ccf16662460edc6e6ea23e69ce79a1333a8"
+        },
+        "new": {
+          "receipt": "07589c5eb20984051bb9f119f5e54a74",
+          "response_sha256": "097b3518a2b5e577d75743b44814528c5cebfe5e87cda4465e23e9ac86c8271d",
+          "program_sha256": "99f300e1a5b1d3e0d8fb0bdccec296771be037fa76f948adc49db21b8cdfffbb"
+        },
+        "repeat": {
+          "receipt": "07589c4f99726829c9cea3ec96f7fac6",
+          "response_sha256": "57adda131ce207d5a4ef4f2fcf9a22e008f2e377174d36a2da402835b87e816f",
+          "program_sha256": "257e7dcc1b5045dd547037aa6a9c058d617794ea7788dd144805361509ffdd4d"
+        }
+      }
+    },
+    {
+      "seed": 880310,
+      "arm": "periodic",
+      "dispatch_tick": 8860,
+      "episode_id": "92c5e5cb1914",
+      "receipts": {
+        "old": {
+          "receipt": "07589c6dee0bb66a5d1f0f5d5227255c",
+          "response_sha256": "1528bdc5c1fba8717f5a5767074510552ffc7ffcb827b933d3d2b4ed1377a64f",
+          "program_sha256": "cdd599f25a9e0b1a5f62555bc612ad7f95a16b01b28822045e37e09a4fe340e3"
+        },
+        "new": {
+          "receipt": "07589c7783831d3d0c489e8afc978c62",
+          "response_sha256": "e466dc937012fbf139a940e2ab69cb83a5da52105a55edcff39f15358ec4e822",
+          "program_sha256": "9049626381e4acf7f8df09abfec157d2657fedcf4d79fcfb4d3315cfd7db2cf0"
+        },
+        "repeat": {
+          "receipt": "07589c67d31594ba8eae518fa793722f",
+          "response_sha256": "f86d13c42717a0b3dcd0e62fdaaeadfc00aedf674a887a61d90de6d234116e74",
+          "program_sha256": "ea94e051dad53b6f83f38c2bc78f8d38503425c5841e5a5dad9c619da66fbc5f"
+        }
+      }
+    },
+    {
+      "seed": 880311,
+      "arm": "periodic",
+      "dispatch_tick": 15655,
+      "episode_id": "e6bba4b4ca07",
+      "receipts": {
+        "old": {
+          "receipt": "07589c9acd3f4c9d7dbb0c67a20303d5",
+          "response_sha256": "9e4ed657fde18dc29696bcafd150637df1ee268f3b3a0b8b19aee23c8f2a500e",
+          "program_sha256": "7ec549deb556c8c33df987108f67cd8774cb2cf58e6f2f25759eb616b3ed49f8"
+        },
+        "new": {
+          "receipt": "07589c7aa4625a5f4324138449fe1994",
+          "response_sha256": "2f29affb305472a1458dce9e5f262dde4fa07898240b06687888350aa89a1d67",
+          "program_sha256": "0c415bd0367abf513beb36dcee7636b2b1109a34878ac7e8794f48b66fa2dae4"
+        },
+        "repeat": {
+          "receipt": "07589c7101272a99cf2095c7bc146e2b",
+          "response_sha256": "5b9a7d2ba2281478bfc67ff340914690a581f42cc78a4fad927ccb5551452fea",
+          "program_sha256": "32711090a7c4a8940c6d351ca6b82046015ce458d6efa2bfe0e197e68aa2d79e"
+        }
+      }
+    },
+    {
+      "seed": 880312,
+      "arm": "program",
+      "dispatch_tick": 11890,
+      "episode_id": "3187bb6de25f",
+      "receipts": {
+        "old": {
+          "receipt": "07589c7e488cedad74763a9c447ac4a7",
+          "response_sha256": "aa540ccb832fbd8bfcf252df330dd891be2ea3643adc5d319d9f2483139f8ef9",
+          "program_sha256": "5fa78085d44224f72faabac31260c24c27dd96b1c1f8483f90c16239a2c04623"
+        },
+        "new": {
+          "receipt": "07589c9353132b6b9dfce7bd3d79893d",
+          "response_sha256": "dfad49cc428498aa850f7c9d0b15dac7d08235e925da9d86d0aa7c07c8f78697",
+          "program_sha256": "6215b977bbf8e1c66b207d05f0efb06a170cb272043c4575552fd2c4a672f6b9"
+        },
+        "repeat": {
+          "receipt": "07589c87a3ab0921f429e624e2046971",
+          "response_sha256": "e3e0ff62c91738379a830b9c60384b4e41c6022a0dee3b838a4536a7f18767db",
+          "program_sha256": "db315b0d8154da47d58604a2e241b603f8ea2942011cfdc8309946bede292b7c"
+        }
+      }
+    }
+  ],
+  "offsets": [
+    0,
+    250,
+    1000,
+    3000
+  ],
+  "status": "Post hoc to the frozen regular-plan experiment. Protocol fixed before inspecting any program behavior or AST comparison. No additional model queries.",
+  "snapshots": "At dispatch join the frozen old recipient request with its exact same-tick full sanitized observation. For offsets +250,+1000,+3000 use the earliest sampled control_state at or after dispatch+offset paired with its exact tick, time and episode legal observation; retain unavailable offsets. Align every arm on the same historical sender, economy plan, other programs, and observation at each time. Snapshot-only retrospective inputs; later inputs track the historical trajectory, never a trajectory generated by the probe. Rebuild inputs using the pinned V5-to-V9 program_state methods. Refuse truncated dispatch historical-intelligence data or unmatched joins.",
+  "runtime": "Use only the unmodified native TaskProgram AST whitelist, size and iteration limits, constrained builtins, copied plain JSON and no engine handles. Independent fresh evaluation per program and historical state, without carryover of model outputs, disable state, or side effects. Native five-key economy validator and native campaign normalization apply at each observed unlock state. A missing wake field defaults to false per native rules. Record compilation, execution, schema success, normalized effective plan and wake REQUEST. Actual wake dispatch also needs the game scheduling gate and cooldown; none is simulated.",
+  "statistics": "Unit is the seed. Primary point difference means either exactly one program succeeds or both succeed and normalized economy targets or requested wake differ. Both failures are tied; record their stages. For each seed count changed shared points for old/new and old/old-repeat and compare the two counts with an exact two-sided sign test excluding tied seeds. Report point counts with descriptive denominators, seed counts, component disagreements on success, proposals, effective plans, wakes and normalized AST (Python ast.dump without source locations, retaining names and constants). For pairs with both valid, report changed effective-coordinate counts from the 12 original fields. An absent/zero unit stock is equivalent. AST differences do not establish behavior on unseen states. No policies installed, no actionable commands issued and no observations advanced."
+}

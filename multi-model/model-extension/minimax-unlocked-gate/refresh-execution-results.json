@@ -1,0 +1,493 @@
+{
+  "suite": "minimax-unlocked-gate",
+  "evidence_sha256": "9a759ed1817f2a2c1395ba83eb87e766f9446d600fe70397d1374e88668832c7",
+  "counts": {
+    "assigned_games": 48,
+    "trace_games": 48,
+    "explicit_re_requests_after_active_block": 41,
+    "returned_re_requests": 41,
+    "accepted_unlocked_re_requests": 38,
+    "changed_regular_plans": 4,
+    "changed_plans_with_old_cap_satisfied_order": 4,
+    "qualifying_native_orders": 6,
+    "orders_with_queue_entry": 6,
+    "orders_with_queue_exit_new_actor": 5
+  },
+  "traces": [
+    {
+      "seed": 938402,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00025-logistics",
+      "revised_request": "research-00029-logistics",
+      "version_before": 3,
+      "version_at_block": 4,
+      "prior_objective": "pressure",
+      "new_objective": "defend",
+      "rejection_tick": 10250,
+      "redispatch_tick": 10250,
+      "accepted_tick": 10695,
+      "old_effective": 7,
+      "new_effective": 8,
+      "item": "harv",
+      "stock_at_order": 7,
+      "order_tick": 10695,
+      "queue_entered": 10705,
+      "last_queue_observations": [
+        {
+          "tick": 11315,
+          "progress": 0.991919219493866
+        },
+        {
+          "tick": 11320,
+          "progress": 0.9959595799446106
+        },
+        {
+          "tick": 11325,
+          "progress": 1.0
+        }
+      ],
+      "queue_disappeared": 11330,
+      "queue_exit_new_actor": {
+        "tick": 11330,
+        "ids": [
+          586
+        ]
+      },
+      "refinery_ids_constant_over_observations": true,
+      "refinery_ids": [
+        216,
+        218,
+        220,
+        355
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 15054,
+        "terminal": {
+          "tick": 15054,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "06e9994a94dfd55c9901d60493d0cca219542499e13f68851ec835b6ad925ae9",
+          "legal-observations.jsonl.gz": "655969aad4b1d519eb3ed6172f5cb35d4932d6f9a829694a4ba5b26046b889f6",
+          "manifest.json": "c7e412d30dee7f6d2ca10bfe22d645474c8b9f8898e676d2e4aca0a610a75ccc",
+          "model-calls.jsonl": "db9b5c5c096e5ff53a3c7612c690aaabd1a8b02206574e44fe5d826368bdf356",
+          "report.json": "1bc89eee47682e693c4bfd629971b025eac57dbf34bbc045dabb7e39aa6cb5a8"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 17300,
+        "terminal": {
+          "result": "lose",
+          "tick": 17300,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "6f325d657688efb9855cd11b8165ad99a2136c389268fd3b799120dfc8881aa1",
+          "legal-observations.jsonl.gz": "f20d27ac9764002aa552af14fb5fccfe4d69113be373dfcf5c8a261c0da2ff0a",
+          "manifest.json": "3ab6c57920be01015a2f0895bd8cd1cdfd68f1f5ed38af4c1577362c034af46f",
+          "model-calls.jsonl": "3329d3640e895f7e6528dae73c2d3ea2ec9ae4bb51bf068935b08efbcec4a8f9",
+          "report.json": "820e617d88ea1d1f66d70a7245efd7d92b4535051553d0b71aeedc7ffb909df6"
+        }
+      }
+    },
+    {
+      "seed": 938411,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00005-logistics",
+      "revised_request": "research-00007-logistics",
+      "version_before": 1,
+      "version_at_block": 2,
+      "prior_objective": "pressure",
+      "new_objective": "pressure",
+      "rejection_tick": 3345,
+      "redispatch_tick": 3345,
+      "accepted_tick": 4045,
+      "old_effective": 3,
+      "new_effective": 4,
+      "item": "proc",
+      "stock_at_order": 3,
+      "order_tick": 4045,
+      "queue_entered": 4055,
+      "last_queue_observations": [
+        {
+          "tick": 4890,
+          "progress": 0.9988095164299011
+        },
+        {
+          "tick": 4895,
+          "progress": 1.0
+        },
+        {
+          "tick": 4900,
+          "progress": 1.0
+        }
+      ],
+      "queue_disappeared": 4905,
+      "queue_exit_new_actor": {
+        "tick": 4905,
+        "ids": [
+          362
+        ]
+      },
+      "refinery_ids_constant_over_observations": false,
+      "refinery_ids": [
+        159,
+        161,
+        163
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 10020,
+        "terminal": {
+          "result": "lose",
+          "tick": 10020,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "723d3213a228a382774c776c02d3db0c7510abb7320b97907ccf687a9aa73058",
+          "legal-observations.jsonl.gz": "a8174d7054083bd3ab7dd82efe47b91a039f888b29f57ae38c1f2957d278b2ca",
+          "manifest.json": "3648f4649aa94cc4be36beaa9fe780cd9e5422b5317e367fbb79d72a3dc454d5",
+          "model-calls.jsonl": "448316352148d38d2676b1d256bbcfb120ac1938b1426cb0b9b71156e13f33f8",
+          "report.json": "6e891abaf1cc3fbbe16e59f29afefb60da22b8c5220fc9ab048d6896b06803fa"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 19015,
+        "terminal": {
+          "result": "lose",
+          "tick": 19015,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "fb8bbfc985026517e2b75efac4401f136dfd80e03a8f1c3a809ae34a90d855a6",
+          "legal-observations.jsonl.gz": "1fb4e02a85cf933910d68263814fb5a53aefd306101dc8cc65086eaf59dfcdd6",
+          "manifest.json": "829c11ebaa256d94699c5c9bb34f484f91974707f988219b3cc3a7466394531d",
+          "model-calls.jsonl": "793ffe43b25bf4b5be404f4674288af0b0528e128b925733bbce657760ee4d62",
+          "report.json": "6f5462ca77dd829781b4127aa219d182ff72c77c4b7b8e9c64355097da508ef3"
+        }
+      }
+    },
+    {
+      "seed": 938413,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00005-logistics",
+      "revised_request": "research-00007-logistics",
+      "version_before": 1,
+      "version_at_block": 2,
+      "prior_objective": "pressure",
+      "new_objective": "pressure",
+      "rejection_tick": 3360,
+      "redispatch_tick": 3360,
+      "accepted_tick": 3655,
+      "old_effective": 6,
+      "new_effective": 8,
+      "item": "harv",
+      "stock_at_order": 6,
+      "order_tick": 3660,
+      "queue_entered": 3670,
+      "last_queue_observations": [
+        {
+          "tick": 4150,
+          "progress": 0.9757575988769531
+        },
+        {
+          "tick": 4155,
+          "progress": 0.9858585596084595
+        },
+        {
+          "tick": 4160,
+          "progress": 0.9959595799446106
+        }
+      ],
+      "queue_disappeared": 4165,
+      "queue_exit_new_actor": {
+        "tick": 4165,
+        "ids": [
+          329
+        ]
+      },
+      "refinery_ids_constant_over_observations": true,
+      "refinery_ids": [
+        159,
+        161,
+        163
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 27830,
+        "terminal": {
+          "result": "lose",
+          "tick": 27830,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "c25718ba5b5404e0b905c8e6972b5154e48663a910a1188c5f4d287e1bec51d4",
+          "legal-observations.jsonl.gz": "08b8e31d1e48c70f69b1c182b8df308dfdd6503439e739f84dcc6ad93fad7b37",
+          "manifest.json": "d303b8314c24f5eae40bf214e55c4e44caf48ef0497860fb1e02d67a17a909ba",
+          "model-calls.jsonl": "fe1ab9c4e0285e82dcd99254b1cb607addc8ddcedff6dabf95c58c99661497c5",
+          "report.json": "2aae0ddea2e1dc13bba4f18fcd488bb10fb5eca09eba3ebd2bf5c1bde04f2985"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 22795,
+        "terminal": {
+          "result": "lose",
+          "tick": 22795,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "e03efb4cbfd1d414f53003b636cd2ca96647aff6a1a71371e2697fe48539ac7a",
+          "legal-observations.jsonl.gz": "5b6dbc5c05b221f4b9a1164b74c74ea01b597c016e2e116b15028a05a9f2f3a5",
+          "manifest.json": "5a4cd8d4b4acda56f119f622df8ed276de76022b7ea08bbadf79bcbd00221b73",
+          "model-calls.jsonl": "953f29e8638c150b4c9bae4da3cb8bd28a6dcbc0f4c3d482e46e9cfc1860b5de",
+          "report.json": "6b5709160e2afd0f1783bd8dfb45b3b189a4775b7965698cf788523de5e4fb6e"
+        }
+      }
+    },
+    {
+      "seed": 938413,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00005-logistics",
+      "revised_request": "research-00007-logistics",
+      "version_before": 1,
+      "version_at_block": 2,
+      "prior_objective": "pressure",
+      "new_objective": "pressure",
+      "rejection_tick": 3360,
+      "redispatch_tick": 3360,
+      "accepted_tick": 3655,
+      "old_effective": 3,
+      "new_effective": 4,
+      "item": "proc",
+      "stock_at_order": 3,
+      "order_tick": 3655,
+      "queue_entered": 3665,
+      "last_queue_observations": [
+        {
+          "tick": 4500,
+          "progress": 0.9988095164299011
+        },
+        {
+          "tick": 4505,
+          "progress": 1.0
+        },
+        {
+          "tick": 4510,
+          "progress": 1.0
+        }
+      ],
+      "queue_disappeared": 4515,
+      "queue_exit_new_actor": {
+        "tick": 4515,
+        "ids": [
+          335
+        ]
+      },
+      "refinery_ids_constant_over_observations": false,
+      "refinery_ids": [
+        159,
+        161,
+        163
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 27830,
+        "terminal": {
+          "result": "lose",
+          "tick": 27830,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "c25718ba5b5404e0b905c8e6972b5154e48663a910a1188c5f4d287e1bec51d4",
+          "legal-observations.jsonl.gz": "08b8e31d1e48c70f69b1c182b8df308dfdd6503439e739f84dcc6ad93fad7b37",
+          "manifest.json": "d303b8314c24f5eae40bf214e55c4e44caf48ef0497860fb1e02d67a17a909ba",
+          "model-calls.jsonl": "fe1ab9c4e0285e82dcd99254b1cb607addc8ddcedff6dabf95c58c99661497c5",
+          "report.json": "2aae0ddea2e1dc13bba4f18fcd488bb10fb5eca09eba3ebd2bf5c1bde04f2985"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_lose",
+        "tick": 22795,
+        "terminal": {
+          "result": "lose",
+          "tick": 22795,
+          "winner": "Multi0"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "e03efb4cbfd1d414f53003b636cd2ca96647aff6a1a71371e2697fe48539ac7a",
+          "legal-observations.jsonl.gz": "5b6dbc5c05b221f4b9a1164b74c74ea01b597c016e2e116b15028a05a9f2f3a5",
+          "manifest.json": "5a4cd8d4b4acda56f119f622df8ed276de76022b7ea08bbadf79bcbd00221b73",
+          "model-calls.jsonl": "953f29e8638c150b4c9bae4da3cb8bd28a6dcbc0f4c3d482e46e9cfc1860b5de",
+          "report.json": "6b5709160e2afd0f1783bd8dfb45b3b189a4775b7965698cf788523de5e4fb6e"
+        }
+      }
+    },
+    {
+      "seed": 938422,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00005-logistics",
+      "revised_request": "research-00008-logistics",
+      "version_before": 1,
+      "version_at_block": 2,
+      "prior_objective": "pressure",
+      "new_objective": "pressure",
+      "rejection_tick": 3445,
+      "redispatch_tick": 3445,
+      "accepted_tick": 3600,
+      "old_effective": 18,
+      "new_effective": 24,
+      "item": "e1",
+      "stock_at_order": 18,
+      "order_tick": 3765,
+      "queue_entered": 3775,
+      "last_queue_observations": [
+        {
+          "tick": 3810,
+          "progress": 0.7450979948043823
+        },
+        {
+          "tick": 3815,
+          "progress": 0.843137264251709
+        },
+        {
+          "tick": 3820,
+          "progress": 0.9411764740943909
+        }
+      ],
+      "queue_disappeared": null,
+      "queue_exit_new_actor": null,
+      "refinery_ids_constant_over_observations": true,
+      "refinery_ids": [
+        216,
+        218,
+        220,
+        357
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_win",
+        "tick": 11268,
+        "terminal": {
+          "tick": 11268,
+          "winner": "Multi1"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "452f843ba086f8b4241a51e7a62b01b996af56f50f4a21b5a7505f7056464cba",
+          "legal-observations.jsonl.gz": "25fba71d6db4ab03135f647ca6a8e0b04f640c17ef63099624beacb757b4c7cf",
+          "manifest.json": "885b7b749a0dea3da6861cd09af40803d733023bab927c5d72309acfb2e9f8aa",
+          "model-calls.jsonl": "50ee332483277f3ef0db2fb96656bcca1bd3d20423d1af55f650f213de0bf0d2",
+          "report.json": "89dbdd29f865cf721d926c8bbdb268b2bb37025844334e7aaa3094d1633e7bc3"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_win",
+        "tick": 6875,
+        "terminal": {
+          "result": "win",
+          "tick": 6875,
+          "winner": "Multi1"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "308244d17c6df1c55501044afcbc4544306e0097970c30c7d98fd05e03586237",
+          "legal-observations.jsonl.gz": "adac9e308e5408fbc912271841b8c8b9091935d5f17a071366ca50e74db9457b",
+          "manifest.json": "1288395523902aee7be398812caf7ae072098f3e47a89a89fb51f6ced6d4a40b",
+          "model-calls.jsonl": "8aaea5419100bd7f7c2f738f20af0f3f1d0293ff154d603e9595fa4eb510b826",
+          "report.json": "9c57d261e0ac3a7cc2c3b7c557652e5a854ea639e519f2a8a99c119cdcd6e53b"
+        }
+      }
+    },
+    {
+      "seed": 938422,
+      "arm": "StrictRefresh",
+      "blocked_request": "research-00005-logistics",
+      "revised_request": "research-00008-logistics",
+      "version_before": 1,
+      "version_at_block": 2,
+      "prior_objective": "pressure",
+      "new_objective": "pressure",
+      "rejection_tick": 3445,
+      "redispatch_tick": 3445,
+      "accepted_tick": 3600,
+      "old_effective": 12,
+      "new_effective": 18,
+      "item": "e3",
+      "stock_at_order": 12,
+      "order_tick": 3600,
+      "queue_entered": 3610,
+      "last_queue_observations": [
+        {
+          "tick": 3750,
+          "progress": 0.9285714030265808
+        },
+        {
+          "tick": 3755,
+          "progress": 0.9610389471054077
+        },
+        {
+          "tick": 3760,
+          "progress": 0.9935064911842346
+        }
+      ],
+      "queue_disappeared": 3765,
+      "queue_exit_new_actor": {
+        "tick": 3765,
+        "ids": [
+          389
+        ]
+      },
+      "refinery_ids_constant_over_observations": true,
+      "refinery_ids": [
+        216,
+        218,
+        220,
+        357
+      ],
+      "own_endpoint": {
+        "outcome": "terminal_win",
+        "tick": 11268,
+        "terminal": {
+          "tick": 11268,
+          "winner": "Multi1"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "452f843ba086f8b4241a51e7a62b01b996af56f50f4a21b5a7505f7056464cba",
+          "legal-observations.jsonl.gz": "25fba71d6db4ab03135f647ca6a8e0b04f640c17ef63099624beacb757b4c7cf",
+          "manifest.json": "885b7b749a0dea3da6861cd09af40803d733023bab927c5d72309acfb2e9f8aa",
+          "model-calls.jsonl": "50ee332483277f3ef0db2fb96656bcca1bd3d20423d1af55f650f213de0bf0d2",
+          "report.json": "89dbdd29f865cf721d926c8bbdb268b2bb37025844334e7aaa3094d1633e7bc3"
+        }
+      },
+      "paired_endpoint": {
+        "outcome": "terminal_win",
+        "tick": 6875,
+        "terminal": {
+          "result": "win",
+          "tick": 6875,
+          "winner": "Multi1"
+        },
+        "roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "source_sha256": {
+          "events.jsonl": "308244d17c6df1c55501044afcbc4544306e0097970c30c7d98fd05e03586237",
+          "legal-observations.jsonl.gz": "adac9e308e5408fbc912271841b8c8b9091935d5f17a071366ca50e74db9457b",
+          "manifest.json": "1288395523902aee7be398812caf7ae072098f3e47a89a89fb51f6ced6d4a40b",
+          "model-calls.jsonl": "8aaea5419100bd7f7c2f738f20af0f3f1d0293ff154d603e9595fa4eb510b826",
+          "report.json": "9c57d261e0ac3a7cc2c3b7c557652e5a854ea639e519f2a8a99c119cdcd6e53b"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 880303,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00038-logistics",
+  "messages_sha256": "b40f9d46562a1b52c2512490d867bc0b02a36c46a931da73aadc740e595f6f25",
+  "request_sha256": "4257bb0ccdd832cad691a7d04bc447450bb8d4a748ca3414f32349aa9ad537af",
+  "started_utc": "2026-11-27T11:27:03.076437+00:00",
+  "reply": {
+    "id": "07589c0880006d162aa7d1baba454f06",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14968,
+      "total_characters": 0,
+      "prompt_tokens": 13953,
+      "completion_tokens": 1015,
+      "completion_tokens_details": {
+        "reasoning_tokens": 239
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00038-logistics\",\"episode_id\":\"461c4caf3b34\",\"observation_tick\":13385,\"role\":\"logistics\",\"task_version\":13,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Maintain the campaign floor of 6 harvesters, 3 refineries, reserve 100, advanced tech, and the required infantry, tank, artillery, rocket, and flak stock targets. The existing 3tnk production remains underway. A repair facility is present but radar dome is not yet visible, so keep the staged 6/3 economy until the dome and launch composition are available. Wake for base damage or harvester loss.\",\"python_program\":\"def decide(state):\\n    plan = state.get('economy_plan') or {}\\n    p = {'harvester_target': plan.get('harvester_target', 6), 'refinery_target': plan.get('refinery_target', 3), 'reserve': 100, 'unit_targets': dict(plan.get('unit_targets') or {}), 'tech_level': 'advanced'}\\n    floors = {'e1': 18, 'e3': 12, '1tnk': 2, '2tnk': 18, '3tnk': 18, 'arty': 5, 'v2rl': 5, 'ftrk': 2}\\n    for k in floors:\\n        if p['unit_targets'].get(k, 0) < floors[k]:\\n            p['unit_targets'][k] = floors[k]\\n    buildings = state.get('buildings') or []\\n    types = [b.get('type') for b in buildings]\\n    units = state.get('units') or []\\n    harv = sum(1 for u in units if u.get('type') == 'harv')\\n    procs = sum(1 for b in buildings if b.get('type') == 'proc')\\n    has_fix = 'fix' in types\\n    has_dome = 'dome' in types\\n    p['harvester_target'] = 6\\n    p['refinery_target'] = 3\\n    combat = [u for u in units if u.get('can_attack') and u.get('type') not in ('harv','mcv')]\\n    tanks = sum(1 for u in combat if u.get('type') in ('1tnk','2tnk','3tnk','4tnk'))\\n    arty = sum(1 for u in combat if u.get('type') in ('arty','v2rl'))\\n    launch = len(combat) >= 28 and tanks >= 4 and arty >= 1 or len(combat) >= 20 and tanks >= 10 or tanks >= 6 and arty >= 2 and len(combat) >= 6\\n    if has_fix and has_dome and procs >= 3 and harv >= 6 and launch:\\n        p['harvester_target'] = 7\\n        p['refinery_target'] = 4\\n    m = state.get('metrics') or {}\\n    wake = m.get('harvester_loss', 0) > 0 or m.get('base_hp_drop', 0) > 0\\n    return {'plan': p, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:10.238270+00:00",
+  "elapsed_s": 7.172
+}

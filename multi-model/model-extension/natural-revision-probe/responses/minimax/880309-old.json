@@ -1,0 +1,39 @@
+{
+  "seed": 880309,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00008-logistics",
+  "messages_sha256": "505ac2c66761593776298e65d00938a2feebc8c5b2726600bcdb3e3d253bb8cc",
+  "request_sha256": "21c45ddc454271209b54009e1b67a7c79556dfaef1cae1295f8bf564d84a68ef",
+  "started_utc": "2026-11-27T11:28:22.563568+00:00",
+  "reply": {
+    "id": "07589c584b49a38e74b7bf4617d6dc2b",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 8002,
+      "total_characters": 0,
+      "prompt_tokens": 7220,
+      "completion_tokens": 782,
+      "completion_tokens_details": {
+        "reasoning_tokens": 211
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 7168
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00008-logistics\",\"episode_id\":\"d59bc44bd13b\",\"observation_tick\":2230,\"role\":\"logistics\",\"task_version\":3,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    ep = state.get('economy_plan') or {}\\n    plan = {'harvester_target': ep.get('harvester_target', 6), 'refinery_target': ep.get('refinery_target', 3), 'reserve': ep.get('reserve', 100), 'unit_targets': dict(ep.get('unit_targets') or {}), 'tech_level': ep.get('tech_level', 'advanced')}\\n    units = state.get('units') or []\\n    buildings = state.get('buildings') or []\\n    harv = 0\\n    procs = 0\\n    combat = 0\\n    tanks = 0\\n    for u in units:\\n        t = u.get('type', '')\\n        if t == 'harv':\\n            harv += 1\\n        if u.get('can_attack') and t not in ('harv', 'mcv', 'husk'):\\n            combat += 1\\n            if 'tnk' in t:\\n                tanks += 1\\n    for b in buildings:\\n        if b.get('type') == 'proc':\\n            procs += 1\\n    m = state.get('metrics') or {}\\n    wake = False\\n    if harv < plan['harvester_target'] or procs < plan['refinery_target']:\\n        wake = True\\n    if (m.get('harvester_loss', 0) or 0) > 0 or (m.get('base_hp_drop', 0) or 0) > 0:\\n        wake = True\\n    if not units or combat < 6 or tanks < 2:\\n        wake = True\\n    return {'plan': plan, 'wake': wake}\",\"valid_for_seconds\":120,\"reason\":\"The base has only 1 harvester, 1 refinery, and 6 rifles, with no visible enemy contact. Keep the staged campaign proposal at 6 harvesters, 3 refineries, reserve 100, advanced tech, and full mixed-unit floors. Wake logistics to continue covered growth and early production while preserving the reserve.\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:29.849170+00:00",
+  "elapsed_s": 7.282
+}

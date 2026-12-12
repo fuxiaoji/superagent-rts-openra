@@ -1,0 +1,37 @@
+{
+  "training_receipts": 48,
+  "heldout_receipts": 48,
+  "estimated_delay_bins_4s": [
+    [
+      1,
+      false,
+      0.22916666666666666
+    ],
+    [
+      1,
+      true,
+      0.75
+    ],
+    [
+      2,
+      false,
+      0.020833333333333332
+    ]
+  ],
+  "setting": "single worker, 2-5 roles, 1-4 calls, one stochastic revision event",
+  "test_seed_start": 60600,
+  "scenes_per_cell": 192,
+  "regimes": [
+    "informative",
+    "weak_signal",
+    "shuffled",
+    "reversed",
+    "static"
+  ],
+  "primary": "evc minus greedy, budget reservation and one-deviation rollout, budgets 2-3, informative signals",
+  "version": "A revised role replaces its initial goal. Completed compatible answers can serve new roles before latest-order cutoffs.",
+  "score": "A simulated endpoint, not OpenRA. Native movement verification is separate.",
+  "minimal_effect": 0.05,
+  "seeding": "Test cases frozen at 60600..60791; fit/test replies split by archived case",
+  "same_information": "No deployable policy can inspect the realized arrivals, held-out replies, or continuation indicator. One-deviation rollout uses the same event and delay model as EVC."
+}

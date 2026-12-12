@@ -1,0 +1,22 @@
+{
+  "models": {
+    "glm-5.3-flash": {
+      "correct": 48,
+      "replies": 48,
+      "median_seconds": 1.3050000000000637
+    },
+    "minimax-m3.1-flash": {
+      "correct": 29,
+      "replies": 48,
+      "median_seconds": 2.1095000000000255
+    }
+  },
+  "correct_sign_by_seed": {
+    "first": 14,
+    "second": 0,
+    "ties": 10,
+    "p": 0.0001220703125
+  },
+  "unique_provider_ids": 96,
+  "out_cap": 512
+}

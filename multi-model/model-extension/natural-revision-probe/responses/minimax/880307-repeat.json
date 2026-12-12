@@ -1,0 +1,39 @@
+{
+  "seed": 880307,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "64add4b4e603a362ef26d7ec8a582e0ffbbf8a10e2de47f8d95846a69cb4ea09",
+  "request_sha256": "ea3902b0908736715ac2f5fd7f1460886d566b7000118fa5f8ce2ffad1398482",
+  "started_utc": "2026-11-27T11:28:23.045240+00:00",
+  "reply": {
+    "id": "07589c596817c1bc21eb730326c1c89c",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14976,
+      "total_characters": 0,
+      "prompt_tokens": 13656,
+      "completion_tokens": 1320,
+      "completion_tokens_details": {
+        "reasoning_tokens": 410
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 184
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"95a48e1adab3\",\"observation_tick\":15615,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"wake\":false,\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\") or {}\\n    p = {\\\"harvester_target\\\": plan.get(\\\"harvester_target\\\", 6), \\\"refinery_target\\\": plan.get(\\\"refinery_target\\\", 3), \\\"reserve\\\": plan.get(\\\"reserve\\\", 100), \\\"unit_targets\\\": dict(plan.get(\\\"unit_targets\\\") or {}), \\\"tech_level\\\": plan.get(\\\"tech_level\\\", \\\"advanced\\\")}\\n    if not p[\\\"unit_targets\\\"]:\\n        p[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    if p[\\\"harvester_target\\\"] < 6:\\n        p[\\\"harvester_target\\\"] = 6\\n    if p[\\\"refinery_target\\\"] < 3:\\n        p[\\\"refinery_target\\\"] = 3\\n    if p[\\\"reserve\\\"] > 100:\\n        p[\\\"reserve\\\"] = 100\\n    p[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    wake = False\\n    m = state.get(\\\"metrics\\\") or {}\\n    if m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    eco = state.get(\\\"economy\\\") or {}\\n    if eco.get(\\\"power_drained\\\", 0) >= eco.get(\\\"power_provided\\\", 0):\\n        has_powr = False\\n        for q in state.get(\\\"production\\\") or []:\\n            if q.get(\\\"item\\\") in (\\\"powr\\\", \\\"apwr\\\"):\\n                has_powr = True\\n        if not has_powr:\\n            wake = True\\n    for t in (state.get(\\\"task_execution\\\") or {}).values():\\n        if t.get(\\\"stalled\\\") and t.get(\\\"last_progress_wall_s\\\", 0) > 60:\\n            wake = True\\n    army = 0\\n    for u in state.get(\\\"units\\\") or []:\\n        if u.get(\\\"can_attack\\\") and not str(u.get(\\\"type\\\", \\\"\\\")).endswith(\\\"husk\\\"):\\n            army += 1\\n    if army < 8 and (m.get(\\\"base_hp_drop\\\", 0) > 0 or m.get(\\\"visible_enemy_count\\\", 0) > 0):\\n        wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Economy already at campaign minimums: 6 harvesters, 3 refineries, apwr built (power 600 vs drained 410), fix and dome present so V9 unlock is active. Ore 2721 with 3tnk and e3 already queued; keep reserve 100 and campaign stock floors (e1:18 e3:12 1tnk:2 2tnk:18 3tnk:18 arty:5 v2rl:5 ftrk:2), tech advanced. Requesting no higher targets avoids overcommitting cash while the army fights a husk contact at the east; the executor keeps replenishing to floors. Script preserves floors, wakes on base HP drop, harvester loss, power shortfall, or stalled tasks.\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:48.639052+00:00",
+  "elapsed_s": 25.594
+}

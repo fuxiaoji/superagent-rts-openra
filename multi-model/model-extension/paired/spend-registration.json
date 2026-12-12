@@ -1,0 +1,40 @@
+{
+  "first": [
+    880301,
+    880303,
+    880305,
+    880309,
+    880311,
+    880313,
+    880315,
+    880317,
+    880321,
+    880323
+  ],
+  "candidates": [
+    880312,
+    880316,
+    880302,
+    880320,
+    880310,
+    880307,
+    880308,
+    880304,
+    880324,
+    880306,
+    880314,
+    880319,
+    880318,
+    880322
+  ],
+  "cap_cny": 20.0,
+  "per_game_cny": 2.0,
+  "rule": "Reserve 2 CNY for each unclosed match. Reuse a released reservation only after provider accounting closes. Admit additional starts in the fixed shuffled order until remaining upper-bound funds cannot admit another full match. No use of outcomes for admission. The original ten are the fixed primary DeepSeek block.",
+  "started": [
+    880312
+  ],
+  "matched_prompt_reserve_cny": 0.43,
+  "fixed_game_reserve_explanation": "The extra reserve is released at actual prompt receipt cost before the final round. Per-game rules and seed order are unchanged.",
+  "upper_charged_cny": 18.895158000000002,
+  "remaining_upper_budget_cny": 0.6748419999999982
+}

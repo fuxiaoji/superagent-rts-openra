@@ -1,0 +1,39 @@
+{
+  "seed": 880304,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00056-logistics",
+  "messages_sha256": "af266d61ec5fad4835b0a154dc83f809c691dec5a3270329b37adc6055a13b47",
+  "request_sha256": "ba48ddbc49ee0328c2412c603c41f1bb230df9eff23118bc701a20831912f164",
+  "started_utc": "2026-11-27T11:27:04.248580+00:00",
+  "reply": {
+    "id": "07589c099a58acbe7f4b14adc31f1c6d",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 13260,
+      "total_characters": 0,
+      "prompt_tokens": 12531,
+      "completion_tokens": 729,
+      "completion_tokens_details": {
+        "reasoning_tokens": 302
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 12530
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00056-logistics\",\"episode_id\":\"55a7de4f70a5\",\"observation_tick\":20095,\"role\":\"logistics\",\"task_version\":19,\"plan\":{\"harvester_target\":8,\"refinery_target\":4,\"reserve\":0,\"unit_targets\":{\"e1\":24,\"e3\":16,\"1tnk\":2,\"2tnk\":24,\"3tnk\":18,\"arty\":6,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Fix and radar now exist and campaign expansion is unlocked. Move toward 8 harvesters and 4 refineries while retaining advanced research and strong mixed-stock floors; the 1237 spendable balance and active artillery/e3 queues permit parallel production without a savings deadlock. Requested stocks exceed campaign minima for infantry, tanks, and artillery, with reserve kept low for immediate expansion.\",\"python_program\":\"def decide(state):\\n    plan = state.get('economy_plan', {}).copy()\\n    plan['harvester_target'] = 8\\n    plan['refinery_target'] = 4\\n    plan['reserve'] = 0\\n    plan['tech_level'] = 'advanced'\\n    plan['unit_targets'] = {'e1': 24, 'e3': 16, '1tnk': 2, '2tnk': 24, '3tnk': 18, 'arty': 6, 'v2rl': 5, 'ftrk': 2}\\n    metrics = state.get('metrics', {})\\n    wake = metrics.get('harvester_loss', 0) > 0 or metrics.get('base_hp_drop', 0) > 0\\n    executions = state.get('task_execution') or {}\\n    for task in executions.values():\\n        if task.get('stalled'):\\n            wake = True\\n            break\\n    return {'plan': plan, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:14.020561+00:00",
+  "elapsed_s": 9.781
+}

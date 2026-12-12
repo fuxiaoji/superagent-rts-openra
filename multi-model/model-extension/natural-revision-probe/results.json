@@ -1,0 +1,85 @@
+{
+  "route": "minimax",
+  "unique_receipts": 36,
+  "scheduled": 36,
+  "errors": {},
+  "route_attempts": {
+    "glm": 1,
+    "minimax": 36
+  },
+  "valid_triplets": 12,
+  "effective": {
+    "new": {
+      "valid": 12,
+      "changed": 2,
+      "total_changed_coordinates": 7,
+      "changed_by_field": {
+        "harvester_target": 1,
+        "reserve": 1,
+        "unit_targets.e1": 1,
+        "unit_targets.e3": 2,
+        "unit_targets.2tnk": 1,
+        "unit_targets.v2rl": 1
+      }
+    },
+    "repeat": {
+      "valid": 12,
+      "changed": 2,
+      "total_changed_coordinates": 8,
+      "changed_by_field": {
+        "harvester_target": 1,
+        "reserve": 1,
+        "unit_targets.e1": 1,
+        "unit_targets.e3": 2,
+        "unit_targets.2tnk": 1,
+        "unit_targets.arty": 1,
+        "unit_targets.v2rl": 1
+      }
+    },
+    "paired_excess": {
+      "positive": 0,
+      "negative": 1,
+      "ties": 11,
+      "mean": -0.08333333333333333,
+      "sign_p": 1
+    }
+  },
+  "proposal": {
+    "new": {
+      "valid": 12,
+      "changed": 3,
+      "total_changed_coordinates": 11,
+      "changed_by_field": {
+        "harvester_target": 3,
+        "reserve": 1,
+        "unit_targets.e1": 1,
+        "unit_targets.e3": 2,
+        "unit_targets.2tnk": 1,
+        "refinery_target": 2,
+        "unit_targets.v2rl": 1
+      }
+    },
+    "repeat": {
+      "valid": 12,
+      "changed": 3,
+      "total_changed_coordinates": 11,
+      "changed_by_field": {
+        "harvester_target": 3,
+        "reserve": 1,
+        "unit_targets.e1": 1,
+        "unit_targets.e3": 2,
+        "unit_targets.2tnk": 1,
+        "unit_targets.arty": 1,
+        "refinery_target": 1,
+        "unit_targets.v2rl": 1
+      }
+    },
+    "paired_excess": {
+      "positive": 2,
+      "negative": 2,
+      "ties": 8,
+      "mean": 0,
+      "sign_p": 1
+    }
+  }
+}

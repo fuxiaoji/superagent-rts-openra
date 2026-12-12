@@ -1,0 +1,1 @@
+{"route": "minimax-official", "endpoint": "https://api.minimax.cn/v1/chat/completions", "model": "MiniMax-M3.1-Flash"}

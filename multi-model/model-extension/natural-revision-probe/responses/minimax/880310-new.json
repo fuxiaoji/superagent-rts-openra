@@ -1,0 +1,39 @@
+{
+  "seed": 880310,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00026-logistics",
+  "messages_sha256": "6b10dcd5a73122e525202ea382867faef022ac73f831c331b4912066860b4816",
+  "request_sha256": "dc500320e7fcde76a01c1b450d508256f59f8827bbbce2222b4212acea0942ad",
+  "started_utc": "2026-11-27T11:28:54.832127+00:00",
+  "reply": {
+    "id": "07589c7783831d3d0c489e8afc978c62",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 11002,
+      "total_characters": 0,
+      "prompt_tokens": 10245,
+      "completion_tokens": 757,
+      "completion_tokens_details": {
+        "reasoning_tokens": 292
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00026-logistics\",\"episode_id\":\"92c5e5cb1914\",\"observation_tick\":8860,\"role\":\"logistics\",\"task_version\":9,\"plan\":{\"harvester_target\":7,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries already meet the minimum, with 523 spendable and no visible enemy threat. Continue the repair factory, then prioritize radar and the fourth refinery; request one additional harvester for covered growth. Maintain campaign stock floors while the infantry and first tank queues replenish, and keep 100 reserve to avoid a savings deadlock.\",\"python_program\":\"def decide(state):\\n    old = state.get(\\\"economy_plan\\\") or {}\\n    targets = dict(old.get(\\\"unit_targets\\\") or {})\\n    floors = {\\\"e1\\\":18,\\\"e3\\\":12,\\\"1tnk\\\":2,\\\"2tnk\\\":18,\\\"3tnk\\\":18,\\\"arty\\\":5,\\\"v2rl\\\":5,\\\"ftrk\\\":2}\\n    for kind, value in floors.items():\\n        if targets.get(kind, 0) < value:\\n            targets[kind] = value\\n    plan = {\\n        \\\"harvester_target\\\": max(7, old.get(\\\"harvester_target\\\", 6)),\\n        \\\"refinery_target\\\": max(4, old.get(\\\"refinery_target\\\", 3)),\\n        \\\"reserve\\\": 100,\\n        \\\"unit_targets\\\": targets,\\n        \\\"tech_level\\\": \\\"advanced\\\"\\n    }\\n    buildings = state.get(\\\"buildings\\\") or []\\n    types = [b.get(\\\"type\\\", \\\"\\\") for b in buildings]\\n    wake = False\\n    if \\\"fix\\\" in types and \\\"dome\\\" not in types:\\n        wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:29:01.046930+00:00",
+  "elapsed_s": 6.219
+}

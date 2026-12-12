@@ -1,0 +1,28 @@
+[
+  {
+    "ci95_seed_bootstrap": [
+      17.1875,
+      54.6875
+    ],
+    "comparison": "selection minus faster",
+    "positive": 9,
+    "negative": 0,
+    "ties": 7,
+    "effect_pp": 35.9375,
+    "p": 0.00390625,
+    "holm": 0.00390625
+  },
+  {
+    "ci95_seed_bootstrap": [
+      37.5,
+      62.5
+    ],
+    "comparison": "selection minus correct_answer",
+    "positive": 14,
+    "negative": 0,
+    "ties": 2,
+    "effect_pp": 50.0,
+    "p": 0.0001220703125,
+    "holm": 0.000244140625
+  }
+]

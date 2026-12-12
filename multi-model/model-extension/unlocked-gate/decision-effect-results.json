@@ -1,0 +1,537 @@
+{
+  "model": "glm-5.3-flash",
+  "suite": "unlocked-gate",
+  "study_registration_sha256": "737de8b16cabb50103f970a3337fe8777b97e5b4e4c058872c9cedf6f933a899",
+  "effect_registration_sha256": "7117a56cf54b39033bf9a226d836647d24d8fde970e5ce17631bdb6246632ded",
+  "assigned": 48,
+  "available": 17,
+  "missing": [
+    "936609-StrictRefresh",
+    "936610-StrictWait",
+    "936610-StrictRefresh",
+    "936611-StrictWait",
+    "936611-StrictRefresh",
+    "936612-StrictWait",
+    "936612-StrictRefresh",
+    "936613-StrictWait",
+    "936613-StrictRefresh",
+    "936614-StrictWait",
+    "936614-StrictRefresh",
+    "936615-StrictWait",
+    "936615-StrictRefresh",
+    "936616-StrictWait",
+    "936616-StrictRefresh",
+    "936617-StrictWait",
+    "936617-StrictRefresh",
+    "936618-StrictWait",
+    "936618-StrictRefresh",
+    "936619-StrictWait",
+    "936619-StrictRefresh",
+    "936620-StrictWait",
+    "936620-StrictRefresh",
+    "936621-StrictWait",
+    "936621-StrictRefresh",
+    "936622-StrictWait",
+    "936622-StrictRefresh",
+    "936623-StrictWait",
+    "936623-StrictRefresh",
+    "936624-StrictWait",
+    "936624-StrictRefresh"
+  ],
+  "technical_without_trace": {},
+  "missing_status": {
+    "not_started": 31
+  },
+  "request_denominators_by_arm": {
+    "StrictWait": {
+      "requests": {
+        "dispatched": 51,
+        "native_results": 51,
+        "still_awaiting_at_end": 0,
+        "provider_receipt": 34,
+        "provider_error": 17,
+        "no_provider_attempt_record": 0,
+        "attempt_without_id_or_error": 0
+      },
+      "native_decisions": {
+        "before_unlock": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "ordinary_first": {
+          "returned": 9,
+          "accepted": 8,
+          "accepted_with_unlocked_economy": 8,
+          "effective_plan_changed": 0,
+          "rejected": 1
+        },
+        "ordinary_grace": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "active": {
+          "returned": 42,
+          "rejected": 24,
+          "accepted_with_unlocked_economy": 18,
+          "effective_plan_changed": 0,
+          "accepted": 18
+        }
+      }
+    },
+    "StrictRefresh": {
+      "requests": {
+        "dispatched": 47,
+        "native_results": 47,
+        "still_awaiting_at_end": 0,
+        "provider_receipt": 30,
+        "provider_error": 17,
+        "no_provider_attempt_record": 0,
+        "attempt_without_id_or_error": 0
+      },
+      "native_decisions": {
+        "before_unlock": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "ordinary_first": {
+          "returned": 8,
+          "accepted": 8,
+          "accepted_with_unlocked_economy": 8,
+          "effective_plan_changed": 0,
+          "rejected": 0
+        },
+        "ordinary_grace": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "active": {
+          "returned": 39,
+          "accepted": 19,
+          "accepted_with_unlocked_economy": 19,
+          "effective_plan_changed": 0,
+          "rejected": 20
+        }
+      }
+    }
+  },
+  "groups": {
+    "StrictWait": {
+      "runs": 9,
+      "seeds": 9,
+      "end_states": {
+        "terminal_win": 6,
+        "terminal_lose": 3
+      },
+      "original_logistics_requests": 51,
+      "logistics_with_provider_id": 34,
+      "distinct_logistics_receipts": 34,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "HTTP 429": 16,
+        "URLError": 1
+      },
+      "wire_model_counts": {
+        "glm-5.3-flash": 51
+      },
+      "returned_model_counts": {
+        "glm-5.3-flash": 34
+      },
+      "exact_physical_endpoints": 5,
+      "known_terminal_results": 9,
+      "complete_for_process": 9,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 9,
+      "ordinary_changed_plans": 0,
+      "ordinary_plans_with_order": 0,
+      "ordinary_plans_with_net_growth": 0,
+      "stages": {
+        "ordinary_first": 9,
+        "active": 42
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 8,
+        "active": 18
+      },
+      "retained_logistics_results": 42,
+      "accepted_unlocked": 18,
+      "effective_changes": 0,
+      "increased_item_targets": 0,
+      "eligible_anchors_with_increase": 0,
+      "item_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      },
+      "anchor_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      }
+    },
+    "StrictRefresh": {
+      "runs": 8,
+      "seeds": 8,
+      "end_states": {
+        "terminal_win": 5,
+        "terminal_lose": 3
+      },
+      "original_logistics_requests": 47,
+      "logistics_with_provider_id": 30,
+      "distinct_logistics_receipts": 30,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "HTTP 429": 15,
+        "URLError": 2
+      },
+      "wire_model_counts": {
+        "glm-5.3-flash": 47
+      },
+      "returned_model_counts": {
+        "glm-5.3-flash": 30
+      },
+      "exact_physical_endpoints": 7,
+      "known_terminal_results": 8,
+      "complete_for_process": 8,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 8,
+      "ordinary_changed_plans": 0,
+      "ordinary_plans_with_order": 0,
+      "ordinary_plans_with_net_growth": 0,
+      "stages": {
+        "ordinary_first": 8,
+        "active": 39
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 8,
+        "active": 19
+      },
+      "retained_logistics_results": 39,
+      "accepted_unlocked": 19,
+      "effective_changes": 0,
+      "increased_item_targets": 0,
+      "eligible_anchors_with_increase": 0,
+      "item_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      },
+      "anchor_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      }
+    }
+  },
+  "by_endpoint": {
+    "terminal_lose": {
+      "runs": 6,
+      "seeds": 4,
+      "end_states": {
+        "terminal_lose": 6
+      },
+      "original_logistics_requests": 28,
+      "logistics_with_provider_id": 11,
+      "distinct_logistics_receipts": 11,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "HTTP 429": 17
+      },
+      "wire_model_counts": {
+        "glm-5.3-flash": 28
+      },
+      "returned_model_counts": {
+        "glm-5.3-flash": 11
+      },
+      "exact_physical_endpoints": 5,
+      "known_terminal_results": 6,
+      "complete_for_process": 6,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 6,
+      "ordinary_changed_plans": 0,
+      "ordinary_plans_with_order": 0,
+      "ordinary_plans_with_net_growth": 0,
+      "stages": {
+        "ordinary_first": 6,
+        "active": 22
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 5,
+        "active": 5
+      },
+      "retained_logistics_results": 22,
+      "accepted_unlocked": 5,
+      "effective_changes": 0,
+      "increased_item_targets": 0,
+      "eligible_anchors_with_increase": 0,
+      "item_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      },
+      "anchor_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      }
+    },
+    "terminal_win": {
+      "runs": 11,
+      "seeds": 6,
+      "end_states": {
+        "terminal_win": 11
+      },
+      "original_logistics_requests": 70,
+      "logistics_with_provider_id": 53,
+      "distinct_logistics_receipts": 53,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "HTTP 429": 14,
+        "URLError": 3
+      },
+      "wire_model_counts": {
+        "glm-5.3-flash": 70
+      },
+      "returned_model_counts": {
+        "glm-5.3-flash": 53
+      },
+      "exact_physical_endpoints": 7,
+      "known_terminal_results": 11,
+      "complete_for_process": 11,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 11,
+      "ordinary_changed_plans": 0,
+      "ordinary_plans_with_order": 0,
+      "ordinary_plans_with_net_growth": 0,
+      "stages": {
+        "ordinary_first": 11,
+        "active": 59
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 11,
+        "active": 32
+      },
+      "retained_logistics_results": 59,
+      "accepted_unlocked": 32,
+      "effective_changes": 0,
+      "increased_item_targets": 0,
+      "eligible_anchors_with_increase": 0,
+      "item_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      },
+      "anchor_counts": {
+        "first_item_submission": 0,
+        "witness": 0,
+        "queue_entered": 0,
+        "placement_submission": 0,
+        "new_actor": 0,
+        "net_growth": 0
+      }
+    }
+  },
+  "examples": {},
+  "paired_refresh_minus_wait": {
+    "changed_plans": {
+      "n": 8,
+      "positive": 0,
+      "negative": 0,
+      "tie": 8,
+      "mean": 0,
+      "exact_two_sided_p": 1
+    },
+    "plans_with_witness": {
+      "n": 8,
+      "positive": 0,
+      "negative": 0,
+      "tie": 8,
+      "mean": 0,
+      "exact_two_sided_p": 1
+    }
+  },
+  "recovery": {
+    "936601-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3175,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2820,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6160,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2700,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00011-logistics",
+        "tick": 8985,
+        "first_request": "research-00014-logistics",
+        "first_dispatch_lag": 2720,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "936601-StrictRefresh": [],
+    "936602-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3210,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 670,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 780
+      }
+    ],
+    "936602-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3230,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 125
+      }
+    ],
+    "936603-StrictWait": [],
+    "936603-StrictRefresh": [],
+    "936604-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3170,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2830,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6140,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "936604-StrictRefresh": [
+      {
+        "denial": "research-00013-logistics",
+        "tick": 9080,
+        "first_request": "research-00014-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "936605-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3180,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "936605-StrictRefresh": [],
+    "936606-StrictWait": [
+      {
+        "denial": "research-00016-logistics",
+        "tick": 6115,
+        "first_request": "research-00017-logistics",
+        "first_dispatch_lag": 485,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00017-logistics",
+        "first_accepted_lag": 570
+      }
+    ],
+    "936606-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3165,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 115
+      }
+    ],
+    "936607-StrictWait": [],
+    "936607-StrictRefresh": [],
+    "936608-StrictWait": [],
+    "936608-StrictRefresh": [],
+    "936609-StrictWait": []
+  }
+}

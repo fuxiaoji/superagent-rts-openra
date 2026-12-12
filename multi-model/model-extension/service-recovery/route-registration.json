@@ -1,0 +1,20 @@
+{
+  "registered_at": "2026-11-23T17:02:50+0800",
+  "minimax_direct": [
+    "880301-minimax-periodic",
+    "880315-minimax-m3.1-flash",
+    "880316-minimax-event",
+    "880316-minimax-m3.1-flash",
+    "880316-minimax-periodic",
+    "880317-minimax-m3.1-flash",
+    "880322-minimax-m3.1-flash",
+    "880324-minimax-m3.1-flash",
+    "880321-minimax-m3.1-flash",
+    "880323-minimax-m3.1-flash",
+    "880310-minimax-periodic",
+    "880313-minimax-periodic"
+  ],
+  "route": "https://api.minimax.cn/v1/chat/completions",
+  "model_id": "MiniMax-M3.1-Flash",
+  "rule": "The operator supplied the official subscription service during recovery. Assign it to every currently registered MiniMax service repeat that has not started or acquired an engine slot. Keep existing service attempts, game seeds, wake policy, three roles, workers, output limits and request ceilings. Report transport separately. MiniMax documents fixed temperature 1 on its direct endpoint. The one role-prompt transport check is excluded from game counts."
+}

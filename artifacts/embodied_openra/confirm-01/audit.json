@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "error_count": 0,
+  "errors": [],
+  "warnings": [],
+  "counts": {
+    "worker_resets": 192,
+    "sessions": 192,
+    "failure_sessions": 0,
+    "native_observations": 54720,
+    "scored_tasks": 1152,
+    "attempted_calls": 612,
+    "cache_hits": 256,
+    "cross_role_hits": 111,
+    "linked_worker_resets": 192
+  },
+  "actual_calls": 612,
+  "cost_upper": 0.7055619999999996,
+  "peak_reserved": 0.8383859999999997,
+  "cache_hit_origins": {
+    "installed": 51,
+    "superseded": 205
+  },
+  "clock_tps_min": 24.99298442542461,
+  "clock_tps_max": 25.00658067912583,
+  "max_observation_gap_ticks": 5,
+  "max_public_release_lag_s": 0.19900000000000162,
+  "scope": "unarmed checkpoint puzzle; native position scoring and exact visible provider prompts"
+}

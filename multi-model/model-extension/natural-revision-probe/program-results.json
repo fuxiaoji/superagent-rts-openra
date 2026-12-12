@@ -1,0 +1,56 @@
+{
+  "seeds": 12,
+  "states": 48,
+  "missing": 0,
+  "programs": 36,
+  "compiled": 36,
+  "stage_counts": {
+    "valid": 144
+  },
+  "new": {
+    "points": 48,
+    "behavior": 10,
+    "success": 0,
+    "joint_valid": 48,
+    "proposal": 15,
+    "effective": 8,
+    "effective_coordinates": 28,
+    "wake": 2,
+    "ast_changed": 12,
+    "seeds_with_behavior_difference": 3,
+    "comparable_ASTs": 12
+  },
+  "repeat": {
+    "points": 48,
+    "behavior": 14,
+    "success": 0,
+    "joint_valid": 48,
+    "proposal": 15,
+    "effective": 8,
+    "effective_coordinates": 32,
+    "wake": 10,
+    "ast_changed": 12,
+    "seeds_with_behavior_difference": 5,
+    "comparable_ASTs": 12
+  },
+  "paired_seed_difference": {
+    "deltas": [
+      -3,
+      -2,
+      0,
+      0,
+      -1,
+      0,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "positive": 1,
+    "negative": 3,
+    "ties": 8,
+    "exact_two_sided_p": 0.625
+  }
+}

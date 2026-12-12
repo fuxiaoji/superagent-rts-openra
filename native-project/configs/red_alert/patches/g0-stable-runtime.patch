@@ -1,0 +1,222 @@
+diff --git a/OpenRA.Game/Server/Server.cs b/OpenRA.Game/Server/Server.cs
+index cbc6466..046b6f4 100644
+--- a/OpenRA.Game/Server/Server.cs
++++ b/OpenRA.Game/Server/Server.cs
+@@ -306,7 +306,10 @@ public Server(List<IPEndPoint> endpoints, ServerSettings settings, ModData modDa
+ 
+ 			playerDatabase = modData.GetOrCreate<PlayerDatabase>();
+ 
+-			randomSeed = (int)DateTime.Now.ToBinary();
++			var researchSeed = Environment.GetEnvironmentVariable("OPENRA_RESEARCH_SEED");
++			randomSeed = type == ServerType.Local && researchSeed != null
++				? int.Parse(researchSeed, CultureInfo.InvariantCulture)
++				: (int)DateTime.Now.ToBinary();
+ 
+ 			if (IsMultiplayer && settings.EnableGeoIP)
+ 				GeoIP.Initialize();
+diff --git a/OpenRA.Game/Traits/TraitsInterfaces.cs b/OpenRA.Game/Traits/TraitsInterfaces.cs
+index 6f0d4cb..9e360ff 100644
+--- a/OpenRA.Game/Traits/TraitsInterfaces.cs
++++ b/OpenRA.Game/Traits/TraitsInterfaces.cs
+@@ -202,6 +202,7 @@ public interface IStoresResources
+ 
+ 	public interface IEffectiveOwner
+ 	{
++		ActorInfo ActorInfo => null;
+ 		bool Disguised { get; }
+ 		Player Owner { get; }
+ 	}
+diff --git a/OpenRA.Game/World.cs b/OpenRA.Game/World.cs
+index 9bdaea6..02e7c13 100644
+--- a/OpenRA.Game/World.cs
++++ b/OpenRA.Game/World.cs
+@@ -207,7 +207,11 @@ public World(Map map, ModData modData, OrderManager orderManager, WorldType type
+ 			Timestep = ReplayTimestep = GameSpeed.Timestep;
+ 
+ 			SharedRandom = new MersenneTwister(orderManager.LobbyInfo.GlobalSettings.RandomSeed);
+-			LocalRandom = new MersenneTwister();
++			// Built-in bot decisions use LocalRandom as well as the synchronized RNG.
++			// Pin both streams for research pairing, without changing normal defaults.
++			var researchSeed = Environment.GetEnvironmentVariable("OPENRA_RESEARCH_SEED");
++			LocalRandom = researchSeed == null ? new MersenneTwister()
++				: new MersenneTwister(unchecked(int.Parse(researchSeed, System.Globalization.CultureInfo.InvariantCulture) ^ 0x5EED5EED));
+ 
+ 			var worldActorType = type == WorldType.Editor ? SystemActors.EditorWorld : SystemActors.World;
+ 			WorldActor = CreateActor(worldActorType.ToString(), []);
+@@ -415,6 +419,8 @@ public void RemoveAll(Predicate<IEffect> predicate)
+ 		public bool PredictedPaused { get; internal set; }
+ 
+ 		public int WorldTick { get; private set; }
++		int researchLastAuditTick = -1;
++		bool researchTerminalAudited;
+ 
+ 		readonly Dictionary<int, MiniYaml> gameSaveTraitData = [];
+ 		internal void AddGameSaveTraitData(int traitIndex, MiniYaml yaml)
+@@ -478,6 +484,25 @@ public void Tick()
+ 
+ 			while (frameEndActions.Count != 0)
+ 				frameEndActions.Dequeue()(this);
++
++			// Evaluator-only, after all actor/trait/frame-end work. Never a policy input.
++			if (Type == WorldType.Regular && Environment.GetEnvironmentVariable("OPENRA_RESEARCH_AUDIT") == "1"
++				&& (WorldTick != researchLastAuditTick && (WorldTick <= 250 && WorldTick % 25 == 0 || WorldTick % 750 == 0)
++					|| IsGameOver && !researchTerminalAudited))
++			{
++				researchLastAuditTick = WorldTick;
++				researchTerminalAudited |= IsGameOver;
++				var winners = string.Join(",", Players.Where(p => p.WinState == WinState.Won).Select(p => p.InternalName));
++				var replayEnd = OrderManager.Connection is ReplayConnection rc ? rc.FinalGameTick : -1;
++				Log.Write("debug", $"RESEARCH_WORLD tick={WorldTick};seed={LobbyInfo.GlobalSettings.RandomSeed};sync={SyncHash()};rng_last={SharedRandom.Last};rng_count={SharedRandom.TotalCount};replay={IsReplay};replay_end={replayEnd};net_frame={OrderManager.NetFrameNumber};out_of_sync={OrderManager.IsOutOfSync};game_over={IsGameOver};winners={winners}");
++				if (WorldTick == 25)
++					foreach (var actor in ActorsHavingTrait<ISync>())
++						foreach (var sync in actor.SyncHashes)
++							Log.Write("debug", $"RESEARCH_TRAIT actor={actor.ActorID};trait={sync.Trait.GetType().Name};hash={sync.Hash()}");
++				if (IsReplay && Environment.GetEnvironmentVariable("OPENRA_RESEARCH_REPLAY_EXIT") == "1"
++					&& (IsGameOver || replayEnd > 0 && WorldTick >= replayEnd))
++					Game.Exit();
++			}
+ 		}
+ 
+ 		// For things that want to update their render state once per tick, ignoring pause state
+diff --git a/OpenRA.Mods.Cnc/Traits/Disguise.cs b/OpenRA.Mods.Cnc/Traits/Disguise.cs
+index 848c7f5..9266f50 100644
+--- a/OpenRA.Mods.Cnc/Traits/Disguise.cs
++++ b/OpenRA.Mods.Cnc/Traits/Disguise.cs
+@@ -104,6 +104,7 @@ sealed class Disguise : IEffectiveOwner, IIssueOrder, IResolveOrder, IOrderVoice
+ 		INotifyDamage, INotifyLoadCargo, INotifyUnloadCargo, INotifyDemolition, INotifyInfiltration, ITick
+ 	{
+ 		public ActorInfo AsActor { get; private set; }
++		public ActorInfo ActorInfo => AsActor;
+ 		public Player AsPlayer { get; private set; }
+ 		public ITooltipInfo AsTooltipInfo { get; private set; }
+ 
+diff --git a/OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs b/OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs
+index c11dec0..015e2e2 100644
+--- a/OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs
++++ b/OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs
+@@ -518,6 +518,20 @@ void ITick.Tick(Actor self)
+ 			{
+ 				// Serialize and push observation (DropOldest — never blocks)
+ 				var observation = observationSerializer.Serialize(world.WorldTick);
++				// Evaluator-only audit: never sent to the policy observation stream.
++				if (Environment.GetEnvironmentVariable("OPENRA_RESEARCH_AUDIT") == "1"
++					&& world.WorldTick <= 250 && world.WorldTick % 25 == 0)
++				{
++					var hidden = world.Actors.Where(a => a.Owner != player && !a.Owner.NonCombatant
++						&& !a.IsDead && a.IsInWorld && !a.CanBeViewedByPlayer(player)).Select(a => a.ActorID).ToArray();
++					var observed = observation.VisibleEnemies.Select(a => a.ActorId)
++						.Concat(observation.VisibleEnemyBuildings.Select(a => a.ActorId)).ToArray();
++					Log.Write("rl-bridge", $"RESEARCH_AUDIT tick={world.WorldTick};seed={world.LobbyInfo.GlobalSettings.RandomSeed};sync={world.SyncHash()};rng_last={world.SharedRandom.Last};rng_count={world.SharedRandom.TotalCount};hidden={string.Join(",", hidden)};observed={string.Join(",", observed)}");
++					var visibility = world.Actors.Where(a => a.Owner != player && !a.Owner.NonCombatant
++						&& !a.IsDead && a.IsInWorld && a.OccupiesSpace != null).Select(a =>
++						$"{a.ActorID}:{a.Info.Name}:{a.CenterPosition.X}:{a.CenterPosition.Y}:{player.Shroud.IsVisible(a.CenterPosition)}:{a.CanBeViewedByPlayer(player)}:{a.TraitOrDefault<Cloak>()?.Cloaked ?? false}");
++					Log.Write("rl-bridge", $"RESEARCH_VISIBILITY tick={world.WorldTick};actors={string.Join(",", visibility)}");
++				}
+ 				observationChannel.Writer.TryWrite(observation);
+ 			}
+ 			catch (ChannelClosedException)
+@@ -538,11 +552,14 @@ internal void OnAgentConnected()
+ 		{
+ 			agentConnected = true;
+ 
+-			// Use SetLocalPauseState for immediate effect — SetPauseState issues an Order
+-			// which requires the game loop to process it, but Tick() doesn't run while
+-			// Paused is true, creating a deadlock for custom maps where loading is slow.
+-			world.SetLocalPauseState(false);
+-			Log.Write("rl-bridge", "RL agent connected — game unpaused");
++			// Single-session play must record the unpause order, just like the pause.
++			// Frame-end tasks and network orders still run while the world is paused.
++			// Schedule on the game thread rather than mutating synced state from gRPC.
++			if (MultiSessionMode)
++				world.SetLocalPauseState(false);
++			else
++				world.AddFrameEndTask(w => w.SetPauseState(false));
++			Log.Write("rl-bridge", "RL agent connected — unpause scheduled");
+ 		}
+ 
+ 		/// <summary>
+diff --git a/OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs b/OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs
+index 69cea95..d018eb5 100644
+--- a/OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs
++++ b/OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs
+@@ -208,7 +208,7 @@ void SerializeVisibleEnemies(RLProto.GameObservation obs)
+ 					var isBuilding = actor.Info.HasTraitInfo<BuildingInfo>();
+ 					if (isBuilding) buildingCount++;
+ 					// Check if visible through shroud/fog
+-					if (player.Shroud.IsVisible(actor.CenterPosition))
++					if (actor.CanBeViewedByPlayer(player))
+ 					{
+ 						var health = actor.TraitOrDefault<Health>();
+ 						var hpPercent = health != null ? (float)health.HP / health.MaxHP : 1f;
+@@ -221,6 +221,12 @@ void SerializeVisibleEnemies(RLProto.GameObservation obs)
+ 						else
+ 						{
+ 							var unit = SerializeUnit(actor, hpPercent, actor.Owner.InternalName);
++							if (actor.EffectiveOwner?.Disguised == true && !actor.Owner.IsAlliedWith(player)
++								&& actor.EffectiveOwner.ActorInfo != null)
++							{
++								unit.Type = actor.EffectiveOwner.ActorInfo.Name;
++								unit.Owner = actor.EffectiveOwner.Owner.InternalName;
++							}
+ 							obs.VisibleEnemies.Add(unit);
+ 						}
+ 					}
+@@ -458,7 +464,7 @@ void SerializeSpatialMap(RLProto.GameObservation obs)
+ 					else if (actor != player.PlayerActor)
+ 						ownUnitDensity[idx]++;
+ 				}
+-				else if (shroud.IsVisible(actor.CenterPosition))
++				else if (actor.CanBeViewedByPlayer(player))
+ 				{
+ 					if (actor.Info.HasTraitInfo<BuildingInfo>())
+ 						enemyBuildingCells[idx] = true;
+diff --git a/OpenRA.Platforms.Null/NullPlatform.cs b/OpenRA.Platforms.Null/NullPlatform.cs
+index a7e9c7b..d4c1d7a 100644
+--- a/OpenRA.Platforms.Null/NullPlatform.cs
++++ b/OpenRA.Platforms.Null/NullPlatform.cs
+@@ -8,6 +8,7 @@
+ 
+ using System;
+ using System.IO;
++using System.Runtime.InteropServices;
+ using OpenRA.Graphics;
+ using OpenRA.Primitives;
+ 
+@@ -36,10 +37,15 @@ public IFont CreateFont(byte[] data)
+ 	sealed class NullPlatformWindow : IPlatformWindow
+ 	{
+ 		readonly Size size;
++		readonly bool highResolutionTimer;
++		[DllImport("winmm.dll")] static extern uint timeBeginPeriod(uint period);
++		[DllImport("winmm.dll")] static extern uint timeEndPeriod(uint period);
+ 
+ 		public NullPlatformWindow(Size size)
+ 		{
+ 			this.size = size;
++			if (OperatingSystem.IsWindows() && Environment.GetEnvironmentVariable("OPENRA_RESEARCH_TIMER_RESOLUTION_MS") == "1")
++				highResolutionTimer = timeBeginPeriod(1) == 0;
+ 			Context = new NullGraphicsContext();
+ 		}
+ 
+@@ -73,7 +79,7 @@ public void SetHardwareCursor(IHardwareCursor cursor) { }
+ 		public void SetWindowTitle(string title) { }
+ 		public void SetRelativeMouseMode(bool mode) { }
+ 		public void SetScaleModifier(float scale) { }
+-		public void Dispose() { }
++		public void Dispose() { if (highResolutionTimer) timeEndPeriod(1); }
+ 	}
+ 
+ 	sealed class NullGraphicsContext : IGraphicsContext
+diff --git a/mods/ra/rules/rl-bot.yaml b/mods/ra/rules/rl-bot.yaml
+index fb9c8b5..45d76a4 100644
+--- a/mods/ra/rules/rl-bot.yaml
++++ b/mods/ra/rules/rl-bot.yaml
+@@ -3,7 +3,7 @@ Player:
+ 		Name: bot-rl-agent.name
+ 		Type: rl-agent
+ 		Port: 9999
+-		ObservationInterval: 9999
++		ObservationInterval: 5
+ 	ModularBot@DummyAI:
+ 		Name: Dummy (Passive)
+ 		Type: dummy

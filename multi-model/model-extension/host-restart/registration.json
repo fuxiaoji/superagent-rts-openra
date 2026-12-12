@@ -1,0 +1,43 @@
+{
+  "registered_at": "2026-11-23T18:19:34+0800",
+  "windows_shutdown": "2026-11-23T18:12:37+08:00",
+  "windows_boot": "2026-11-23T18:13:10+08:00",
+  "games": [
+    [
+      "service-recovery",
+      880316,
+      "glm-cap120"
+    ],
+    [
+      "service-recovery",
+      880316,
+      "minimax-periodic"
+    ],
+    [
+      "service-recovery",
+      880319,
+      "glm-oneworker"
+    ],
+    [
+      "service-recovery",
+      880322,
+      "glm-oneworker"
+    ],
+    [
+      "service-recovery",
+      880322,
+      "minimax-m3.1-flash"
+    ],
+    [
+      "service-recovery",
+      880324,
+      "minimax-m3.1-flash"
+    ],
+    [
+      "endpoint-recovery",
+      880301,
+      "minimax-m3.1-flash"
+    ]
+  ],
+  "rule": "After a Windows restart, preserve each unfinished service or endpoint attempt and restart exactly its original seed, route and controls. Select only cases without a native winner in both report and engine logs. Account for the interrupted attempts separately."
+}

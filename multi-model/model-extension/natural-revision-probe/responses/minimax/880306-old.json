@@ -1,0 +1,39 @@
+{
+  "seed": 880306,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "a9a7eff7c2389d279491912a84816e4e601b90971f7fae68d7379ff25a97abf6",
+  "request_sha256": "68bda28a381933ec80322108ccd7ee85095c51f36aa2346317f3294a559c42d1",
+  "started_utc": "2026-11-27T11:27:18.364174+00:00",
+  "reply": {
+    "id": "07589c17d63e243ab529bca50d6d00d4",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 15450,
+      "total_characters": 0,
+      "prompt_tokens": 13629,
+      "completion_tokens": 1821,
+      "completion_tokens_details": {
+        "reasoning_tokens": 829
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"08b50480e9d1\",\"observation_tick\":11090,\"role\":\"logistics\",\"task_version\":11,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Six harvesters, three refineries, fix, and advanced production are already present; ore is ample and the current medium tank can finish in parallel. Maintain campaign stock floors and reserve 100 while adding radar. The main assault is assembling with three tanks and 29 infantry, so request reassessment after radar and a launch-capable mixed force appear. Higher economy targets remain deferred until the V9 unlock conditions are met.\",\"python_program\":\"def decide(state):\\n    base = state.get(\\\"economy_plan\\\") or {}\\n    targets = dict(base.get(\\\"unit_targets\\\") or {})\\n    defaults = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    for k in defaults:\\n        if k not in targets:\\n            targets[k] = defaults[k]\\n    plan = {\\n        \\\"harvester_target\\\": base.get(\\\"harvester_target\\\", 6),\\n        \\\"refinery_target\\\": base.get(\\\"refinery_target\\\", 3),\\n        \\\"reserve\\\": min(100, max(0, int(base.get(\\\"reserve\\\", 100)))),\\n        \\\"unit_targets\\\": targets,\\n        \\\"tech_level\\\": \\\"advanced\\\"\\n    }\\n    units = state.get(\\\"units\\\") or []\\n    buildings = state.get(\\\"buildings\\\") or []\\n    counts = {}\\n    has_dome = False\\n    has_fix = False\\n    for u in units:\\n        t = u.get(\\\"type\\\")\\n        if u.get(\\\"can_attack\\\") and t not in (\\\"harv\\\", \\\"mcv\\\", \\\"husk\\\"):\\n            counts[t] = counts.get(t, 0) + 1\\n    for b in buildings:\\n        t = b.get(\\\"type\\\")\\n        if t == \\\"dome\\\":\\n            has_dome = True\\n        if t == \\\"fix\\\":\\n            has_fix = True\\n    tanks = counts.get(\\\"1tnk\\\", 0) + counts.get(\\\"2tnk\\\", 0) + counts.get(\\\"3tnk\\\", 0)\\n    infantry = counts.get(\\\"e1\\\", 0) + counts.get(\\\"e3\\\", 0) + counts.get(\\\"e6\\\", 0)\\n    launch_ready = tanks >= 6 and infantry >= 6\\n    if has_fix and has_dome and launch_ready:\\n        plan[\\\"harvester_target\\\"] = 8\\n        plan[\\\"refinery_target\\\"] = 4\\n        targets[\\\"e1\\\"] = max(18, targets[\\\"e1\\\"])\\n        targets[\\\"e3\\\"] = max(12, targets[\\\"e3\\\"])\\n        targets[\\\"1tnk\\\"] = max(2, targets[\\\"1tnk\\\"])\\n        targets[\\\"2tnk\\\"] = max(18, targets[\\\"2tnk\\\"])\\n        targets[\\\"3tnk\\\"] = max(18, targets[\\\"3tnk\\\"])\\n        targets[\\\"arty\\\"] = max(5, targets[\\\"arty\\\"])\\n    m = state.get(\\\"metrics\\\") or {}\\n    wake = bool(m.get(\\\"base_hp_drop\\\", 0) > 0 or m.get(\\\"harvester_loss\\\", 0) > 0)\\n    execution = state.get(\\\"task_execution\\\") or {}\\n    for task_id in execution:\\n        task = execution.get(task_id) or {}\\n        if task.get(\\\"stalled\\\"):\\n            wake = True\\n    if has_dome and launch_ready and not base.get(\\\"campaign_unlocked\\\", False):\\n        wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:32.485285+00:00",
+  "elapsed_s": 14.125
+}

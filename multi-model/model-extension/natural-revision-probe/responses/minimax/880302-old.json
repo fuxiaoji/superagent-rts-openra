@@ -1,0 +1,39 @@
+{
+  "seed": 880302,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "0006b574f6dc07ee0ca5ee2d9a7a0be15a510e6228d141e690b082e76065e324",
+  "request_sha256": "6f88291908b2e45e2b9a9e1a8d607960c67a4375b9d151527bb26e158b94b9c4",
+  "started_utc": "2026-11-27T11:26:30.837389+00:00",
+  "reply": {
+    "id": "07589be74a6ca0d60b35c6f0f3ca1bd6",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12087,
+      "total_characters": 0,
+      "prompt_tokens": 10810,
+      "completion_tokens": 1277,
+      "completion_tokens_details": {
+        "reasoning_tokens": 435
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 186
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"dffa88b84b43\",\"observation_tick\":11100,\"role\":\"logistics\",\"task_version\":11,\"strategy\":{\"objective\":\"expand\",\"logistics_directive\":\"Maintain six harvesters and three refineries with reserve 100. Preserve campaign stock floors, prioritize the in-progress 1tnk and e3, then establish radar alongside the existing repair facility. Keep parallel production funded without delaying essential defenses or infantry.\",\"tactical_directive\":\"Visible enemy infantry is threatening the forward position near cells 44-49,65-69, while several friendly units are damaged. Use a defensive screen around the northern refinery and factory area, preserve the mixed main force, and launch assault only after the required armor, artillery, and infantry composition is ready.\"},\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    eco = state.get(\\\"economy\\\", {})\\n    bal = eco.get(\\\"cash\\\", 0) + eco.get(\\\"ore\\\", 0)\\n    harv = eco.get(\\\"harvester_count\\\", 0)\\n    buildings = state.get(\\\"buildings\\\", [])\\n    procs = len([b for b in buildings if b.get(\\\"type\\\") == \\\"proc\\\"])\\n    has_fix = len([b for b in buildings if b.get(\\\"type\\\") == \\\"fix\\\"]) > 0\\n    has_dome = len([b for b in buildings if b.get(\\\"type\\\") == \\\"dome\\\"]) > 0\\n    metrics = state.get(\\\"metrics\\\", {})\\n    enemies = state.get(\\\"visible_enemies\\\", [])\\n    units = state.get(\\\"units\\\", [])\\n    plan[\\\"harvester_target\\\"] = 6 if harv < 6 else 8\\n    plan[\\\"refinery_target\\\"] = 3 if procs < 3 else 4\\n    plan[\\\"reserve\\\"] = 100 if bal < 1500 else 50\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    wake = False\\n    if metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    if not has_fix or not has_dome:\\n        wake = True\\n    if len(enemies) > 0 and metrics.get(\\\"threat_pressure\\\", 0) > 0.2:\\n        wake = True\\n    damaged = len([u for u in units if u.get(\\\"can_attack\\\", False) and u.get(\\\"hp_percent\\\", 1) < 0.4])\\n    if damaged >= 3:\\n        wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries are already present, with 1166 spendable and a damaged refinery. Keep reserve 100 and campaign stock floors, finish the current 1tnk/e3 queues, and prioritize radar plus replacement production. Visible enemy infantry is close to the forward line, so logistics must preserve defenses and request reassessment after losses or sustained pressure.\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:42.401850+00:00",
+  "elapsed_s": 11.562
+}

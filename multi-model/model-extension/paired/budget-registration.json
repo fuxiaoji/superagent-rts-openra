@@ -1,0 +1,19 @@
+{
+  "seeds": [
+    880301,
+    880304,
+    880307,
+    880310,
+    880313,
+    880316,
+    880319,
+    880322
+  ],
+  "caps": [
+    30,
+    60,
+    120
+  ],
+  "model": "glm-5.3-flash",
+  "design": "same 8 prespecified spaced starts. 60 from earlier matched cohort. All other settings fixed. All endpoints retained."
+}

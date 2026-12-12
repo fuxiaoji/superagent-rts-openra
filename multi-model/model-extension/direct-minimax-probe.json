@@ -1,0 +1,23 @@
+{
+  "nonmatch_probe": true,
+  "source_seed": 880301,
+  "source_request": "research-00001-strategy-request.json",
+  "route": "api.minimax.cn",
+  "requested_model": "MiniMax-M3.1-Flash",
+  "reply_id": "075333e41acddf5d288de0b594c000ef",
+  "returned_model": "MiniMax-M3.1-Flash",
+  "finish_reason": "stop",
+  "elapsed_seconds": 3.094,
+  "usage": {
+    "total_tokens": 4899,
+    "total_characters": 0,
+    "prompt_tokens": 4632,
+    "completion_tokens": 267,
+    "completion_tokens_details": {
+      "reasoning_tokens": 55
+    },
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    }
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "registered_utc": "2026-11-27T11:26:18.619594+00:00",
+  "source_index_sha256": "4482db14627b6bc915eda396a0eefd2154333fc178421e9c9afea99edcee691f",
+  "eligible_seeds": 24,
+  "cases": [
+    {
+      "seed": 880301,
+      "arm": "periodic",
+      "recipient_request_id": "research-00044-logistics",
+      "original_receipt": "chatcmpl-b2497ed5",
+      "episode_id": "3822adf50728",
+      "dispatch_tick": 15580,
+      "accepted_tick": 15725,
+      "old": {
+        "request_id": "research-00037-strategy",
+        "receipt": "chatcmpl-86d7b7ef",
+        "version": 7,
+        "accepted_tick": 13440,
+        "objective": "expand",
+        "logistics_directive": "Economy at 6 harvesters/3 refineries, balance 3658, power slightly negative (310/300) so finish dome then add apwr. Keep factory on 3tnk and infantry queues on e1/e3 to reach stock floors; reserve 100."
+      },
+      "new": {
+        "request_id": "research-00043-strategy",
+        "receipt": "chatcmpl-35793922",
+        "version": 8,
+        "accepted_tick": 15665,
+        "objective": "pressure",
+        "logistics_directive": "Economy at 6 harvesters/3 refineries, balance 4221, power 500/430. Finish weap in build queue, keep v2rl rolling, then continue 3tnk plus e1/e3 toward stock floors; reserve 100."
+      },
+      "messages_sha256": {
+        "old": "37dc76a457506f371d30f059a6ebc9fca56fc234cffb33801801f4ca5def1317",
+        "new": "b54d5380233fc6af66cf6fa577fe2f2aa48802a7834d588460b26ec691d4e670"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "f5352e9f5395cfa35663233783c4086e2d6a7ddca08943db64a7808850c541f4",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "old",
+        "new",
+        "repeat"
+      ]
+    },
+    {
+      "seed": 880302,
+      "arm": "periodic",
+      "recipient_request_id": "research-00032-logistics",
+      "original_receipt": "chatcmpl-702b8f34",
+      "episode_id": "dffa88b84b43",
+      "dispatch_tick": 11100,
+      "accepted_tick": 11220,
+      "old": {
+        "request_id": "research-00025-strategy",
+        "receipt": "chatcmpl-f7dec186",
+        "version": 5,
+        "accepted_tick": 8940,
+        "objective": "expand",
+        "logistics_directive": "Grow to 6 harvesters/3 refineries; keep reserve 100 and campaign floors. Finish harv (93%) and e3, then build fix+dome to unlock staged economy growth; keep 1tnk/2tnk/arty production flowing."
+      },
+      "new": {
+        "request_id": "research-00031-strategy",
+        "receipt": "chatcmpl-4e2a5f19",
+        "version": 6,
+        "accepted_tick": 11180,
+        "objective": "defend",
+        "logistics_directive": "Keep 6 harvesters/3 refineries and reserve 100. Finish fix, then dome to unlock staged growth; keep 1tnk/2tnk/arty/e1/e3 production flowing per campaign floors."
+      },
+      "messages_sha256": {
+        "old": "0006b574f6dc07ee0ca5ee2d9a7a0be15a510e6228d141e690b082e76065e324",
+        "new": "9d7f1432d56b0ffac1d45134960f6336066fffb0c84c2979ae3c1cde8c171b6f"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "6a952b2c7dafa646e857d33d39c2b2a62b5085ea5c0ce3a76786b736551e24b5",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "new",
+        "old",
+        "repeat"
+      ]
+    },
+    {
+      "seed": 880303,
+      "arm": "periodic",
+      "recipient_request_id": "research-00038-logistics",
+      "original_receipt": "chatcmpl-fa1f67d8",
+      "episode_id": "461c4caf3b34",
+      "dispatch_tick": 13385,
+      "accepted_tick": 13515,
+      "old": {
+        "request_id": "research-00031-strategy",
+        "receipt": "chatcmpl-7179238e",
+        "version": 6,
+        "accepted_tick": 11235,
+        "objective": "expand",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with 481 spendable and no power deficit. Keep infantry and 3tnk queues running; finish the tsla (81%) and 3tnk (85%). Build fix and dome next to unlock staged economy (7/4) and repair-based launches; add a fourth ftur only if threat rises."
+      },
+      "new": {
+        "request_id": "research-00037-strategy",
+        "receipt": "chatcmpl-ea4aef7a",
+        "version": 7,
+        "accepted_tick": 13465,
+        "objective": "pressure",
+        "logistics_directive": "Economy at 6 harvesters/3 refineries, power fine, fix built. Keep weap producing 3tnk (71%) and add v2rl/arty for siege; build dome next to unlock staged economy (7/4) and repair-based launches. Maintain infantry floors e1:18/e3:12."
+      },
+      "messages_sha256": {
+        "old": "b40f9d46562a1b52c2512490d867bc0b02a36c46a931da73aadc740e595f6f25",
+        "new": "63d68e8d0a26c5a569e9c54f100088342e9f434c4e1954cec7ebc6af5c01e921"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "9e68605c28fb6182d5454b65b967ac0c53e7d97b664d4284f4f604215d9cc505",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "new",
+        "repeat",
+        "old"
+      ]
+    },
+    {
+      "seed": 880304,
+      "arm": "periodic",
+      "recipient_request_id": "research-00056-logistics",
+      "original_receipt": "chatcmpl-7b7932ad",
+      "episode_id": "55a7de4f70a5",
+      "dispatch_tick": 20095,
+      "accepted_tick": 20225,
+      "old": {
+        "request_id": "research-00049-strategy",
+        "receipt": "chatcmpl-93d9a0bf",
+        "version": 9,
+        "accepted_tick": 17915,
+        "objective": "expand",
+        "logistics_directive": "Keep 6 harvesters/3 refineries, reserve 100, campaign floors. Build dome (fix exists) to unlock staged economy expansion, then fourth refinery and extra harvesters. Keep 2tnk/3tnk and infantry production flowing; add arty once unlocked."
+      },
+      "new": {
+        "request_id": "research-00055-strategy",
+        "receipt": "chatcmpl-83056bf0",
+        "version": 10,
+        "accepted_tick": 20170,
+        "objective": "pressure",
+        "logistics_directive": "Hold 6 harvesters/3 refineries, reserve 100, campaign floors. Keep 2tnk/e1/e3 production flowing; arty queue finishing. No new buildings needed; bank for replacements and a fourth refinery later."
+      },
+      "messages_sha256": {
+        "old": "af266d61ec5fad4835b0a154dc83f809c691dec5a3270329b37adc6055a13b47",
+        "new": "1fdcb81688650c6df597232b92fe2b28aa2c37d95c7c0929d3ac1f028d38e351"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "14b2fc8d1c4f1433f060a6aba9f28c9aea6b2503f2f52b6bac8a6c55071f88de",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "repeat",
+        "new",
+        "old"
+      ]
+    },
+    {
+      "seed": 880305,
+      "arm": "periodic",
+      "recipient_request_id": "research-00008-logistics",
+      "original_receipt": "chatcmpl-dce82ba1",
+      "episode_id": "11eec2eea0b0",
+      "dispatch_tick": 2210,
+      "accepted_tick": 2305,
+      "old": {
+        "request_id": "research-00001-strategy",
+        "receipt": "chatcmpl-38d3b18b",
+        "version": 1,
+        "accepted_tick": 80,
+        "objective": "pressure",
+        "logistics_directive": "Deploy MCV, build power/refinery/barracks, then two refineries and factory; grow covered income toward 6 harvesters/3 refineries, keep reserve low, field mixed armor and artillery."
+      },
+      "new": {
+        "request_id": "research-00007-strategy",
+        "receipt": "chatcmpl-78f27628",
+        "version": 2,
+        "accepted_tick": 2295,
+        "objective": "expand",
+        "logistics_directive": "Finish second refinery, add war factory, grow covered income toward 6 harvesters/3 refineries, keep reserve 100, then fix+dome before tech expansion."
+      },
+      "messages_sha256": {
+        "old": "fc68394f6826041383c762fd046ec801261a364b3c908d410ea3559827ed3398",
+        "new": "416bb119c07f10043d1530cc22f9bca8eb9e0dfdac9ac9441681f66a7a92028a"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "545baa7f74244f7a380a411d3ae85f197c9e9e46ac9b5c39ce768cb2e56568cd",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "new",
+        "repeat",
+        "old"
+      ]
+    },
+    {
+      "seed": 880306,
+      "arm": "periodic",
+      "recipient_request_id": "research-00032-logistics",
+      "original_receipt": "chatcmpl-59d79ffd",
+      "episode_id": "08b50480e9d1",
+      "dispatch_tick": 11090,
+      "accepted_tick": 11185,
+      "old": {
+        "request_id": "research-00025-strategy",
+        "receipt": "chatcmpl-6846b644",
+        "version": 5,
+        "accepted_tick": 8930,
+        "objective": "expand",
+        "logistics_directive": "Keep harv queue running to reach 6 harvesters and 3 covered refineries; add fix and dome when affordable to unlock staged economy; keep reserve near 100 and e1/e3 replenishment flowing."
+      },
+      "new": {
+        "request_id": "research-00031-strategy",
+        "receipt": "chatcmpl-2d2c97a0",
+        "version": 6,
+        "accepted_tick": 11165,
+        "objective": "pressure",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with fix built; keep 2tnk queue running and add arty/v2rl once dome is up to unlock staged economy. Keep reserve near 100, replenish e1/e3 floors."
+      },
+      "messages_sha256": {
+        "old": "a9a7eff7c2389d279491912a84816e4e601b90971f7fae68d7379ff25a97abf6",
+        "new": "65a6a5195f74a53d5ae19bcf263209b58da8c8b679ad96db404699d8d58186e2"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "5c176570b62a57cde84f670961746f1ab428c85685413966258782187ea4435e",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "old",
+        "repeat",
+        "new"
+      ]
+    },
+    {
+      "seed": 880307,
+      "arm": "periodic",
+      "recipient_request_id": "research-00044-logistics",
+      "original_receipt": "chatcmpl-d43ed715",
+      "episode_id": "95a48e1adab3",
+      "dispatch_tick": 15615,
+      "accepted_tick": 15745,
+      "old": {
+        "request_id": "research-00037-strategy",
+        "receipt": "chatcmpl-0d908373",
+        "version": 7,
+        "accepted_tick": 13455,
+        "objective": "expand",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with fix and dome built. Power is drained 410 vs 400 provided, so build apwr immediately to unblock production, keep reserve 100 and campaign floors, continue 3tnk and e3 queues, then add v2rl/arty for siege."
+      },
+      "new": {
+        "request_id": "research-00043-strategy",
+        "receipt": "chatcmpl-79b26966",
+        "version": 8,
+        "accepted_tick": 15695,
+        "objective": "pressure",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with fix, dome and apwr built; power is adequate (600 vs 410). Keep reserve 100 and campaign floors, continue 3tnk/e3 queues, add v2rl and repair damaged vehicles at fix."
+      },
+      "messages_sha256": {
+        "old": "64add4b4e603a362ef26d7ec8a582e0ffbbf8a10e2de47f8d95846a69cb4ea09",
+        "new": "58daf2c975f1df5a0c234e7d3869c7e87b680ed0c1d9c5d0a86f5638a783b6ea"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "eebf56b25b1850b9780ba2ffaf379decad6ee775089cbd4dae7f2f5040f9f1c1",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "old",
+        "new",
+        "repeat"
+      ]
+    },
+    {
+      "seed": 880308,
+      "arm": "periodic",
+      "recipient_request_id": "research-00038-logistics",
+      "original_receipt": "chatcmpl-64d91c88",
+      "episode_id": "6a29b70db7b3",
+      "dispatch_tick": 13360,
+      "accepted_tick": 13475,
+      "old": {
+        "request_id": "research-00031-strategy",
+        "receipt": "chatcmpl-47411e75",
+        "version": 6,
+        "accepted_tick": 11235,
+        "objective": "expand",
+        "logistics_directive": "Finish dome, keep tsla and 3tnk production flowing; maintain e1/e3/ftrk replenishment floors and add artillery/v2rl once factory capacity allows; keep 6 harvesters/3 refineries covered."
+      },
+      "new": {
+        "request_id": "research-00037-strategy",
+        "receipt": "chatcmpl-a5d10c24",
+        "version": 7,
+        "accepted_tick": 13470,
+        "objective": "pressure",
+        "logistics_directive": "Keep 6 harvesters/3 refineries covered, finish apwr, continue 3tnk and infantry replenishment; add v2rl/arty once factory frees; reserve 100."
+      },
+      "messages_sha256": {
+        "old": "3d9ccd5b3a1fff4e28c19c36a1115adac1ea47b3a474071644705605cecd2f2f",
+        "new": "928279418970055f653460e1a29933b0530c82a03c63c675feeccf4a5a3c1206"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "74dc38cede2d1f856de25aa0a5a7dbc23f20397f5f0d8df26cc43edf07da0898",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "new",
+        "old",
+        "repeat"
+      ]
+    },
+    {
+      "seed": 880309,
+      "arm": "periodic",
+      "recipient_request_id": "research-00008-logistics",
+      "original_receipt": "chatcmpl-c9af6d28",
+      "episode_id": "d59bc44bd13b",
+      "dispatch_tick": 2230,
+      "accepted_tick": 2380,
+      "old": {
+        "request_id": "research-00001-strategy",
+        "receipt": "chatcmpl-0bdc0c0f",
+        "version": 1,
+        "accepted_tick": 85,
+        "objective": "pressure",
+        "logistics_directive": "Deploy MCV, open power/refinery/barracks/two refineries/factory, then covered third refinery and workers toward 6 harvesters/3 refineries; keep reserve 100 and advanced tech."
+      },
+      "new": {
+        "request_id": "research-00007-strategy",
+        "receipt": "chatcmpl-4b4b0676",
+        "version": 2,
+        "accepted_tick": 2330,
+        "objective": "expand",
+        "logistics_directive": "Continue opening build order: second refinery completing, then barracks infantry, war factory, covered third refinery and harvesters toward 6/3; keep reserve 100 and advanced tech."
+      },
+      "messages_sha256": {
+        "old": "505ac2c66761593776298e65d00938a2feebc8c5b2726600bcdb3e3d253bb8cc",
+        "new": "d2487d83427597fe4643ab3052a62e8444c1c497315750209fc3a5b95fa23029"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "6117f9b96169114f3305e27a7d3eda38e8881bedb7170a0902704b209253598e",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "repeat",
+        "old",
+        "new"
+      ]
+    },
+    {
+      "seed": 880310,
+      "arm": "periodic",
+      "recipient_request_id": "research-00026-logistics",
+      "original_receipt": "chatcmpl-d790df50",
+      "episode_id": "92c5e5cb1914",
+      "dispatch_tick": 8860,
+      "accepted_tick": 8980,
+      "old": {
+        "request_id": "research-00019-strategy",
+        "receipt": "chatcmpl-7ae6858b",
+        "version": 4,
+        "accepted_tick": 6725,
+        "objective": "expand",
+        "logistics_directive": "Finish power, keep harv queue running toward 6 harvesters/3 refineries, replenish e1/e3, build 2tnk/arty stocks; reserve 100; add fix+dome to unlock staged economy growth."
+      },
+      "new": {
+        "request_id": "research-00025-strategy",
+        "receipt": "chatcmpl-5613fa6c",
+        "version": 5,
+        "accepted_tick": 8950,
+        "objective": "pressure",
+        "logistics_directive": "Finish fix, then dome to unlock staged growth; keep 1tnk queue running toward tank stocks, replenish e1/e3 to floors, reserve 100, 6 harvesters/3 refineries already met."
+      },
+      "messages_sha256": {
+        "old": "8857fb32a0e66bf4501916458d8568f3ffb9f839a1ff1ce1eadac71fd786f5f7",
+        "new": "6b10dcd5a73122e525202ea382867faef022ac73f831c331b4912066860b4816"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "3f44f549e7142f042c396ed29d4c6d3d5fcff3bbfe8e13d21739b414c7bce742",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "repeat",
+        "old",
+        "new"
+      ]
+    },
+    {
+      "seed": 880311,
+      "arm": "periodic",
+      "recipient_request_id": "research-00044-logistics",
+      "original_receipt": "chatcmpl-8c512795",
+      "episode_id": "e6bba4b4ca07",
+      "dispatch_tick": 15655,
+      "accepted_tick": 15770,
+      "old": {
+        "request_id": "research-00037-strategy",
+        "receipt": "chatcmpl-e23e7917",
+        "version": 7,
+        "accepted_tick": 13515,
+        "objective": "expand",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with 5995 spendable; finish dome (90%), keep 3tnk flowing, then add v2rl/arty and maintain e1/e3 floors. Power is drained (390/300): build another powr before more tech."
+      },
+      "new": {
+        "request_id": "research-00043-strategy",
+        "receipt": "chatcmpl-faff0c79",
+        "version": 8,
+        "accepted_tick": 15740,
+        "objective": "pressure",
+        "logistics_directive": "Economy is at 6/6 harvesters and 3 refineries with 3552 spendable; keep 3tnk and v2rl flowing to grow the main cohort toward a V52 launch mix (6 tanks/2 arty/6 inf or 28 combat). Maintain e1/e3 floors, keep reserve at 100, no new refineries needed."
+      },
+      "messages_sha256": {
+        "old": "d4a1950e89011e85a80af7aed7d8909e9265bf7c93020625139ffadbd5b77a8d",
+        "new": "932bad4f8713082199b17f45813be586d8a8096794104a70cfeaf11e7cbd9fa1"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "965d47869a1f43e734f7d007df5f7281048bd78786c36cda97983d334058298d",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "repeat",
+        "new",
+        "old"
+      ]
+    },
+    {
+      "seed": 880312,
+      "arm": "program",
+      "recipient_request_id": "research-00014-logistics",
+      "original_receipt": "chatcmpl-13d37c4a",
+      "episode_id": "3187bb6de25f",
+      "dispatch_tick": 11890,
+      "accepted_tick": 12065,
+      "old": {
+        "request_id": "research-00010-strategy",
+        "receipt": "chatcmpl-fffff414",
+        "version": 4,
+        "accepted_tick": 9000,
+        "objective": "expand",
+        "logistics_directive": "Third refinery nearly done; keep 6 harvesters/3 refineries, reserve 100, campaign floors. Build fix+dome next to unlock staged economy bounds, then armor from weap (2tnk/3tnk) and arty to reach a V52 launch composition."
+      },
+      "new": {
+        "request_id": "research-00013-strategy",
+        "receipt": "chatcmpl-dff18d20",
+        "version": 5,
+        "accepted_tick": 12010,
+        "objective": "pressure",
+        "logistics_directive": "Economy is at 6 harvesters/3 refineries with 3566 ore and dome+tsla+3tnk in production. Finish dome to unlock staged economy bounds, keep reserve 100, continue armor (3tnk/2tnk) and arty toward a V52 launch composition; add a fourth refinery only after unlock."
+      },
+      "messages_sha256": {
+        "old": "39dee440ad5f6b4dc2aa624c51cb9309420cec7ab2a24d976271dc4b4d56cb1e",
+        "new": "5d7a3bedc7c4947cd8b8cc1044ef25135baf81f9015e53be8e5da41892f92e1a"
+      },
+      "source_sha256": {
+        "programmable_command_v8.py": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+        "programmable_command_v9.py": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c",
+        "economy_v2.py": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638"
+      },
+      "original_payload_sha256": "7087dc9a080d1ce9bb41f29ace579d53a07562b48becc2ad0ea3140196037c41",
+      "original_settings": {
+        "model": "glm-5.3-flash",
+        "max_tokens": 8192,
+        "temperature": 0,
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "low"
+      },
+      "order": [
+        "old",
+        "repeat",
+        "new"
+      ]
+    }
+  ],
+  "sampling": "First twelve eligible seeds ascending. Within seed use historical index arm order periodic,event,program and earliest dispatch within arm. An accepted, nonzero-version, receipted logistics call must cross an accepted strategy replacement with a changed objective and full directive. Use the last accepted replacement strictly between dispatch and return. The downstream answer, historical performance and fresh outputs are not selection inputs.",
+  "intervention": "Exact original V9 system message, original sender text, frozen legal observation and JSON serialization. Change only based_on_strategy_version and state.strategy.objective/logistics_directive. Preserve tactical_directive, old game feedback/history, identity and all other fields. Repeat is a separate fresh request with the identical old payload. No analyst condition label or sibling answer is sent. The recipient sees the operational version number as in the game. Each of six within-game orderings occurs exactly twice. Queries are stateless.",
+  "service": "Try first scheduled original V9 request on the historical GLM Go endpoint, with archived model/settings and ordinary authorization only. If denied or unavailable, retain the attempt and run the entire frozen schedule on the direct MiniMax subscription (temperature 1, low effort, 8192 tokens, JSON, same messages). No alternate client identity/session header, no DeepSeek, no response-based retry or substitution. Retain every final answer and failure. Up to two independent seeds concurrently, serial within each seed. Honor provider throttling.",
+  "endpoints": "Primary per valid triplet: Hamming distance over 12 effective macro-plan coordinates (three integers, tech level and eight target stocks). Contrast d(old,new) minus d(old,repeat); positive/negative/tied seeds and exact two-sided sign test excluding ties. Also report proposal distances, fraction of pairs with any effective/proposal difference, per-field changes and signed numeric deltas. Missing proposed stock counts correspond to zero. Fixed legal V9 campaign normalization is applied at the original dispatch unlock state: V8 clamps/floors and V9 staging of four scalar targets. Unit-stocks above floors survive staging in the pinned implementation. Report counts of every failure and valid denominators. Plan and required source presence/identity are checked; returned Python is saved and never executed. No simulated game outcome, actual instruction use, or engine execution is inferred."
+}

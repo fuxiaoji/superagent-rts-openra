@@ -1,0 +1,86 @@
+{
+  "games": [
+    [
+      880301,
+      "minimax-periodic"
+    ],
+    [
+      880301,
+      "minimax-event"
+    ],
+    [
+      880304,
+      "minimax-event"
+    ],
+    [
+      880304,
+      "minimax-periodic"
+    ],
+    [
+      880307,
+      "minimax-periodic"
+    ],
+    [
+      880307,
+      "minimax-event"
+    ],
+    [
+      880310,
+      "minimax-event"
+    ],
+    [
+      880310,
+      "minimax-periodic"
+    ],
+    [
+      880313,
+      "minimax-periodic"
+    ],
+    [
+      880313,
+      "minimax-event"
+    ],
+    [
+      880316,
+      "minimax-event"
+    ],
+    [
+      880316,
+      "minimax-periodic"
+    ],
+    [
+      880319,
+      "minimax-periodic"
+    ],
+    [
+      880319,
+      "minimax-event"
+    ],
+    [
+      880322,
+      "minimax-event"
+    ],
+    [
+      880322,
+      "minimax-periodic"
+    ]
+  ],
+  "seed_rule": "Every fourth GLM seed plus four interleaved starts (303,311,315,323) for DeepSeek. All 24 for MiniMax and resident. Prior GLM results known before allocation.",
+  "map": "Crossfire",
+  "opponent": "stock Rush",
+  "wake": "periodic/event by listed arm",
+  "config": "Maximum 60 HTTP requests, 8192 maximum output tokens, 110s timeout, 3 role workers, V9 local programs, no game pause. DeepSeek nonthinking and MiniMax low effort.",
+  "baseline": "Resident only, same V9 skills, no live provider.",
+  "workers": 3,
+  "deepseek_ceiling_per_game_cny": 2,
+  "outcome": "native win before 3000 wall seconds",
+  "contrasts": "Matched model substitution on common seeds and paired comparison against resident-only on same seeds. Backend includes service delay and decoding configuration. Shared GLM cohort from previous day.",
+  "endpoints": [
+    "wins",
+    "accepted plans",
+    "program installs",
+    "service latency",
+    "time to first local macro divergence"
+  ],
+  "errors": "Report service outages and missing completions; no silent seed replacement."
+}

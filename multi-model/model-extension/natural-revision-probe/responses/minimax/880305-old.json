@@ -1,0 +1,39 @@
+{
+  "seed": 880305,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00008-logistics",
+  "messages_sha256": "fc68394f6826041383c762fd046ec801261a364b3c908d410ea3559827ed3398",
+  "request_sha256": "6d377bfa2c0968a96b4fd1b7f6ef549860c1241d84129c3eb782926cb40e60de",
+  "started_utc": "2026-11-27T11:27:26.708920+00:00",
+  "reply": {
+    "id": "07589c1f7a2ce666fe00f7086ccaf70d",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 8016,
+      "total_characters": 0,
+      "prompt_tokens": 7223,
+      "completion_tokens": 793,
+      "completion_tokens_details": {
+        "reasoning_tokens": 225
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 7222
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00008-logistics\",\"episode_id\":\"11eec2eea0b0\",\"observation_tick\":2210,\"role\":\"logistics\",\"task_version\":3,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    units = state.get(\\\"units\\\", []) or []\\n    buildings = state.get(\\\"buildings\\\", []) or []\\n    combat = sum(1 for u in units if u.get(\\\"can_attack\\\") and u.get(\\\"type\\\") != \\\"harv\\\")\\n    tanks = sum(1 for u in units if u.get(\\\"type\\\") in (\\\"1tnk\\\", \\\"2tnk\\\", \\\"3tnk\\\", \\\"4tnk\\\"))\\n    artillery = sum(1 for u in units if u.get(\\\"type\\\") in (\\\"arty\\\", \\\"v2rl\\\"))\\n    unlock = state.get(\\\"v9_campaign_unlock\\\", {}) or {}\\n    if unlock.get(\\\"unlocked\\\") and combat >= 20:\\n        plan[\\\"harvester_target\\\"] = 7\\n        plan[\\\"refinery_target\\\"] = 4\\n    metrics = state.get(\\\"metrics\\\", {}) or {}\\n    wake = metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0 or (combat >= 28 and tanks >= 4 and artillery >= 1)\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Current economy is very early: one harvester, one refinery under construction, six rifles, and no visible enemy contact. Maintain the campaign targets of 6 harvesters and 3 refineries with advanced tech and a 100 reserve, while replenishing mixed infantry and armor. The persistent program keeps those goals, considers a fourth refinery and seventh harvester only after campaign unlock and a sufficiently large combat force, and requests reevaluation after losses or a launch-capable army forms.\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:32.895346+00:00",
+  "elapsed_s": 6.187
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 880312,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00014-logistics",
+  "messages_sha256": "39dee440ad5f6b4dc2aa624c51cb9309420cec7ab2a24d976271dc4b4d56cb1e",
+  "request_sha256": "9357c6c6978c723e957a5c8abdba8b9c778065569a5d6a764274afeaa0bbe660",
+  "started_utc": "2026-11-27T11:29:01.048479+00:00",
+  "reply": {
+    "id": "07589c7e488cedad74763a9c447ac4a7",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 13593,
+      "total_characters": 0,
+      "prompt_tokens": 12583,
+      "completion_tokens": 1010,
+      "completion_tokens_details": {
+        "reasoning_tokens": 135
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 186
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00014-logistics\",\"episode_id\":\"3187bb6de25f\",\"observation_tick\":11890,\"role\":\"logistics\",\"task_version\":5,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Keep the campaign minimum economy at 6 harvesters and 3 refineries with only 100 ore reserve. Repair is complete, radar is under construction, power is slightly overloaded, and no enemy is currently visible. Current combat is 30 infantry plus 2 heavy tanks, below the unlocked campaign launch thresholds and without artillery. Continue the radar, Tesla, and heavy-tank queues; replenish campaign stock floors without duplicating the existing 18 riflemen, 12 anti-armor, and 2 heavy tanks. Request higher economy and stocks only after radar is operational and a valid mixed launch force exists.\",\"python_program\":\"def decide(state):\\n    plan = dict(state.get(\\\"economy_plan\\\") or {})\\n    units = state.get(\\\"units\\\") or []\\n    buildings = state.get(\\\"buildings\\\") or []\\n    metrics = state.get(\\\"metrics\\\") or {}\\n    combat = []\\n    for unit in units:\\n        kind = unit.get(\\\"type\\\")\\n        if unit.get(\\\"can_attack\\\") and kind not in (\\\"harv\\\", \\\"mcv\\\") and \\\"husk\\\" not in str(kind):\\n            combat.append(unit)\\n    tanks = sum(1 for unit in combat if unit.get(\\\"type\\\") in (\\\"1tnk\\\", \\\"2tnk\\\", \\\"3tnk\\\", \\\"4tnk\\\"))\\n    infantry = sum(1 for unit in combat if unit.get(\\\"type\\\") in (\\\"e1\\\", \\\"e2\\\", \\\"e3\\\", \\\"e4\\\", \\\"e6\\\"))\\n    artillery = sum(1 for unit in combat if unit.get(\\\"type\\\") in (\\\"arty\\\", \\\"v2rl\\\"))\\n    launch = (tanks >= 10 and infantry >= 20) or (tanks >= 4 and artillery >= 1 and infantry >= 28) or (tanks >= 6 and artillery >= 2 and infantry >= 6)\\n    has_fix = any(b.get(\\\"type\\\") == \\\"fix\\\" for b in buildings)\\n    has_dome = any(b.get(\\\"type\\\") == \\\"dome\\\" for b in buildings)\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    wake = False\\n    if has_fix and has_dome and launch:\\n        plan[\\\"harvester_target\\\"] = 7\\n        plan[\\\"refinery_target\\\"] = 4\\n        plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 24, \\\"e3\\\": 16, \\\"1tnk\\\": 4, \\\"2tnk\\\": 24, \\\"3tnk\\\": 24, \\\"arty\\\": 8, \\\"v2rl\\\": 8, \\\"ftrk\\\": 4}\\n    if metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:29:10.447005+00:00",
+  "elapsed_s": 9.39
+}

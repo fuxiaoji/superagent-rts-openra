@@ -1,0 +1,707 @@
+{
+  "suite": "natural-unlock-minimax",
+  "model": "MiniMax-M3.1-Flash",
+  "protocol_sha256": "746db2bd07dadcc666ab49fc861ab3822f646704a58c1b0a1d89771970a1a4ea",
+  "corroboration_protocol_sha256": "4e65d388211befd181c1e101362afc2c817bf1df2f621ce88a1ac0dba402dc34",
+  "delivery_protocol_sha256": "db95cd62fff73fd765932f822c8f51a4b422c621d22cd140ab1b3ab75da79cf3",
+  "assigned": 16,
+  "analyzed": 16,
+  "missing": [],
+  "all": {
+    "installations": 114,
+    "verified_installations": 114,
+    "games": 16,
+    "normalization_receipts": 17,
+    "verified_install_interval": 16,
+    "effective_changed": 15,
+    "first_later_sample_available": 15,
+    "first_later_sample_matches": 15,
+    "source_verified_effective_changes": 15,
+    "effective_changes_from_explicit_refresh": 3,
+    "effective_changes_from_ordinary_first": 2,
+    "effective_changes_from_ordinary_later": 10,
+    "effective_unchanged": 2,
+    "sample_and_install_interval": 1,
+    "source_verified_changes_with_same_tick_sample": 1,
+    "events_increasing_stock_targets": 3,
+    "increased_item_targets": 5,
+    "excluded_order_overlaps": 0,
+    "unique_witness_orders": 2,
+    "witness_orders_from_ordinary_first": 1,
+    "queue_entered": 2,
+    "placement_submission": 1,
+    "new_actor": 2,
+    "net_growth": 2,
+    "witness_orders_with_queue_exit_observed": 2,
+    "queue_exit_new_actor": 2,
+    "witness_orders_from_ordinary_later": 1,
+    "prior_unobserved": 0,
+    "harvester_first_id_with_concurrent_refinery": 0,
+    "first_id_appeared_while_item_still_queued": 0,
+    "games_with_verified_changes": 5,
+    "seeds_with_verified_changes": 5,
+    "unmatched": {},
+    "game_end_states": {
+      "terminal_lose": 10,
+      "terminal_win": 5,
+      "other:failed": 1
+    },
+    "source_verified_changes_by_end_state": {
+      "terminal_lose": 8,
+      "other:failed": 5,
+      "terminal_win": 2
+    }
+  },
+  "before_unlock": {
+    "games": 16,
+    "normalization_receipts": 0,
+    "source_verified_effective_changes": 0,
+    "effective_changed": 0,
+    "effective_unchanged": 0,
+    "increased_item_targets": 0,
+    "unique_witness_orders": 0,
+    "queue_entered": 0,
+    "placement_submission": 0,
+    "new_actor": 0,
+    "net_growth": 0,
+    "excluded_order_overlaps": 0,
+    "source_verified_changes_with_same_tick_sample": 0,
+    "prior_unobserved": 0,
+    "queue_exit_new_actor": 0,
+    "harvester_first_id_with_concurrent_refinery": 0,
+    "first_id_appeared_while_item_still_queued": 0,
+    "games_with_verified_changes": 0,
+    "seeds_with_verified_changes": 0,
+    "unmatched": {},
+    "game_end_states": {
+      "terminal_lose": 10,
+      "terminal_win": 5,
+      "other:failed": 1
+    },
+    "source_verified_changes_by_end_state": {}
+  },
+  "grace": {
+    "games": 16,
+    "normalization_receipts": 0,
+    "source_verified_effective_changes": 0,
+    "effective_changed": 0,
+    "effective_unchanged": 0,
+    "increased_item_targets": 0,
+    "unique_witness_orders": 0,
+    "queue_entered": 0,
+    "placement_submission": 0,
+    "new_actor": 0,
+    "net_growth": 0,
+    "excluded_order_overlaps": 0,
+    "source_verified_changes_with_same_tick_sample": 0,
+    "prior_unobserved": 0,
+    "queue_exit_new_actor": 0,
+    "harvester_first_id_with_concurrent_refinery": 0,
+    "first_id_appeared_while_item_still_queued": 0,
+    "games_with_verified_changes": 0,
+    "seeds_with_verified_changes": 0,
+    "unmatched": {},
+    "game_end_states": {
+      "terminal_lose": 10,
+      "terminal_win": 5,
+      "other:failed": 1
+    },
+    "source_verified_changes_by_end_state": {}
+  },
+  "active": {
+    "games": 16,
+    "normalization_receipts": 17,
+    "verified_install_interval": 16,
+    "effective_changed": 15,
+    "first_later_sample_available": 15,
+    "first_later_sample_matches": 15,
+    "source_verified_effective_changes": 15,
+    "effective_changes_from_explicit_refresh": 3,
+    "effective_changes_from_ordinary_first": 2,
+    "effective_changes_from_ordinary_later": 10,
+    "effective_unchanged": 2,
+    "sample_and_install_interval": 1,
+    "source_verified_changes_with_same_tick_sample": 1,
+    "events_increasing_stock_targets": 3,
+    "increased_item_targets": 5,
+    "excluded_order_overlaps": 0,
+    "unique_witness_orders": 2,
+    "witness_orders_from_ordinary_first": 1,
+    "queue_entered": 2,
+    "placement_submission": 1,
+    "new_actor": 2,
+    "net_growth": 2,
+    "witness_orders_with_queue_exit_observed": 2,
+    "queue_exit_new_actor": 2,
+    "witness_orders_from_ordinary_later": 1,
+    "prior_unobserved": 0,
+    "harvester_first_id_with_concurrent_refinery": 0,
+    "first_id_appeared_while_item_still_queued": 0,
+    "games_with_verified_changes": 5,
+    "seeds_with_verified_changes": 5,
+    "unmatched": {},
+    "game_end_states": {
+      "terminal_lose": 10,
+      "terminal_win": 5,
+      "other:failed": 1
+    },
+    "source_verified_changes_by_end_state": {
+      "terminal_lose": 8,
+      "other:failed": 5,
+      "terminal_win": 2
+    }
+  },
+  "by_arm": {
+    "StrictWait": {
+      "installations": 55,
+      "verified_installations": 55,
+      "games": 8,
+      "normalization_receipts": 3,
+      "verified_install_interval": 3,
+      "effective_unchanged": 1,
+      "first_later_sample_available": 3,
+      "first_later_sample_matches": 3,
+      "effective_changed": 2,
+      "source_verified_effective_changes": 2,
+      "effective_changes_from_ordinary_first": 1,
+      "events_increasing_stock_targets": 2,
+      "increased_item_targets": 4,
+      "excluded_order_overlaps": 0,
+      "unique_witness_orders": 2,
+      "witness_orders_from_ordinary_first": 1,
+      "queue_entered": 2,
+      "placement_submission": 1,
+      "new_actor": 2,
+      "net_growth": 2,
+      "witness_orders_with_queue_exit_observed": 2,
+      "queue_exit_new_actor": 2,
+      "effective_changes_from_ordinary_later": 1,
+      "witness_orders_from_ordinary_later": 1,
+      "source_verified_changes_with_same_tick_sample": 0,
+      "prior_unobserved": 0,
+      "harvester_first_id_with_concurrent_refinery": 0,
+      "first_id_appeared_while_item_still_queued": 0,
+      "games_with_verified_changes": 1,
+      "seeds_with_verified_changes": 1,
+      "unmatched": {},
+      "game_end_states": {
+        "terminal_lose": 4,
+        "terminal_win": 4
+      },
+      "source_verified_changes_by_end_state": {
+        "terminal_win": 2
+      }
+    },
+    "StrictRefresh": {
+      "installations": 59,
+      "verified_installations": 59,
+      "normalization_receipts": 14,
+      "verified_install_interval": 13,
+      "effective_changed": 13,
+      "first_later_sample_available": 12,
+      "first_later_sample_matches": 12,
+      "source_verified_effective_changes": 13,
+      "effective_changes_from_explicit_refresh": 3,
+      "games": 8,
+      "effective_changes_from_ordinary_first": 1,
+      "effective_changes_from_ordinary_later": 9,
+      "sample_and_install_interval": 1,
+      "source_verified_changes_with_same_tick_sample": 1,
+      "events_increasing_stock_targets": 1,
+      "increased_item_targets": 1,
+      "excluded_order_overlaps": 0,
+      "effective_unchanged": 1,
+      "unique_witness_orders": 0,
+      "queue_entered": 0,
+      "placement_submission": 0,
+      "new_actor": 0,
+      "net_growth": 0,
+      "prior_unobserved": 0,
+      "queue_exit_new_actor": 0,
+      "harvester_first_id_with_concurrent_refinery": 0,
+      "first_id_appeared_while_item_still_queued": 0,
+      "games_with_verified_changes": 4,
+      "seeds_with_verified_changes": 4,
+      "unmatched": {},
+      "game_end_states": {
+        "terminal_lose": 6,
+        "other:failed": 1,
+        "terminal_win": 1
+      },
+      "source_verified_changes_by_end_state": {
+        "terminal_lose": 8,
+        "other:failed": 5
+      }
+    }
+  },
+  "first_examples_in_registered_order": {
+    "net_stock_growth": {
+      "seed": 973808,
+      "arm": "StrictWait",
+      "phase": "active",
+      "owner": "research-00002-logistics",
+      "sha": "75e8234f8da0ae22542f1be56888e8a9e70fd339303555f8fb55c4f908dab51f",
+      "event_tick": 17150,
+      "legal_at_change": {
+        "economy": {
+          "cash": 0,
+          "harvester_count": 6,
+          "ore": 1892,
+          "power_drained": 400,
+          "power_provided": 600,
+          "resource_capacity": 6000
+        },
+        "episode_id": "1178be835a9a",
+        "own_buildings": {
+          "apwr": 1,
+          "dome": 1,
+          "fact": 1,
+          "fix": 1,
+          "gun": 3,
+          "pbox": 1,
+          "powr": 4,
+          "proc": 3,
+          "tent": 2,
+          "weap": 2
+        },
+        "own_units": {
+          "2tnk": 6,
+          "2tnk.husk": 1,
+          "arty": 2,
+          "e1": 7,
+          "e3": 5,
+          "harv": 6
+        },
+        "tick": 17150
+      },
+      "trace": {
+        "activation": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            290,
+            313,
+            352
+          ],
+          "native_target_count": 3,
+          "queue": [
+            {
+              "item": "2tnk",
+              "progress": 0.7172775268554688,
+              "type": "Vehicle"
+            }
+          ],
+          "resident_stock": 3,
+          "tick": 17150
+        },
+        "active_from": 17150,
+        "active_until_exclusive": 17525,
+        "delivery_check": {
+          "first_queue_absence": 18155,
+          "last_queued": {
+            "ids": [
+              290,
+              313,
+              352
+            ],
+            "queue": {
+              "item": "proc",
+              "progress": 1.0,
+              "type": "Building"
+            },
+            "refineries": [
+              290,
+              313,
+              352
+            ],
+            "tick": 18150
+          },
+          "queue_at_first_new_actor": null,
+          "queue_exit_new_actor": {
+            "ids": [
+              499
+            ],
+            "new_refineries": [
+              499
+            ],
+            "previous_tick": 18150,
+            "refinery_placements": [],
+            "seen_before": [
+              290,
+              313,
+              352
+            ],
+            "tick": 18155,
+            "visible_ids": [
+              290,
+              313,
+              352,
+              499
+            ]
+          }
+        },
+        "first_item_submission": {
+          "acceptance": "unknown",
+          "action": 6,
+          "actor": 0,
+          "batch": "framework-1165",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 17150
+        },
+        "follow_end": 18650,
+        "item": "proc",
+        "item_submissions": 1,
+        "net_growth": {
+          "baseline": 3,
+          "ids": [
+            499
+          ],
+          "stock": 4,
+          "tick": 18155,
+          "visible_ids": [
+            290,
+            313,
+            352,
+            499
+          ]
+        },
+        "new": 4,
+        "new_actor": {
+          "baseline": 3,
+          "ids": [
+            499
+          ],
+          "stock": 4,
+          "tick": 18155,
+          "visible_ids": [
+            290,
+            313,
+            352,
+            499
+          ]
+        },
+        "next_accepted_logistics_tick": 17525,
+        "next_competing_submission": null,
+        "old": 3,
+        "placement_submission": {
+          "acceptance": "unknown",
+          "action": 11,
+          "actor": 0,
+          "batch": "framework-1268",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            71,
+            30
+          ],
+          "tick": 18145
+        },
+        "pre_order": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            290,
+            313,
+            352
+          ],
+          "native_target_count": 3,
+          "queue": [
+            {
+              "item": "2tnk",
+              "progress": 0.7172775268554688,
+              "type": "Vehicle"
+            }
+          ],
+          "resident_stock": 3,
+          "tick": 17150
+        },
+        "queue_entered": {
+          "item": "proc",
+          "progress": 0.0,
+          "tick": 17155,
+          "type": "Building"
+        },
+        "superseding_target_tick": null,
+        "window_end": 18650,
+        "witness": {
+          "acceptance": "unknown",
+          "action": 6,
+          "actor": 0,
+          "batch": "framework-1165",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 17150
+        }
+      },
+      "endpoint": {
+        "classification": "terminal_win",
+        "complete_for_process": true,
+        "endpoint_minus_last_observation": 0,
+        "endpoint_tick": 45245,
+        "final_assets": 57900,
+        "final_legal_tick": 45245,
+        "known_match_result": true,
+        "last_visible_assets": 57900,
+        "observed": true,
+        "player_roster": "Launch.Bots=Multi1:rl-agent,Multi0:rush",
+        "report_status": "terminal_observation",
+        "terminal": {
+          "result": "win",
+          "tick": 45245,
+          "winner": "Multi1"
+        }
+      },
+      "source_evidence": {
+        "changed": true,
+        "effective": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "tech_level": "advanced",
+          "unit_targets": {
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "e1": 18,
+            "e3": 12,
+            "ftrk": 2,
+            "v2rl": 5
+          }
+        },
+        "first_later_sample": {
+          "calls": 82,
+          "enabled": true,
+          "failures": 0,
+          "id": "research-00002-logistics",
+          "matched": true,
+          "plan": {
+            "harvester_target": 8,
+            "refinery_target": 4,
+            "reserve": 100,
+            "tech_level": "advanced",
+            "unit_targets": {
+              "1tnk": 2,
+              "2tnk": 18,
+              "3tnk": 18,
+              "arty": 5,
+              "e1": 18,
+              "e3": 12,
+              "ftrk": 2,
+              "v2rl": 5
+            }
+          },
+          "sha": "75e8234f8da0ae22542f1be56888e8a9e70fd339303555f8fb55c4f908dab51f",
+          "tick": 17195
+        },
+        "identity": "verified_install_interval",
+        "index": 2100,
+        "owner": "research-00002-logistics",
+        "phase": "active",
+        "prior": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "tech_level": "advanced",
+          "unit_targets": {
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "e1": 18,
+            "e3": 12,
+            "ftrk": 2,
+            "v2rl": 5
+          }
+        },
+        "prior_evidence": {
+          "index": 2087,
+          "kind": "control_state",
+          "origin": "model_python_output",
+          "tick": 17070
+        },
+        "requested": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "tech_level": "advanced",
+          "unit_targets": {
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "e1": 18,
+            "e3": 12,
+            "ftrk": 2,
+            "v2rl": 5
+          }
+        },
+        "tick": 17150
+      }
+    }
+  },
+  "stock_target_increases_in_registered_order": [
+    {
+      "seed": 973806,
+      "arm": "StrictRefresh",
+      "phase": "active",
+      "event_index": 6898,
+      "request": "research-00046-logistics",
+      "source_sha": "540401d7906738fc6f6591536bb25e0655ca566844a36a85cf7505e130f52492",
+      "task_version": 24,
+      "wake_reason": "model_written_script",
+      "source_identity": "verified_install_interval",
+      "revision_tick": 42565,
+      "item": "2tnk",
+      "old": 18,
+      "new": 20,
+      "first_same_item_submission_tick": 42795,
+      "old_cap_satisfied_order_tick": null,
+      "order_batch": null,
+      "order_index": null,
+      "native_stock_at_order": null,
+      "queue_entry_tick": null,
+      "placement_tick": null,
+      "first_id_tick": null,
+      "first_ids": [],
+      "queue_exit_actor_tick": null,
+      "queue_exit_actor_ids": [],
+      "exclusive_order_cutoff": 43020,
+      "end_state": "terminal_lose",
+      "case_file": "program-effect-runs/973806-StrictRefresh.json.gz"
+    },
+    {
+      "seed": 973808,
+      "arm": "StrictWait",
+      "phase": "active",
+      "event_index": 2100,
+      "request": "research-00002-logistics",
+      "source_sha": "75e8234f8da0ae22542f1be56888e8a9e70fd339303555f8fb55c4f908dab51f",
+      "task_version": 1,
+      "wake_reason": "initial",
+      "source_identity": "verified_install_interval",
+      "revision_tick": 17150,
+      "item": "harv",
+      "old": 6,
+      "new": 8,
+      "first_same_item_submission_tick": null,
+      "old_cap_satisfied_order_tick": null,
+      "order_batch": null,
+      "order_index": null,
+      "native_stock_at_order": null,
+      "queue_entry_tick": null,
+      "placement_tick": null,
+      "first_id_tick": null,
+      "first_ids": [],
+      "queue_exit_actor_tick": null,
+      "queue_exit_actor_ids": [],
+      "exclusive_order_cutoff": 17525,
+      "end_state": "terminal_win",
+      "case_file": "program-effect-runs/973808-StrictWait.json.gz"
+    },
+    {
+      "seed": 973808,
+      "arm": "StrictWait",
+      "phase": "active",
+      "event_index": 2100,
+      "request": "research-00002-logistics",
+      "source_sha": "75e8234f8da0ae22542f1be56888e8a9e70fd339303555f8fb55c4f908dab51f",
+      "task_version": 1,
+      "wake_reason": "initial",
+      "source_identity": "verified_install_interval",
+      "revision_tick": 17150,
+      "item": "proc",
+      "old": 3,
+      "new": 4,
+      "first_same_item_submission_tick": 17150,
+      "old_cap_satisfied_order_tick": 17150,
+      "order_batch": "framework-1165",
+      "order_index": 0,
+      "native_stock_at_order": 3,
+      "queue_entry_tick": 17155,
+      "placement_tick": 18145,
+      "first_id_tick": 18155,
+      "first_ids": [
+        499
+      ],
+      "queue_exit_actor_tick": 18155,
+      "queue_exit_actor_ids": [
+        499
+      ],
+      "exclusive_order_cutoff": 17525,
+      "end_state": "terminal_win",
+      "case_file": "program-effect-runs/973808-StrictWait.json.gz"
+    },
+    {
+      "seed": 973808,
+      "arm": "StrictWait",
+      "phase": "active",
+      "event_index": 2168,
+      "request": "research-00004-logistics",
+      "source_sha": "6747d177cb916c4dd1a159fad684d6804d4ee912fcf182a8a9f891d5fdf045c4",
+      "task_version": 2,
+      "wake_reason": "model_written_script",
+      "source_identity": "verified_install_interval",
+      "revision_tick": 17525,
+      "item": "harv",
+      "old": 6,
+      "new": 8,
+      "first_same_item_submission_tick": 18345,
+      "old_cap_satisfied_order_tick": 18345,
+      "order_batch": "framework-1286",
+      "order_index": 0,
+      "native_stock_at_order": 7,
+      "queue_entry_tick": 18355,
+      "placement_tick": null,
+      "first_id_tick": 18850,
+      "first_ids": [
+        512
+      ],
+      "queue_exit_actor_tick": 18850,
+      "queue_exit_actor_ids": [
+        512
+      ],
+      "exclusive_order_cutoff": 19026,
+      "end_state": "terminal_win",
+      "case_file": "program-effect-runs/973808-StrictWait.json.gz"
+    },
+    {
+      "seed": 973808,
+      "arm": "StrictWait",
+      "phase": "active",
+      "event_index": 2168,
+      "request": "research-00004-logistics",
+      "source_sha": "6747d177cb916c4dd1a159fad684d6804d4ee912fcf182a8a9f891d5fdf045c4",
+      "task_version": 2,
+      "wake_reason": "model_written_script",
+      "source_identity": "verified_install_interval",
+      "revision_tick": 17525,
+      "item": "proc",
+      "old": 3,
+      "new": 4,
+      "first_same_item_submission_tick": null,
+      "old_cap_satisfied_order_tick": null,
+      "order_batch": null,
+      "order_index": null,
+      "native_stock_at_order": null,
+      "queue_entry_tick": null,
+      "placement_tick": null,
+      "first_id_tick": null,
+      "first_ids": [],
+      "queue_exit_actor_tick": null,
+      "queue_exit_actor_ids": [],
+      "exclusive_order_cutoff": 19026,
+      "end_state": "terminal_win",
+      "case_file": "program-effect-runs/973808-StrictWait.json.gz"
+    }
+  ]
+}

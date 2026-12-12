@@ -1,0 +1,2492 @@
+{
+  "groups": {
+    "all": {
+      "requests": 949,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 872,
+      "objective_changes": 226,
+      "comparable_objectives": 949,
+      "directive_changes": 899,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 52,
+        "provider_failure": 21,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 933,
+        "median": 39.406,
+        "min": 0.0,
+        "max": 116.718
+      },
+      "next_receipted": 933,
+      "next_accepted": 885,
+      "next_accepted_return_s": {
+        "n": 885,
+        "median": 44.64,
+        "min": 3.797,
+        "max": 134.297
+      },
+      "new_installs": 163,
+      "unchanged_sources": 213,
+      "sampled_program_output_s": {
+        "n": 162,
+        "median": 2.281,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 161,
+      "matched_submission_s": {
+        "n": 26,
+        "median": 34.188,
+        "min": 3.422,
+        "max": 244.282
+      },
+      "submission_before_next_review": 14,
+      "later_cell_change": 24,
+      "accepted_macro_effective_change": 6
+    },
+    "all/logistics": {
+      "requests": 397,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 385,
+      "objective_changes": 106,
+      "comparable_objectives": 397,
+      "directive_changes": 383,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 8,
+        "provider_failure": 3,
+        "game_already_terminal": 1
+      },
+      "next_review_s": {
+        "n": 396,
+        "median": 40.0,
+        "min": 4.265,
+        "max": 116.718
+      },
+      "next_receipted": 396,
+      "next_accepted": 393,
+      "next_accepted_return_s": {
+        "n": 393,
+        "median": 45.094,
+        "min": 9.671,
+        "max": 122.938
+      },
+      "new_installs": 136,
+      "unchanged_sources": 210,
+      "sampled_program_output_s": {
+        "n": 136,
+        "median": 2.133,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 136,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 6
+    },
+    "all/tactics": {
+      "requests": 552,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 487,
+      "objective_changes": 120,
+      "comparable_objectives": 552,
+      "directive_changes": 516,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 44,
+        "provider_failure": 18,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 1
+      },
+      "next_review_s": {
+        "n": 537,
+        "median": 25.14,
+        "min": 0.0,
+        "max": 116.516
+      },
+      "next_receipted": 537,
+      "next_accepted": 492,
+      "next_accepted_return_s": {
+        "n": 492,
+        "median": 30.313,
+        "min": 3.797,
+        "max": 134.297
+      },
+      "new_installs": 27,
+      "unchanged_sources": 3,
+      "sampled_program_output_s": {
+        "n": 26,
+        "median": 2.945,
+        "min": 0.219,
+        "max": 4.828
+      },
+      "output_before_next_review": 25,
+      "matched_submission_s": {
+        "n": 26,
+        "median": 34.188,
+        "min": 3.422,
+        "max": 244.282
+      },
+      "submission_before_next_review": 14,
+      "later_cell_change": 24,
+      "accepted_macro_effective_change": 0
+    },
+    "all/accepted": {
+      "requests": 872,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 872,
+      "objective_changes": 212,
+      "comparable_objectives": 872,
+      "directive_changes": 830,
+      "reject_reasons": {},
+      "next_review_s": {
+        "n": 860,
+        "median": 39.438,
+        "min": 0.0,
+        "max": 116.718
+      },
+      "next_receipted": 860,
+      "next_accepted": 824,
+      "next_accepted_return_s": {
+        "n": 824,
+        "median": 44.711,
+        "min": 5.813,
+        "max": 134.297
+      },
+      "new_installs": 163,
+      "unchanged_sources": 213,
+      "sampled_program_output_s": {
+        "n": 162,
+        "median": 2.281,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 161,
+      "matched_submission_s": {
+        "n": 26,
+        "median": 34.188,
+        "min": 3.422,
+        "max": 244.282
+      },
+      "submission_before_next_review": 14,
+      "later_cell_change": 24,
+      "accepted_macro_effective_change": 6
+    },
+    "all/rejected": {
+      "requests": 77,
+      "games": 44,
+      "seeds": 24,
+      "accepted": 0,
+      "objective_changes": 14,
+      "comparable_objectives": 77,
+      "directive_changes": 69,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 52,
+        "provider_failure": 21,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 73,
+        "median": 25.281,
+        "min": 0.0,
+        "max": 116.156
+      },
+      "next_receipted": 73,
+      "next_accepted": 61,
+      "next_accepted_return_s": {
+        "n": 61,
+        "median": 29.953,
+        "min": 3.797,
+        "max": 123.406
+      },
+      "new_installs": 0,
+      "unchanged_sources": 0,
+      "sampled_program_output_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "output_before_next_review": 0,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 0
+    },
+    "all/periodic": {
+      "requests": 456,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 429,
+      "objective_changes": 98,
+      "comparable_objectives": 456,
+      "directive_changes": 438,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 21,
+        "provider_failure": 6
+      },
+      "next_review_s": {
+        "n": 456,
+        "median": 37.922,
+        "min": 0.0,
+        "max": 41.454
+      },
+      "next_receipted": 456,
+      "next_accepted": 449,
+      "next_accepted_return_s": {
+        "n": 449,
+        "median": 43.875,
+        "min": 3.797,
+        "max": 55.797
+      },
+      "new_installs": 74,
+      "unchanged_sources": 143,
+      "sampled_program_output_s": {
+        "n": 74,
+        "median": 2.648,
+        "min": 0.188,
+        "max": 4.922
+      },
+      "output_before_next_review": 74,
+      "matched_submission_s": {
+        "n": 13,
+        "median": 34.922,
+        "min": 3.422,
+        "max": 244.282
+      },
+      "submission_before_next_review": 4,
+      "later_cell_change": 11,
+      "accepted_macro_effective_change": 5
+    },
+    "all/event": {
+      "requests": 165,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 148,
+      "objective_changes": 51,
+      "comparable_objectives": 165,
+      "directive_changes": 157,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 9,
+        "identity_episode_id": 1,
+        "provider_failure": 7
+      },
+      "next_review_s": {
+        "n": 162,
+        "median": 6.843,
+        "min": 0.0,
+        "max": 11.406
+      },
+      "next_receipted": 162,
+      "next_accepted": 151,
+      "next_accepted_return_s": {
+        "n": 151,
+        "median": 12.453,
+        "min": 4.61,
+        "max": 18.688
+      },
+      "new_installs": 33,
+      "unchanged_sources": 19,
+      "sampled_program_output_s": {
+        "n": 33,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.844
+      },
+      "output_before_next_review": 32,
+      "matched_submission_s": {
+        "n": 3,
+        "median": 53.078,
+        "min": 6.422,
+        "max": 54.953
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 3,
+      "accepted_macro_effective_change": 0
+    },
+    "all/program": {
+      "requests": 328,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 295,
+      "objective_changes": 77,
+      "comparable_objectives": 328,
+      "directive_changes": 304,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 22,
+        "provider_failure": 8,
+        "program must be an object": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 315,
+        "median": 114.359,
+        "min": 5.797,
+        "max": 116.718
+      },
+      "next_receipted": 315,
+      "next_accepted": 285,
+      "next_accepted_return_s": {
+        "n": 285,
+        "median": 119.875,
+        "min": 12.5,
+        "max": 134.297
+      },
+      "new_installs": 56,
+      "unchanged_sources": 51,
+      "sampled_program_output_s": {
+        "n": 55,
+        "median": 2.484,
+        "min": 0.0,
+        "max": 4.906
+      },
+      "output_before_next_review": 55,
+      "matched_submission_s": {
+        "n": 10,
+        "median": 34.008,
+        "min": 13.078,
+        "max": 54.843
+      },
+      "submission_before_next_review": 10,
+      "later_cell_change": 10,
+      "accepted_macro_effective_change": 1
+    },
+    "dispatch_locked": {
+      "requests": 753,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 697,
+      "objective_changes": 209,
+      "comparable_objectives": 753,
+      "directive_changes": 718,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 35,
+        "provider_failure": 17,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 748,
+        "median": 39.094,
+        "min": 0.0,
+        "max": 116.718
+      },
+      "next_receipted": 748,
+      "next_accepted": 714,
+      "next_accepted_return_s": {
+        "n": 714,
+        "median": 44.399,
+        "min": 3.797,
+        "max": 123.469
+      },
+      "new_installs": 139,
+      "unchanged_sources": 174,
+      "sampled_program_output_s": {
+        "n": 139,
+        "median": 2.25,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 139,
+      "matched_submission_s": {
+        "n": 17,
+        "median": 52.156,
+        "min": 4.797,
+        "max": 244.282
+      },
+      "submission_before_next_review": 6,
+      "later_cell_change": 16,
+      "accepted_macro_effective_change": 1
+    },
+    "dispatch_locked/logistics": {
+      "requests": 338,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 329,
+      "objective_changes": 99,
+      "comparable_objectives": 338,
+      "directive_changes": 329,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 6,
+        "provider_failure": 2,
+        "game_already_terminal": 1
+      },
+      "next_review_s": {
+        "n": 337,
+        "median": 40.125,
+        "min": 5.39,
+        "max": 116.718
+      },
+      "next_receipted": 337,
+      "next_accepted": 334,
+      "next_accepted_return_s": {
+        "n": 334,
+        "median": 45.102,
+        "min": 9.687,
+        "max": 122.938
+      },
+      "new_installs": 122,
+      "unchanged_sources": 172,
+      "sampled_program_output_s": {
+        "n": 122,
+        "median": 2.055,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 122,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 1
+    },
+    "dispatch_locked/tactics": {
+      "requests": 415,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 368,
+      "objective_changes": 110,
+      "comparable_objectives": 415,
+      "directive_changes": 389,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 29,
+        "provider_failure": 15,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 1
+      },
+      "next_review_s": {
+        "n": 411,
+        "median": 24.922,
+        "min": 0.0,
+        "max": 116.516
+      },
+      "next_receipted": 411,
+      "next_accepted": 380,
+      "next_accepted_return_s": {
+        "n": 380,
+        "median": 30.055,
+        "min": 3.797,
+        "max": 123.469
+      },
+      "new_installs": 17,
+      "unchanged_sources": 2,
+      "sampled_program_output_s": {
+        "n": 17,
+        "median": 3.047,
+        "min": 0.407,
+        "max": 4.828
+      },
+      "output_before_next_review": 17,
+      "matched_submission_s": {
+        "n": 17,
+        "median": 52.156,
+        "min": 4.797,
+        "max": 244.282
+      },
+      "submission_before_next_review": 6,
+      "later_cell_change": 16,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_locked/accepted": {
+      "requests": 697,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 697,
+      "objective_changes": 197,
+      "comparable_objectives": 697,
+      "directive_changes": 667,
+      "reject_reasons": {},
+      "next_review_s": {
+        "n": 695,
+        "median": 39.281,
+        "min": 0.0,
+        "max": 116.718
+      },
+      "next_receipted": 695,
+      "next_accepted": 669,
+      "next_accepted_return_s": {
+        "n": 669,
+        "median": 44.563,
+        "min": 5.813,
+        "max": 123.469
+      },
+      "new_installs": 139,
+      "unchanged_sources": 174,
+      "sampled_program_output_s": {
+        "n": 139,
+        "median": 2.25,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 139,
+      "matched_submission_s": {
+        "n": 17,
+        "median": 52.156,
+        "min": 4.797,
+        "max": 244.282
+      },
+      "submission_before_next_review": 6,
+      "later_cell_change": 16,
+      "accepted_macro_effective_change": 1
+    },
+    "dispatch_locked/rejected": {
+      "requests": 56,
+      "games": 37,
+      "seeds": 20,
+      "accepted": 0,
+      "objective_changes": 12,
+      "comparable_objectives": 56,
+      "directive_changes": 51,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 35,
+        "provider_failure": 17,
+        "program must be an object": 1,
+        "identity_episode_id": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 53,
+        "median": 24.563,
+        "min": 0.0,
+        "max": 116.156
+      },
+      "next_receipted": 53,
+      "next_accepted": 45,
+      "next_accepted_return_s": {
+        "n": 45,
+        "median": 29.813,
+        "min": 3.797,
+        "max": 123.406
+      },
+      "new_installs": 0,
+      "unchanged_sources": 0,
+      "sampled_program_output_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "output_before_next_review": 0,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_locked/periodic": {
+      "requests": 380,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 358,
+      "objective_changes": 88,
+      "comparable_objectives": 380,
+      "directive_changes": 363,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 17,
+        "provider_failure": 5
+      },
+      "next_review_s": {
+        "n": 380,
+        "median": 38.234,
+        "min": 0.0,
+        "max": 41.454
+      },
+      "next_receipted": 380,
+      "next_accepted": 373,
+      "next_accepted_return_s": {
+        "n": 373,
+        "median": 43.953,
+        "min": 3.797,
+        "max": 55.797
+      },
+      "new_installs": 61,
+      "unchanged_sources": 118,
+      "sampled_program_output_s": {
+        "n": 61,
+        "median": 2.688,
+        "min": 0.188,
+        "max": 4.922
+      },
+      "output_before_next_review": 61,
+      "matched_submission_s": {
+        "n": 10,
+        "median": 45.055,
+        "min": 4.797,
+        "max": 244.282
+      },
+      "submission_before_next_review": 1,
+      "later_cell_change": 9,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_locked/event": {
+      "requests": 144,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 130,
+      "objective_changes": 51,
+      "comparable_objectives": 144,
+      "directive_changes": 137,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 6,
+        "identity_episode_id": 1,
+        "provider_failure": 7
+      },
+      "next_review_s": {
+        "n": 143,
+        "median": 7.031,
+        "min": 0.0,
+        "max": 11.406
+      },
+      "next_receipted": 143,
+      "next_accepted": 133,
+      "next_accepted_return_s": {
+        "n": 133,
+        "median": 12.515,
+        "min": 4.61,
+        "max": 16.079
+      },
+      "new_installs": 31,
+      "unchanged_sources": 19,
+      "sampled_program_output_s": {
+        "n": 31,
+        "median": 1.0,
+        "min": 0.0,
+        "max": 4.844
+      },
+      "output_before_next_review": 31,
+      "matched_submission_s": {
+        "n": 2,
+        "median": 54.015,
+        "min": 53.078,
+        "max": 54.953
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 2,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_locked/program": {
+      "requests": 229,
+      "games": 24,
+      "seeds": 24,
+      "accepted": 209,
+      "objective_changes": 70,
+      "comparable_objectives": 229,
+      "directive_changes": 218,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 12,
+        "provider_failure": 5,
+        "program must be an object": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 225,
+        "median": 114.672,
+        "min": 5.797,
+        "max": 116.718
+      },
+      "next_receipted": 225,
+      "next_accepted": 208,
+      "next_accepted_return_s": {
+        "n": 208,
+        "median": 120.0,
+        "min": 12.5,
+        "max": 123.469
+      },
+      "new_installs": 47,
+      "unchanged_sources": 37,
+      "sampled_program_output_s": {
+        "n": 47,
+        "median": 2.078,
+        "min": 0.0,
+        "max": 4.906
+      },
+      "output_before_next_review": 47,
+      "matched_submission_s": {
+        "n": 5,
+        "median": 33.891,
+        "min": 18.204,
+        "max": 54.843
+      },
+      "submission_before_next_review": 5,
+      "later_cell_change": 5,
+      "accepted_macro_effective_change": 1
+    },
+    "dispatch_unlocked": {
+      "requests": 196,
+      "games": 47,
+      "seeds": 22,
+      "accepted": 175,
+      "objective_changes": 17,
+      "comparable_objectives": 196,
+      "directive_changes": 181,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 17,
+        "provider_failure": 4
+      },
+      "next_review_s": {
+        "n": 185,
+        "median": 39.906,
+        "min": 0.0,
+        "max": 116.235
+      },
+      "next_receipted": 185,
+      "next_accepted": 171,
+      "next_accepted_return_s": {
+        "n": 171,
+        "median": 45.016,
+        "min": 7.031,
+        "max": 134.297
+      },
+      "new_installs": 24,
+      "unchanged_sources": 39,
+      "sampled_program_output_s": {
+        "n": 23,
+        "median": 2.484,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 22,
+      "matched_submission_s": {
+        "n": 9,
+        "median": 14.766,
+        "min": 3.422,
+        "max": 38.093
+      },
+      "submission_before_next_review": 8,
+      "later_cell_change": 8,
+      "accepted_macro_effective_change": 5
+    },
+    "dispatch_unlocked/logistics": {
+      "requests": 59,
+      "games": 29,
+      "seeds": 20,
+      "accepted": 56,
+      "objective_changes": 7,
+      "comparable_objectives": 59,
+      "directive_changes": 54,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 2,
+        "provider_failure": 1
+      },
+      "next_review_s": {
+        "n": 59,
+        "median": 39.75,
+        "min": 4.265,
+        "max": 114.438
+      },
+      "next_receipted": 59,
+      "next_accepted": 59,
+      "next_accepted_return_s": {
+        "n": 59,
+        "median": 45.016,
+        "min": 9.671,
+        "max": 120.235
+      },
+      "new_installs": 14,
+      "unchanged_sources": 38,
+      "sampled_program_output_s": {
+        "n": 14,
+        "median": 2.523,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 14,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 5
+    },
+    "dispatch_unlocked/tactics": {
+      "requests": 137,
+      "games": 44,
+      "seeds": 22,
+      "accepted": 119,
+      "objective_changes": 10,
+      "comparable_objectives": 137,
+      "directive_changes": 127,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 15,
+        "provider_failure": 3
+      },
+      "next_review_s": {
+        "n": 126,
+        "median": 97.547,
+        "min": 0.0,
+        "max": 116.235
+      },
+      "next_receipted": 126,
+      "next_accepted": 112,
+      "next_accepted_return_s": {
+        "n": 112,
+        "median": 42.75,
+        "min": 7.031,
+        "max": 134.297
+      },
+      "new_installs": 10,
+      "unchanged_sources": 1,
+      "sampled_program_output_s": {
+        "n": 9,
+        "median": 2.484,
+        "min": 0.219,
+        "max": 3.953
+      },
+      "output_before_next_review": 8,
+      "matched_submission_s": {
+        "n": 9,
+        "median": 14.766,
+        "min": 3.422,
+        "max": 38.093
+      },
+      "submission_before_next_review": 8,
+      "later_cell_change": 8,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_unlocked/accepted": {
+      "requests": 175,
+      "games": 46,
+      "seeds": 22,
+      "accepted": 175,
+      "objective_changes": 15,
+      "comparable_objectives": 175,
+      "directive_changes": 163,
+      "reject_reasons": {},
+      "next_review_s": {
+        "n": 165,
+        "median": 39.813,
+        "min": 1.406,
+        "max": 116.235
+      },
+      "next_receipted": 165,
+      "next_accepted": 155,
+      "next_accepted_return_s": {
+        "n": 155,
+        "median": 45.0,
+        "min": 8.313,
+        "max": 134.297
+      },
+      "new_installs": 24,
+      "unchanged_sources": 39,
+      "sampled_program_output_s": {
+        "n": 23,
+        "median": 2.484,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 22,
+      "matched_submission_s": {
+        "n": 9,
+        "median": 14.766,
+        "min": 3.422,
+        "max": 38.093
+      },
+      "submission_before_next_review": 8,
+      "later_cell_change": 8,
+      "accepted_macro_effective_change": 5
+    },
+    "dispatch_unlocked/rejected": {
+      "requests": 21,
+      "games": 13,
+      "seeds": 11,
+      "accepted": 0,
+      "objective_changes": 2,
+      "comparable_objectives": 21,
+      "directive_changes": 18,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 17,
+        "provider_failure": 4
+      },
+      "next_review_s": {
+        "n": 20,
+        "median": 82.679,
+        "min": 0.0,
+        "max": 115.953
+      },
+      "next_receipted": 20,
+      "next_accepted": 16,
+      "next_accepted_return_s": {
+        "n": 16,
+        "median": 66.695,
+        "min": 7.031,
+        "max": 121.734
+      },
+      "new_installs": 0,
+      "unchanged_sources": 0,
+      "sampled_program_output_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "output_before_next_review": 0,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_unlocked/periodic": {
+      "requests": 76,
+      "games": 16,
+      "seeds": 16,
+      "accepted": 71,
+      "objective_changes": 10,
+      "comparable_objectives": 76,
+      "directive_changes": 75,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 4,
+        "provider_failure": 1
+      },
+      "next_review_s": {
+        "n": 76,
+        "median": 37.18,
+        "min": 4.265,
+        "max": 41.234
+      },
+      "next_receipted": 76,
+      "next_accepted": 76,
+      "next_accepted_return_s": {
+        "n": 76,
+        "median": 43.273,
+        "min": 9.671,
+        "max": 49.234
+      },
+      "new_installs": 13,
+      "unchanged_sources": 25,
+      "sampled_program_output_s": {
+        "n": 13,
+        "median": 1.422,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 13,
+      "matched_submission_s": {
+        "n": 3,
+        "median": 8.656,
+        "min": 3.422,
+        "max": 14.766
+      },
+      "submission_before_next_review": 3,
+      "later_cell_change": 2,
+      "accepted_macro_effective_change": 5
+    },
+    "dispatch_unlocked/event": {
+      "requests": 21,
+      "games": 12,
+      "seeds": 12,
+      "accepted": 18,
+      "objective_changes": 0,
+      "comparable_objectives": 21,
+      "directive_changes": 20,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 3
+      },
+      "next_review_s": {
+        "n": 19,
+        "median": 5.469,
+        "min": 0.0,
+        "max": 9.125
+      },
+      "next_receipted": 19,
+      "next_accepted": 18,
+      "next_accepted_return_s": {
+        "n": 18,
+        "median": 12.281,
+        "min": 7.031,
+        "max": 18.688
+      },
+      "new_installs": 2,
+      "unchanged_sources": 0,
+      "sampled_program_output_s": {
+        "n": 2,
+        "median": 2.008,
+        "min": 0.593,
+        "max": 3.422
+      },
+      "output_before_next_review": 1,
+      "matched_submission_s": {
+        "n": 1,
+        "median": 6.422,
+        "min": 6.422,
+        "max": 6.422
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 1,
+      "accepted_macro_effective_change": 0
+    },
+    "dispatch_unlocked/program": {
+      "requests": 99,
+      "games": 19,
+      "seeds": 19,
+      "accepted": 86,
+      "objective_changes": 7,
+      "comparable_objectives": 99,
+      "directive_changes": 86,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 10,
+        "provider_failure": 3
+      },
+      "next_review_s": {
+        "n": 90,
+        "median": 113.039,
+        "min": 7.609,
+        "max": 116.235
+      },
+      "next_receipted": 90,
+      "next_accepted": 77,
+      "next_accepted_return_s": {
+        "n": 77,
+        "median": 118.782,
+        "min": 14.125,
+        "max": 134.297
+      },
+      "new_installs": 9,
+      "unchanged_sources": 14,
+      "sampled_program_output_s": {
+        "n": 8,
+        "median": 3.406,
+        "min": 1.407,
+        "max": 4.407
+      },
+      "output_before_next_review": 8,
+      "matched_submission_s": {
+        "n": 5,
+        "median": 34.125,
+        "min": 13.078,
+        "max": 38.093
+      },
+      "submission_before_next_review": 5,
+      "later_cell_change": 5,
+      "accepted_macro_effective_change": 0
+    },
+    "tick_band/opening": {
+      "requests": 293,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 275,
+      "objective_changes": 136,
+      "comparable_objectives": 293,
+      "directive_changes": 293,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 12,
+        "provider_failure": 5,
+        "program must be an object": 1
+      },
+      "next_review_s": {
+        "n": 293,
+        "median": 39.422,
+        "min": 0.0,
+        "max": 116.718
+      },
+      "next_receipted": 293,
+      "next_accepted": 283,
+      "next_accepted_return_s": {
+        "n": 283,
+        "median": 44.469,
+        "min": 3.797,
+        "max": 123.469
+      },
+      "new_installs": 100,
+      "unchanged_sources": 40,
+      "sampled_program_output_s": {
+        "n": 100,
+        "median": 1.523,
+        "min": 0.0,
+        "max": 4.922
+      },
+      "output_before_next_review": 100,
+      "matched_submission_s": {
+        "n": 10,
+        "median": 52.985,
+        "min": 33.891,
+        "max": 54.953
+      },
+      "submission_before_next_review": 3,
+      "later_cell_change": 9,
+      "accepted_macro_effective_change": 0
+    },
+    "tick_band/opening/unlocked": {
+      "requests": 0,
+      "games": 0,
+      "seeds": 0,
+      "accepted": 0,
+      "objective_changes": 0,
+      "comparable_objectives": 0,
+      "directive_changes": 0,
+      "reject_reasons": {},
+      "next_review_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "next_receipted": 0,
+      "next_accepted": 0,
+      "next_accepted_return_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "new_installs": 0,
+      "unchanged_sources": 0,
+      "sampled_program_output_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "output_before_next_review": 0,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 0
+    },
+    "tick_band/middle": {
+      "requests": 394,
+      "games": 72,
+      "seeds": 24,
+      "accepted": 363,
+      "objective_changes": 65,
+      "comparable_objectives": 394,
+      "directive_changes": 371,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 19,
+        "provider_failure": 9,
+        "identity_episode_id": 1,
+        "game_already_terminal": 2
+      },
+      "next_review_s": {
+        "n": 391,
+        "median": 39.297,
+        "min": 0.0,
+        "max": 116.297
+      },
+      "next_receipted": 391,
+      "next_accepted": 370,
+      "next_accepted_return_s": {
+        "n": 370,
+        "median": 44.461,
+        "min": 4.61,
+        "max": 123.406
+      },
+      "new_installs": 41,
+      "unchanged_sources": 104,
+      "sampled_program_output_s": {
+        "n": 41,
+        "median": 3.25,
+        "min": 0.203,
+        "max": 4.875
+      },
+      "output_before_next_review": 41,
+      "matched_submission_s": {
+        "n": 7,
+        "median": 31.453,
+        "min": 4.797,
+        "max": 244.282
+      },
+      "submission_before_next_review": 3,
+      "later_cell_change": 7,
+      "accepted_macro_effective_change": 3
+    },
+    "tick_band/middle/unlocked": {
+      "requests": 16,
+      "games": 11,
+      "seeds": 9,
+      "accepted": 15,
+      "objective_changes": 7,
+      "comparable_objectives": 16,
+      "directive_changes": 15,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 1
+      },
+      "next_review_s": {
+        "n": 16,
+        "median": 29.484,
+        "min": 6.015,
+        "max": 114.656
+      },
+      "next_receipted": 16,
+      "next_accepted": 14,
+      "next_accepted_return_s": {
+        "n": 14,
+        "median": 35.257,
+        "min": 12.25,
+        "max": 122.641
+      },
+      "new_installs": 2,
+      "unchanged_sources": 2,
+      "sampled_program_output_s": {
+        "n": 2,
+        "median": 0.789,
+        "min": 0.593,
+        "max": 0.984
+      },
+      "output_before_next_review": 2,
+      "matched_submission_s": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null
+      },
+      "submission_before_next_review": 0,
+      "later_cell_change": 0,
+      "accepted_macro_effective_change": 2
+    },
+    "tick_band/late": {
+      "requests": 262,
+      "games": 61,
+      "seeds": 24,
+      "accepted": 234,
+      "objective_changes": 25,
+      "comparable_objectives": 262,
+      "directive_changes": 235,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 21,
+        "provider_failure": 7
+      },
+      "next_review_s": {
+        "n": 249,
+        "median": 39.562,
+        "min": 0.0,
+        "max": 116.235
+      },
+      "next_receipted": 249,
+      "next_accepted": 232,
+      "next_accepted_return_s": {
+        "n": 232,
+        "median": 44.836,
+        "min": 4.875,
+        "max": 134.297
+      },
+      "new_installs": 22,
+      "unchanged_sources": 69,
+      "sampled_program_output_s": {
+        "n": 21,
+        "median": 2.609,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 20,
+      "matched_submission_s": {
+        "n": 9,
+        "median": 14.766,
+        "min": 3.422,
+        "max": 38.093
+      },
+      "submission_before_next_review": 8,
+      "later_cell_change": 8,
+      "accepted_macro_effective_change": 3
+    },
+    "tick_band/late/unlocked": {
+      "requests": 180,
+      "games": 46,
+      "seeds": 22,
+      "accepted": 160,
+      "objective_changes": 10,
+      "comparable_objectives": 180,
+      "directive_changes": 166,
+      "reject_reasons": {
+        "lifetime_must_equal_120": 16,
+        "provider_failure": 4
+      },
+      "next_review_s": {
+        "n": 169,
+        "median": 40.0,
+        "min": 0.0,
+        "max": 116.235
+      },
+      "next_receipted": 169,
+      "next_accepted": 157,
+      "next_accepted_return_s": {
+        "n": 157,
+        "median": 45.141,
+        "min": 7.031,
+        "max": 134.297
+      },
+      "new_installs": 22,
+      "unchanged_sources": 37,
+      "sampled_program_output_s": {
+        "n": 21,
+        "median": 2.609,
+        "min": 0.203,
+        "max": 4.813
+      },
+      "output_before_next_review": 20,
+      "matched_submission_s": {
+        "n": 9,
+        "median": 14.766,
+        "min": 3.422,
+        "max": 38.093
+      },
+      "submission_before_next_review": 8,
+      "later_cell_change": 8,
+      "accepted_macro_effective_change": 3
+    }
+  },
+  "gate_transitions": {
+    "locked→locked": 748,
+    "unlocked→unlocked": 196,
+    "locked→unresolved": 3,
+    "locked→unlocked": 2
+  },
+  "exposed_downstream_requests": {
+    "locked_logistics": 915,
+    "locked_tactics": 1195,
+    "unlocked_tactics": 432,
+    "unlocked_logistics": 390
+  },
+  "by_seed": {
+    "880301": {
+      "crossings": 42,
+      "unlocked": 11,
+      "accepted_unlocked": 11,
+      "review_unlocked": 11,
+      "submitted_unlocked": 1
+    },
+    "880302": {
+      "crossings": 35,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880303": {
+      "crossings": 39,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 1
+    },
+    "880304": {
+      "crossings": 42,
+      "unlocked": 7,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880305": {
+      "crossings": 33,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880306": {
+      "crossings": 43,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880307": {
+      "crossings": 36,
+      "unlocked": 7,
+      "accepted_unlocked": 6,
+      "review_unlocked": 7,
+      "submitted_unlocked": 1
+    },
+    "880308": {
+      "crossings": 38,
+      "unlocked": 9,
+      "accepted_unlocked": 9,
+      "review_unlocked": 8,
+      "submitted_unlocked": 1
+    },
+    "880309": {
+      "crossings": 45,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 5,
+      "submitted_unlocked": 0
+    },
+    "880310": {
+      "crossings": 37,
+      "unlocked": 10,
+      "accepted_unlocked": 10,
+      "review_unlocked": 10,
+      "submitted_unlocked": 0
+    },
+    "880311": {
+      "crossings": 41,
+      "unlocked": 8,
+      "accepted_unlocked": 4,
+      "review_unlocked": 7,
+      "submitted_unlocked": 0
+    },
+    "880312": {
+      "crossings": 52,
+      "unlocked": 20,
+      "accepted_unlocked": 17,
+      "review_unlocked": 19,
+      "submitted_unlocked": 0
+    },
+    "880313": {
+      "crossings": 44,
+      "unlocked": 17,
+      "accepted_unlocked": 16,
+      "review_unlocked": 16,
+      "submitted_unlocked": 1
+    },
+    "880314": {
+      "crossings": 49,
+      "unlocked": 10,
+      "accepted_unlocked": 8,
+      "review_unlocked": 9,
+      "submitted_unlocked": 2
+    },
+    "880315": {
+      "crossings": 37,
+      "unlocked": 7,
+      "accepted_unlocked": 7,
+      "review_unlocked": 7,
+      "submitted_unlocked": 1
+    },
+    "880316": {
+      "crossings": 43,
+      "unlocked": 10,
+      "accepted_unlocked": 10,
+      "review_unlocked": 9,
+      "submitted_unlocked": 0
+    },
+    "880317": {
+      "crossings": 39,
+      "unlocked": 12,
+      "accepted_unlocked": 11,
+      "review_unlocked": 11,
+      "submitted_unlocked": 0
+    },
+    "880318": {
+      "crossings": 34,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880319": {
+      "crossings": 39,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880320": {
+      "crossings": 41,
+      "unlocked": 9,
+      "accepted_unlocked": 7,
+      "review_unlocked": 9,
+      "submitted_unlocked": 1
+    },
+    "880321": {
+      "crossings": 39,
+      "unlocked": 15,
+      "accepted_unlocked": 12,
+      "review_unlocked": 14,
+      "submitted_unlocked": 0
+    },
+    "880322": {
+      "crossings": 32,
+      "unlocked": 9,
+      "accepted_unlocked": 8,
+      "review_unlocked": 9,
+      "submitted_unlocked": 0
+    },
+    "880323": {
+      "crossings": 34,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880324": {
+      "crossings": 35,
+      "unlocked": 8,
+      "accepted_unlocked": 6,
+      "review_unlocked": 8,
+      "submitted_unlocked": 0
+    }
+  },
+  "by_game": {
+    "880301-periodic": {
+      "crossings": 20,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 0
+    },
+    "880301-event": {
+      "crossings": 8,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880301-program": {
+      "crossings": 14,
+      "unlocked": 5,
+      "accepted_unlocked": 5,
+      "review_unlocked": 5,
+      "submitted_unlocked": 1
+    },
+    "880302-periodic": {
+      "crossings": 20,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880302-event": {
+      "crossings": 7,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880302-program": {
+      "crossings": 8,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880303-periodic": {
+      "crossings": 19,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880303-event": {
+      "crossings": 6,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880303-program": {
+      "crossings": 14,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 1
+    },
+    "880304-periodic": {
+      "crossings": 20,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880304-event": {
+      "crossings": 8,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880304-program": {
+      "crossings": 14,
+      "unlocked": 5,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 0
+    },
+    "880305-periodic": {
+      "crossings": 17,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880305-event": {
+      "crossings": 6,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880305-program": {
+      "crossings": 10,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880306-periodic": {
+      "crossings": 20,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880306-event": {
+      "crossings": 8,
+      "unlocked": 3,
+      "accepted_unlocked": 3,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880306-program": {
+      "crossings": 15,
+      "unlocked": 3,
+      "accepted_unlocked": 3,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880307-periodic": {
+      "crossings": 20,
+      "unlocked": 6,
+      "accepted_unlocked": 5,
+      "review_unlocked": 6,
+      "submitted_unlocked": 1
+    },
+    "880307-event": {
+      "crossings": 7,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880307-program": {
+      "crossings": 9,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880308-periodic": {
+      "crossings": 15,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 1
+    },
+    "880308-event": {
+      "crossings": 8,
+      "unlocked": 3,
+      "accepted_unlocked": 3,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880308-program": {
+      "crossings": 15,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 0
+    },
+    "880309-periodic": {
+      "crossings": 20,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880309-event": {
+      "crossings": 9,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880309-program": {
+      "crossings": 16,
+      "unlocked": 5,
+      "accepted_unlocked": 5,
+      "review_unlocked": 4,
+      "submitted_unlocked": 0
+    },
+    "880310-periodic": {
+      "crossings": 20,
+      "unlocked": 8,
+      "accepted_unlocked": 8,
+      "review_unlocked": 8,
+      "submitted_unlocked": 0
+    },
+    "880310-event": {
+      "crossings": 7,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880310-program": {
+      "crossings": 10,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880311-periodic": {
+      "crossings": 20,
+      "unlocked": 2,
+      "accepted_unlocked": 1,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880311-event": {
+      "crossings": 6,
+      "unlocked": 2,
+      "accepted_unlocked": 1,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880311-program": {
+      "crossings": 15,
+      "unlocked": 4,
+      "accepted_unlocked": 2,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880312-periodic": {
+      "crossings": 19,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880312-event": {
+      "crossings": 7,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880312-program": {
+      "crossings": 26,
+      "unlocked": 14,
+      "accepted_unlocked": 11,
+      "review_unlocked": 13,
+      "submitted_unlocked": 0
+    },
+    "880313-periodic": {
+      "crossings": 20,
+      "unlocked": 8,
+      "accepted_unlocked": 7,
+      "review_unlocked": 8,
+      "submitted_unlocked": 0
+    },
+    "880313-event": {
+      "crossings": 8,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880313-program": {
+      "crossings": 16,
+      "unlocked": 9,
+      "accepted_unlocked": 9,
+      "review_unlocked": 8,
+      "submitted_unlocked": 1
+    },
+    "880314-periodic": {
+      "crossings": 20,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880314-event": {
+      "crossings": 8,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 0,
+      "submitted_unlocked": 1
+    },
+    "880314-program": {
+      "crossings": 21,
+      "unlocked": 9,
+      "accepted_unlocked": 7,
+      "review_unlocked": 9,
+      "submitted_unlocked": 1
+    },
+    "880315-periodic": {
+      "crossings": 20,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880315-event": {
+      "crossings": 4,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880315-program": {
+      "crossings": 13,
+      "unlocked": 7,
+      "accepted_unlocked": 7,
+      "review_unlocked": 7,
+      "submitted_unlocked": 1
+    },
+    "880316-periodic": {
+      "crossings": 20,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880316-event": {
+      "crossings": 8,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880316-program": {
+      "crossings": 15,
+      "unlocked": 7,
+      "accepted_unlocked": 7,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880317-periodic": {
+      "crossings": 20,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880317-event": {
+      "crossings": 5,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880317-program": {
+      "crossings": 14,
+      "unlocked": 4,
+      "accepted_unlocked": 3,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880318-periodic": {
+      "crossings": 19,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880318-event": {
+      "crossings": 4,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880318-program": {
+      "crossings": 11,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880319-periodic": {
+      "crossings": 20,
+      "unlocked": 4,
+      "accepted_unlocked": 4,
+      "review_unlocked": 4,
+      "submitted_unlocked": 0
+    },
+    "880319-event": {
+      "crossings": 5,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880319-program": {
+      "crossings": 14,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880320-periodic": {
+      "crossings": 20,
+      "unlocked": 8,
+      "accepted_unlocked": 6,
+      "review_unlocked": 8,
+      "submitted_unlocked": 1
+    },
+    "880320-event": {
+      "crossings": 8,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 1,
+      "submitted_unlocked": 0
+    },
+    "880320-program": {
+      "crossings": 13,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880321-periodic": {
+      "crossings": 19,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880321-event": {
+      "crossings": 7,
+      "unlocked": 2,
+      "accepted_unlocked": 2,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880321-program": {
+      "crossings": 13,
+      "unlocked": 7,
+      "accepted_unlocked": 4,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880322-periodic": {
+      "crossings": 13,
+      "unlocked": 3,
+      "accepted_unlocked": 3,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880322-event": {
+      "crossings": 4,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880322-program": {
+      "crossings": 15,
+      "unlocked": 6,
+      "accepted_unlocked": 5,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880323-periodic": {
+      "crossings": 16,
+      "unlocked": 3,
+      "accepted_unlocked": 3,
+      "review_unlocked": 3,
+      "submitted_unlocked": 0
+    },
+    "880323-event": {
+      "crossings": 6,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880323-program": {
+      "crossings": 12,
+      "unlocked": 1,
+      "accepted_unlocked": 1,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    },
+    "880324-periodic": {
+      "crossings": 19,
+      "unlocked": 6,
+      "accepted_unlocked": 6,
+      "review_unlocked": 6,
+      "submitted_unlocked": 0
+    },
+    "880324-event": {
+      "crossings": 11,
+      "unlocked": 2,
+      "accepted_unlocked": 0,
+      "review_unlocked": 2,
+      "submitted_unlocked": 0
+    },
+    "880324-program": {
+      "crossings": 5,
+      "unlocked": 0,
+      "accepted_unlocked": 0,
+      "review_unlocked": 0,
+      "submitted_unlocked": 0
+    }
+  },
+  "games_ever_observed_unlocked": 58,
+  "examples": {
+    "first_changed_macro": {
+      "seed": 880301,
+      "arm": "periodic",
+      "request": "research-00050-logistics",
+      "role": "logistics",
+      "receipt": "chatcmpl-3b405c71",
+      "dispatch": 17825,
+      "dispatch_time": 721.6880000000019,
+      "old_version": 8,
+      "dispatch_unlocked": true,
+      "returned": 18020,
+      "return_time": 729.5780000000013,
+      "return_gate": "unlocked",
+      "accepted": true,
+      "rejection": null,
+      "strategy_request": "research-00049-strategy",
+      "strategy_receipt": "chatcmpl-f6bf622c",
+      "strategy_tick": 17910,
+      "latest_version": 9,
+      "old_objective": "pressure",
+      "new_objective": "pressure",
+      "old_directive": "7a829fe849e02bc332f628281a36d6ccb5516b58c73f9a6d68f4ae8900d17726",
+      "new_directive": "015f35d59de0d98c9ee7b3e5317df9c5f04b6feb6fa60bc67f6f45d6c88e50e3",
+      "next_review": {
+        "id": "research-00053-logistics",
+        "tick": 18940,
+        "time": 766.7350000000006,
+        "version": 9,
+        "wake": "periodic",
+        "receipt": "chatcmpl-0dd83664",
+        "completion": 19085,
+        "completion_time": 772.5630000000019,
+        "accepted": true
+      },
+      "install": {
+        "sha": "92ea05edb6df4a33021e7655131d3f254d180b26bace990da65b29b442100a07",
+        "tick": 18020,
+        "end": null
+      },
+      "sampled_output": {
+        "tick": 18135,
+        "time": 734.1719999999987,
+        "sha": "92ea05edb6df4a33021e7655131d3f254d180b26bace990da65b29b442100a07",
+        "calls": 18,
+        "failures": 0
+      },
+      "accepted_macro_normalization": {
+        "tick": 18020,
+        "prior": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 20,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "requested": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 20,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "delta": {
+          "unit_targets.3tnk": [
+            18,
+            20
+          ]
+        }
+      }
+    },
+    "first_changed_objective_and_macro": {
+      "seed": 880313,
+      "arm": "periodic",
+      "request": "research-00038-logistics",
+      "role": "logistics",
+      "receipt": "chatcmpl-8670d321",
+      "dispatch": 13375,
+      "dispatch_time": 541.125,
+      "old_version": 6,
+      "dispatch_unlocked": true,
+      "returned": 13520,
+      "return_time": 546.9219999999987,
+      "return_gate": "unlocked",
+      "accepted": true,
+      "rejection": null,
+      "strategy_request": "research-00037-strategy",
+      "strategy_receipt": "chatcmpl-98817e25",
+      "strategy_tick": 13465,
+      "latest_version": 7,
+      "old_objective": "expand",
+      "new_objective": "pressure",
+      "old_directive": "1ca7593ca05b9eeb37b2beb480f1e85cf4578bdd8603a4b79e11f7ee14a82f74",
+      "new_directive": "00c94c081e4aa5a94da655db36b51dc0ab0689c43c1cc52c21b083f9e38daaa0",
+      "next_review": {
+        "id": "research-00041-logistics",
+        "tick": 14495,
+        "time": 586.2190000000046,
+        "version": 7,
+        "wake": "periodic",
+        "receipt": "chatcmpl-1ac5d5d5",
+        "completion": 14620,
+        "completion_time": 591.2190000000046,
+        "accepted": true
+      },
+      "install": {
+        "sha": "da088badf6d1b0d2e56939c3b4cd8ca72d1c4331347c6e41bcb493c785af568c",
+        "tick": 13520,
+        "end": 14620
+      },
+      "sampled_output": {
+        "tick": 13545,
+        "time": 547.9060000000027,
+        "sha": "da088badf6d1b0d2e56939c3b4cd8ca72d1c4331347c6e41bcb493c785af568c",
+        "calls": 4,
+        "failures": 0
+      },
+      "program_events": {
+        "campaign_economy_normalized": {
+          "tick": 14075,
+          "sha": null,
+          "time": 569.2660000000033
+        }
+      },
+      "accepted_macro_normalization": {
+        "tick": 13520,
+        "prior": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "requested": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "delta": {
+          "harvester_target": [
+            6,
+            8
+          ],
+          "refinery_target": [
+            3,
+            4
+          ]
+        }
+      }
+    },
+    "first_matched_order_with_motion_before_review": {
+      "seed": 880301,
+      "arm": "program",
+      "request": "research-00025-tactics",
+      "role": "tactics",
+      "receipt": "chatcmpl-b8c0df7d",
+      "dispatch": 20670,
+      "dispatch_time": 840.8600000000006,
+      "old_version": 7,
+      "dispatch_unlocked": true,
+      "returned": 20900,
+      "return_time": 850.140999999996,
+      "return_gate": "unlocked",
+      "accepted": true,
+      "rejection": null,
+      "strategy_request": "research-00024-strategy",
+      "strategy_receipt": "chatcmpl-669faedc",
+      "strategy_tick": 20770,
+      "latest_version": 8,
+      "old_objective": "pressure",
+      "new_objective": "pressure",
+      "old_directive": "aabfa1213aa03a3b94fd456166b8af1244887ef292f49d0b7c186a8af19cc8db",
+      "new_directive": "6abf29be6325d8485dba717c6600dd502f321005654c3e08f30f25925771ca13",
+      "next_review": {
+        "id": "research-00028-tactics",
+        "tick": 23645,
+        "time": 960.8600000000006,
+        "version": 8,
+        "wake": "heartbeat",
+        "receipt": "chatcmpl-a24a680e",
+        "completion": 23805,
+        "completion_time": 967.3130000000019,
+        "accepted": true
+      },
+      "install": {
+        "sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+        "tick": 20900,
+        "end": 25400
+      },
+      "sampled_output": {
+        "tick": 20995,
+        "time": 854.0939999999973,
+        "sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+        "calls": 15,
+        "failures": 0
+      },
+      "program_events": {
+        "python_task_activated": {
+          "tick": 21275,
+          "sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+          "time": 865.3600000000006
+        },
+        "python_program_wake": {
+          "tick": 24560,
+          "sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+          "time": 997.765999999996
+        }
+      },
+      "matched_order": {
+        "tick": 21410,
+        "time": 870.7819999999992,
+        "task": "recon-1",
+        "activated": 21410,
+        "actor": 388,
+        "target": [
+          68,
+          97
+        ],
+        "action": 2,
+        "batch": "framework-1417",
+        "engine_acceptance": "unknown",
+        "activation_sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+        "sample_sha": "d3fe8c765ddf0141359cd4976fd959f423e57cb88988771fc992fe42300ea887",
+        "moved": true,
+        "followup": {
+          "same_tick_actor_orders": 1,
+          "next_actor_order": 21560,
+          "samples": [
+            [
+              21410,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21415,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21420,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21425,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21430,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21435,
+              "e1",
+              44,
+              71
+            ],
+            [
+              21440,
+              "e1",
+              44,
+              72
+            ],
+            [
+              21445,
+              "e1",
+              44,
+              72
+            ],
+            [
+              21450,
+              "e1",
+              44,
+              72
+            ],
+            [
+              21455,
+              "e1",
+              44,
+              73
+            ],
+            [
+              21460,
+              "e1",
+              44,
+              73
+            ],
+            [
+              21465,
+              "e1",
+              44,
+              73
+            ],
+            [
+              21470,
+              "e1",
+              44,
+              74
+            ],
+            [
+              21475,
+              "e1",
+              44,
+              74
+            ],
+            [
+              21480,
+              "e1",
+              44,
+              74
+            ],
+            [
+              21485,
+              "e1",
+              44,
+              74
+            ]
+          ]
+        }
+      }
+    },
+    "first_rejection_with_next_accepted_review": {
+      "seed": 880304,
+      "arm": "program",
+      "request": "research-00044-tactics",
+      "role": "tactics",
+      "receipt": "chatcmpl-0a5f2d2d",
+      "dispatch": 20755,
+      "dispatch_time": 840.6719999999987,
+      "old_version": 7,
+      "dispatch_unlocked": true,
+      "returned": 20975,
+      "return_time": 849.4689999999973,
+      "return_gate": "unlocked",
+      "accepted": false,
+      "rejection": "lifetime_must_equal_120",
+      "strategy_request": "research-00043-strategy",
+      "strategy_receipt": "chatcmpl-77931982",
+      "strategy_tick": 20855,
+      "latest_version": 8,
+      "old_objective": "pressure",
+      "new_objective": "pressure",
+      "old_directive": "6f468db9ce717bee7a66b0ffade31e015871aaad98448463b8a0f88913458578",
+      "new_directive": "9533de0b7e2ecc2a521fb14dbdf916dfb88170343b4fff9726a5d6c80dc59ac4",
+      "next_review": {
+        "id": "research-00047-tactics",
+        "tick": 23740,
+        "time": 960.7029999999941,
+        "version": 8,
+        "wake": "heartbeat",
+        "receipt": "chatcmpl-c3becfee",
+        "completion": 23920,
+        "completion_time": 967.9529999999941,
+        "accepted": true
+      }
+    }
+  }
+}

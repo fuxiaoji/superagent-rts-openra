@@ -1,0 +1,39 @@
+{
+  "seed": 880303,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00038-logistics",
+  "messages_sha256": "b40f9d46562a1b52c2512490d867bc0b02a36c46a931da73aadc740e595f6f25",
+  "request_sha256": "4257bb0ccdd832cad691a7d04bc447450bb8d4a748ca3414f32349aa9ad537af",
+  "started_utc": "2026-11-27T11:27:10.239277+00:00",
+  "reply": {
+    "id": "07589c109645ae12c320bfdd88688aeb",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14899,
+      "total_characters": 0,
+      "prompt_tokens": 13953,
+      "completion_tokens": 946,
+      "completion_tokens_details": {
+        "reasoning_tokens": 140
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 13952
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00038-logistics\",\"episode_id\":\"461c4caf3b34\",\"observation_tick\":13385,\"role\":\"logistics\",\"task_version\":13,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get('economy_plan') or {}\\n    p = {'harvester_target': plan.get('harvester_target', 6), 'refinery_target': plan.get('refinery_target', 3), 'reserve': 100, 'unit_targets': dict(plan.get('unit_targets') or {}), 'tech_level': 'advanced'}\\n    floors = {'e1': 18, 'e3': 12, '1tnk': 2, '2tnk': 18, '3tnk': 18, 'arty': 5, 'v2rl': 5, 'ftrk': 2}\\n    for k in floors:\\n        if p['unit_targets'].get(k, 0) < floors[k]:\\n            p['unit_targets'][k] = floors[k]\\n    btypes = []\\n    for b in state.get('buildings') or []:\\n        btypes.append(b.get('type'))\\n    procs = btypes.count('proc')\\n    harv = 0\\n    for u in state.get('units') or []:\\n        if u.get('type') == 'harv':\\n            harv += 1\\n    combat = 0\\n    tanks = 0\\n    arty = 0\\n    for u in state.get('units') or []:\\n        if u.get('can_attack') and u.get('type') not in ('harv', 'mcv', 'husk'):\\n            combat += 1\\n            if u.get('type') in ('1tnk', '2tnk', '3tnk', '4tnk'):\\n                tanks += 1\\n            if u.get('type') in ('arty', 'v2rl', 'mnly'):\\n                arty += 1\\n    p['harvester_target'] = 6\\n    p['refinery_target'] = 3\\n    if 'fix' in btypes and 'dome' in btypes and procs >= 3 and harv >= 6 and (combat >= 28 and tanks >= 4 and arty >= 1) or (combat >= 20 and tanks >= 10) or (tanks >= 6 and arty >= 2 and combat >= 6):\\n        p['harvester_target'] = 7\\n        p['refinery_target'] = 4\\n    metrics = state.get('metrics') or {}\\n    wake = metrics.get('harvester_loss', 0) > 0 or metrics.get('base_hp_drop', 0) > 0\\n    return {'plan': p, 'wake': wake}\",\"valid_for_seconds\":120,\"reason\":\"Keep the campaign floors at 6 harvesters, 3 refineries, reserve 100, and advanced tech. Income is currently constrained by only 60 spendable while a 3tnk is queued; do not expand yet. A repair building exists but radar is absent, so fourth refinery and seventh harvester remain deferred until dome plus a V52 launch composition are observed. Continue replenishing infantry, antiarmor, tanks, artillery, rockets, and trucks; wake on harvester loss or base damage.\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:18.357158+00:00",
+  "elapsed_s": 8.11
+}

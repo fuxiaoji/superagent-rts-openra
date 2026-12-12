@@ -1,0 +1,39 @@
+{
+  "seed": 880304,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00056-logistics",
+  "messages_sha256": "1fdcb81688650c6df597232b92fe2b28aa2c37d95c7c0929d3ac1f028d38e351",
+  "request_sha256": "e81d6550bbe601fafe2b37a4e142addf0cdb1f954b703bd6b813e7c71e5c0c45",
+  "started_utc": "2026-11-27T11:26:57.560790+00:00",
+  "reply": {
+    "id": "07589c03d66282afd5962dd2ccdc1887",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 13243,
+      "total_characters": 0,
+      "prompt_tokens": 12522,
+      "completion_tokens": 721,
+      "completion_tokens_details": {
+        "reasoning_tokens": 266
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00056-logistics\",\"episode_id\":\"55a7de4f70a5\",\"observation_tick\":20095,\"role\":\"logistics\",\"task_version\":19,\"plan\":{\"harvester_target\":7,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":20,\"e3\":14,\"1tnk\":2,\"2tnk\":20,\"3tnk\":18,\"arty\":6,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"The base already has 6 harvesters, 3 refineries, advanced infrastructure, and 1237 spendable ore. Campaign growth is unlocked because own fix and dome exist and the assault bundle is active. Request one additional harvester and a covered fourth refinery, keep a 100 reserve, and modestly exceed campaign stock floors while the artillery and anti-armor queues finish. Preserve parallel production rather than hoarding all ore.\",\"python_program\":\"def decide(state):\\n    plan = state.get('economy_plan', {}).copy()\\n    plan['harvester_target'] = 7\\n    plan['refinery_target'] = 4\\n    plan['reserve'] = 100\\n    plan['tech_level'] = 'advanced'\\n    plan['unit_targets'] = {'e1': 20, 'e3': 14, '1tnk': 2, '2tnk': 20, '3tnk': 18, 'arty': 6, 'v2rl': 5, 'ftrk': 2}\\n    m = state.get('metrics', {})\\n    wake = m.get('harvester_loss', 0) > 0 or m.get('base_hp_drop', 0) > 0\\n    if m.get('visible_enemy_count', 0) >= 20:\\n        wake = True\\n    for t in (state.get('task_execution') or {}).values():\\n        if t.get('stalled'):\\n            wake = True\\n            break\\n    return {'plan': plan, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:04.247450+00:00",
+  "elapsed_s": 6.687
+}

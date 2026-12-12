@@ -1,0 +1,39 @@
+{
+  "seed": 880309,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00008-logistics",
+  "messages_sha256": "d2487d83427597fe4643ab3052a62e8444c1c497315750209fc3a5b95fa23029",
+  "request_sha256": "4b7bb37662d2716295444677321f6983190b21ea7e0ccb76f357a12bca51ccaf",
+  "started_utc": "2026-11-27T11:28:29.856602+00:00",
+  "reply": {
+    "id": "07589c5eb20984051bb9f119f5e54a74",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 7975,
+      "total_characters": 0,
+      "prompt_tokens": 7217,
+      "completion_tokens": 758,
+      "completion_tokens_details": {
+        "reasoning_tokens": 84
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00008-logistics\",\"episode_id\":\"d59bc44bd13b\",\"observation_tick\":2230,\"role\":\"logistics\",\"task_version\":3,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Opening economy remains immature: one harvester and one refinery against the campaign targets, with 1800 spendable money and no visible enemy pressure. Continue six harvesters, three refineries, 100 reserve, advanced tech, and replenishment floors. The second refinery is completing; prioritize covered expansion and worker production without saving deadlock.\",\"python_program\":\"def decide(state):\\n    ep = state.get('economy_plan') or {}\\n    plan = {\\n        'harvester_target': ep.get('harvester_target', 6),\\n        'refinery_target': ep.get('refinery_target', 3),\\n        'reserve': ep.get('reserve', 100),\\n        'unit_targets': dict(ep.get('unit_targets') or {}),\\n        'tech_level': ep.get('tech_level', 'advanced')\\n    }\\n    units = state.get('units') or []\\n    buildings = state.get('buildings') or []\\n    harv = 0\\n    procs = 0\\n    has_fix = False\\n    has_dome = False\\n    combat = 0\\n    tanks = 0\\n    for u in units:\\n        t = u.get('type', '')\\n        if t == 'harv':\\n            harv += 1\\n        if u.get('can_attack') and t not in ('harv', 'mcv', 'husk'):\\n            combat += 1\\n            if 'tnk' in t:\\n                tanks += 1\\n    for b in buildings:\\n        t = b.get('type')\\n        if t == 'proc':\\n            procs += 1\\n        elif t == 'fix':\\n            has_fix = True\\n        elif t == 'dome':\\n            has_dome = True\\n    wake = harv < plan['harvester_target'] or procs < plan['refinery_target']\\n    m = state.get('metrics') or {}\\n    if (m.get('harvester_loss', 0) or 0) > 0 or (m.get('base_hp_drop', 0) or 0) > 0:\\n        wake = True\\n    unlock = state.get('v9_campaign_unlock') or {}\\n    if has_fix and has_dome and not unlock.get('unlocked', False):\\n        if combat >= 28 or (combat >= 20 and tanks >= 10) or (combat >= 12 and tanks >= 6):\\n            wake = True\\n    return {'plan': plan, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:38.487127+00:00",
+  "elapsed_s": 8.64
+}

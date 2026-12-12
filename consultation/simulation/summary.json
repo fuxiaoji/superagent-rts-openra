@@ -1,0 +1,2382 @@
+{
+  "informative-1": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 482,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "edf": {
+        "completed": 477,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "lst": {
+        "completed": 485,
+        "calls": 192,
+        "failed_replies": 22,
+        "returns_without_immediate_gain": 0
+      },
+      "total": {
+        "completed": 487,
+        "calls": 192,
+        "failed_replies": 24,
+        "returns_without_immediate_gain": 0
+      },
+      "greedy": {
+        "completed": 501,
+        "calls": 192,
+        "failed_replies": 26,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 496,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "rollout": {
+        "completed": 531,
+        "calls": 192,
+        "failed_replies": 13,
+        "returns_without_immediate_gain": 4
+      },
+      "evc": {
+        "completed": 533,
+        "calls": 192,
+        "failed_replies": 12,
+        "returns_without_immediate_gain": 6
+      },
+      "no-signal": {
+        "completed": 528,
+        "calls": 190,
+        "failed_replies": 15,
+        "returns_without_immediate_gain": 5
+      },
+      "no-memo": {
+        "completed": 519,
+        "calls": 192,
+        "failed_replies": 14,
+        "returns_without_immediate_gain": 6
+      },
+      "oracle": {
+        "completed": 560,
+        "calls": 171,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.16666666666666666,
+        "ci95": [
+          0.09375,
+          0.23958333333333334
+        ],
+        "better": 37,
+        "worse": 7
+      },
+      "reserve": {
+        "mean": 0.19270833333333334,
+        "ci95": [
+          0.11458333333333333,
+          0.2708333333333333
+        ],
+        "better": 41,
+        "worse": 7
+      },
+      "rollout": {
+        "mean": 0.010416666666666666,
+        "ci95": [
+          -0.015625,
+          0.036458333333333336
+        ],
+        "better": 4,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.005208333333333333,
+          0.057291666666666664
+        ],
+        "better": 8,
+        "worse": 3
+      },
+      "no-memo": {
+        "mean": 0.07291666666666667,
+        "ci95": [
+          0.020833333333333332,
+          0.13020833333333334
+        ],
+        "better": 9,
+        "worse": 1
+      }
+    }
+  },
+  "informative-2": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 531,
+        "calls": 321,
+        "failed_replies": 44,
+        "returns_without_immediate_gain": 15
+      },
+      "edf": {
+        "completed": 534,
+        "calls": 330,
+        "failed_replies": 49,
+        "returns_without_immediate_gain": 13
+      },
+      "lst": {
+        "completed": 538,
+        "calls": 329,
+        "failed_replies": 44,
+        "returns_without_immediate_gain": 11
+      },
+      "total": {
+        "completed": 536,
+        "calls": 321,
+        "failed_replies": 46,
+        "returns_without_immediate_gain": 8
+      },
+      "greedy": {
+        "completed": 555,
+        "calls": 322,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 6
+      },
+      "reserve": {
+        "completed": 563,
+        "calls": 325,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 595,
+        "calls": 319,
+        "failed_replies": 33,
+        "returns_without_immediate_gain": 8
+      },
+      "evc": {
+        "completed": 599,
+        "calls": 321,
+        "failed_replies": 35,
+        "returns_without_immediate_gain": 5
+      },
+      "no-signal": {
+        "completed": 588,
+        "calls": 314,
+        "failed_replies": 37,
+        "returns_without_immediate_gain": 6
+      },
+      "no-memo": {
+        "completed": 588,
+        "calls": 322,
+        "failed_replies": 36,
+        "returns_without_immediate_gain": 6
+      },
+      "oracle": {
+        "completed": 625,
+        "calls": 236,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.22916666666666666,
+        "ci95": [
+          0.15104166666666666,
+          0.3125
+        ],
+        "better": 43,
+        "worse": 4
+      },
+      "reserve": {
+        "mean": 0.1875,
+        "ci95": [
+          0.11979166666666667,
+          0.2552083333333333
+        ],
+        "better": 37,
+        "worse": 5
+      },
+      "rollout": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          0.005208333333333333,
+          0.041666666666666664
+        ],
+        "better": 4,
+        "worse": 0
+      },
+      "no-signal": {
+        "mean": 0.057291666666666664,
+        "ci95": [
+          0.015625,
+          0.10416666666666667
+        ],
+        "better": 9,
+        "worse": 1
+      },
+      "no-memo": {
+        "mean": 0.057291666666666664,
+        "ci95": [
+          0.020833333333333332,
+          0.09895833333333333
+        ],
+        "better": 9,
+        "worse": 0
+      }
+    }
+  },
+  "informative-3": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 575,
+        "calls": 409,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 19
+      },
+      "edf": {
+        "completed": 575,
+        "calls": 421,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 19
+      },
+      "lst": {
+        "completed": 578,
+        "calls": 421,
+        "failed_replies": 54,
+        "returns_without_immediate_gain": 17
+      },
+      "total": {
+        "completed": 577,
+        "calls": 407,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 12
+      },
+      "greedy": {
+        "completed": 593,
+        "calls": 402,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 10
+      },
+      "reserve": {
+        "completed": 598,
+        "calls": 405,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 619,
+        "calls": 409,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 14
+      },
+      "evc": {
+        "completed": 622,
+        "calls": 409,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 10
+      },
+      "no-signal": {
+        "completed": 611,
+        "calls": 403,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 14
+      },
+      "no-memo": {
+        "completed": 615,
+        "calls": 413,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 11
+      },
+      "oracle": {
+        "completed": 647,
+        "calls": 258,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.15104166666666666,
+        "ci95": [
+          0.08333333333333333,
+          0.22916666666666666
+        ],
+        "better": 29,
+        "worse": 5
+      },
+      "reserve": {
+        "mean": 0.125,
+        "ci95": [
+          0.06770833333333333,
+          0.19270833333333334
+        ],
+        "better": 25,
+        "worse": 3
+      },
+      "rollout": {
+        "mean": 0.015625,
+        "ci95": [
+          -0.010416666666666666,
+          0.046875
+        ],
+        "better": 5,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.057291666666666664,
+        "ci95": [
+          0.020833333333333332,
+          0.10416666666666667
+        ],
+        "better": 10,
+        "worse": 1
+      },
+      "no-memo": {
+        "mean": 0.036458333333333336,
+        "ci95": [
+          0,
+          0.078125
+        ],
+        "better": 5,
+        "worse": 1
+      }
+    }
+  },
+  "informative-4": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 599,
+        "calls": 454,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 19
+      },
+      "edf": {
+        "completed": 602,
+        "calls": 476,
+        "failed_replies": 64,
+        "returns_without_immediate_gain": 20
+      },
+      "lst": {
+        "completed": 609,
+        "calls": 478,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 17
+      },
+      "total": {
+        "completed": 599,
+        "calls": 450,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 13
+      },
+      "greedy": {
+        "completed": 611,
+        "calls": 444,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 11
+      },
+      "reserve": {
+        "completed": 612,
+        "calls": 443,
+        "failed_replies": 58,
+        "returns_without_immediate_gain": 4
+      },
+      "rollout": {
+        "completed": 627,
+        "calls": 454,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 18
+      },
+      "evc": {
+        "completed": 629,
+        "calls": 460,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 17
+      },
+      "no-signal": {
+        "completed": 621,
+        "calls": 456,
+        "failed_replies": 59,
+        "returns_without_immediate_gain": 18
+      },
+      "no-memo": {
+        "completed": 624,
+        "calls": 467,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 19
+      },
+      "oracle": {
+        "completed": 652,
+        "calls": 263,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.09375,
+        "ci95": [
+          0.03125,
+          0.16145833333333334
+        ],
+        "better": 19,
+        "worse": 5
+      },
+      "reserve": {
+        "mean": 0.08854166666666667,
+        "ci95": [
+          0.036458333333333336,
+          0.14583333333333334
+        ],
+        "better": 17,
+        "worse": 3
+      },
+      "rollout": {
+        "mean": 0.010416666666666666,
+        "ci95": [
+          -0.015625,
+          0.041666666666666664
+        ],
+        "better": 3,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          0.005208333333333333,
+          0.08854166666666667
+        ],
+        "better": 8,
+        "worse": 2
+      },
+      "no-memo": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.010416666666666666,
+          0.0625
+        ],
+        "better": 5,
+        "worse": 2
+      }
+    }
+  },
+  "weak_signal-1": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 487,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "edf": {
+        "completed": 488,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "lst": {
+        "completed": 496,
+        "calls": 192,
+        "failed_replies": 22,
+        "returns_without_immediate_gain": 0
+      },
+      "total": {
+        "completed": 493,
+        "calls": 192,
+        "failed_replies": 24,
+        "returns_without_immediate_gain": 0
+      },
+      "greedy": {
+        "completed": 512,
+        "calls": 192,
+        "failed_replies": 26,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 508,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "rollout": {
+        "completed": 535,
+        "calls": 192,
+        "failed_replies": 14,
+        "returns_without_immediate_gain": 4
+      },
+      "evc": {
+        "completed": 535,
+        "calls": 191,
+        "failed_replies": 13,
+        "returns_without_immediate_gain": 6
+      },
+      "no-signal": {
+        "completed": 532,
+        "calls": 190,
+        "failed_replies": 16,
+        "returns_without_immediate_gain": 5
+      },
+      "no-memo": {
+        "completed": 505,
+        "calls": 191,
+        "failed_replies": 15,
+        "returns_without_immediate_gain": 6
+      },
+      "oracle": {
+        "completed": 564,
+        "calls": 168,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.11979166666666667,
+        "ci95": [
+          0.046875,
+          0.19270833333333334
+        ],
+        "better": 32,
+        "worse": 10
+      },
+      "reserve": {
+        "mean": 0.140625,
+        "ci95": [
+          0.06770833333333333,
+          0.21875
+        ],
+        "better": 34,
+        "worse": 9
+      },
+      "rollout": {
+        "mean": 0,
+        "ci95": [
+          -0.026041666666666668,
+          0.026041666666666668
+        ],
+        "better": 3,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": 0.015625,
+        "ci95": [
+          -0.015625,
+          0.046875
+        ],
+        "better": 7,
+        "worse": 4
+      },
+      "no-memo": {
+        "mean": 0.15625,
+        "ci95": [
+          0.078125,
+          0.24479166666666666
+        ],
+        "better": 18,
+        "worse": 1
+      }
+    }
+  },
+  "weak_signal-2": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 537,
+        "calls": 321,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 12
+      },
+      "edf": {
+        "completed": 543,
+        "calls": 331,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 11
+      },
+      "lst": {
+        "completed": 545,
+        "calls": 330,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 9
+      },
+      "total": {
+        "completed": 543,
+        "calls": 321,
+        "failed_replies": 47,
+        "returns_without_immediate_gain": 8
+      },
+      "greedy": {
+        "completed": 564,
+        "calls": 322,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 6
+      },
+      "reserve": {
+        "completed": 573,
+        "calls": 324,
+        "failed_replies": 44,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 594,
+        "calls": 315,
+        "failed_replies": 31,
+        "returns_without_immediate_gain": 9
+      },
+      "evc": {
+        "completed": 594,
+        "calls": 316,
+        "failed_replies": 34,
+        "returns_without_immediate_gain": 6
+      },
+      "no-signal": {
+        "completed": 591,
+        "calls": 310,
+        "failed_replies": 36,
+        "returns_without_immediate_gain": 7
+      },
+      "no-memo": {
+        "completed": 574,
+        "calls": 321,
+        "failed_replies": 36,
+        "returns_without_immediate_gain": 8
+      },
+      "oracle": {
+        "completed": 623,
+        "calls": 227,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.15625,
+        "ci95": [
+          0.08333333333333333,
+          0.22395833333333334
+        ],
+        "better": 37,
+        "worse": 8
+      },
+      "reserve": {
+        "mean": 0.109375,
+        "ci95": [
+          0.041666666666666664,
+          0.18229166666666666
+        ],
+        "better": 30,
+        "worse": 11
+      },
+      "rollout": {
+        "mean": 0,
+        "ci95": [
+          0,
+          0
+        ],
+        "better": 0,
+        "worse": 0
+      },
+      "no-signal": {
+        "mean": 0.015625,
+        "ci95": [
+          -0.026041666666666668,
+          0.0625
+        ],
+        "better": 5,
+        "worse": 5
+      },
+      "no-memo": {
+        "mean": 0.10416666666666667,
+        "ci95": [
+          0.052083333333333336,
+          0.16666666666666666
+        ],
+        "better": 14,
+        "worse": 0
+      }
+    }
+  },
+  "weak_signal-3": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 582,
+        "calls": 406,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 15
+      },
+      "edf": {
+        "completed": 584,
+        "calls": 421,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 16
+      },
+      "lst": {
+        "completed": 587,
+        "calls": 420,
+        "failed_replies": 55,
+        "returns_without_immediate_gain": 13
+      },
+      "total": {
+        "completed": 585,
+        "calls": 406,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 11
+      },
+      "greedy": {
+        "completed": 602,
+        "calls": 402,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 9
+      },
+      "reserve": {
+        "completed": 609,
+        "calls": 404,
+        "failed_replies": 54,
+        "returns_without_immediate_gain": 4
+      },
+      "rollout": {
+        "completed": 619,
+        "calls": 402,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 13
+      },
+      "evc": {
+        "completed": 623,
+        "calls": 404,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 9
+      },
+      "no-signal": {
+        "completed": 617,
+        "calls": 401,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 14
+      },
+      "no-memo": {
+        "completed": 609,
+        "calls": 411,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 11
+      },
+      "oracle": {
+        "completed": 648,
+        "calls": 252,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.109375,
+        "ci95": [
+          0.041666666666666664,
+          0.18229166666666666
+        ],
+        "better": 25,
+        "worse": 8
+      },
+      "reserve": {
+        "mean": 0.07291666666666667,
+        "ci95": [
+          0.010416666666666666,
+          0.140625
+        ],
+        "better": 18,
+        "worse": 6
+      },
+      "rollout": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.010416666666666666,
+          0.0625
+        ],
+        "better": 4,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.03125,
+        "ci95": [
+          -0.015625,
+          0.08333333333333333
+        ],
+        "better": 9,
+        "worse": 4
+      },
+      "no-memo": {
+        "mean": 0.07291666666666667,
+        "ci95": [
+          0.020833333333333332,
+          0.13020833333333334
+        ],
+        "better": 10,
+        "worse": 1
+      }
+    }
+  },
+  "weak_signal-4": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 603,
+        "calls": 451,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 15
+      },
+      "edf": {
+        "completed": 610,
+        "calls": 478,
+        "failed_replies": 65,
+        "returns_without_immediate_gain": 16
+      },
+      "lst": {
+        "completed": 615,
+        "calls": 480,
+        "failed_replies": 62,
+        "returns_without_immediate_gain": 14
+      },
+      "total": {
+        "completed": 604,
+        "calls": 448,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 11
+      },
+      "greedy": {
+        "completed": 618,
+        "calls": 443,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 10
+      },
+      "reserve": {
+        "completed": 620,
+        "calls": 441,
+        "failed_replies": 59,
+        "returns_without_immediate_gain": 5
+      },
+      "rollout": {
+        "completed": 626,
+        "calls": 450,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 17
+      },
+      "evc": {
+        "completed": 630,
+        "calls": 456,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 17
+      },
+      "no-signal": {
+        "completed": 624,
+        "calls": 453,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 19
+      },
+      "no-memo": {
+        "completed": 618,
+        "calls": 467,
+        "failed_replies": 59,
+        "returns_without_immediate_gain": 20
+      },
+      "oracle": {
+        "completed": 654,
+        "calls": 258,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.0625,
+        "ci95": [
+          0.005208333333333333,
+          0.13020833333333334
+        ],
+        "better": 15,
+        "worse": 7
+      },
+      "reserve": {
+        "mean": 0.052083333333333336,
+        "ci95": [
+          0,
+          0.109375
+        ],
+        "better": 11,
+        "worse": 5
+      },
+      "rollout": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.010416666666666666,
+          0.0625
+        ],
+        "better": 4,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.03125,
+        "ci95": [
+          -0.010416666666666666,
+          0.078125
+        ],
+        "better": 6,
+        "worse": 3
+      },
+      "no-memo": {
+        "mean": 0.0625,
+        "ci95": [
+          0.015625,
+          0.11458333333333333
+        ],
+        "better": 10,
+        "worse": 2
+      }
+    }
+  },
+  "shuffled-1": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 486,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "edf": {
+        "completed": 488,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "lst": {
+        "completed": 495,
+        "calls": 192,
+        "failed_replies": 22,
+        "returns_without_immediate_gain": 0
+      },
+      "total": {
+        "completed": 492,
+        "calls": 192,
+        "failed_replies": 24,
+        "returns_without_immediate_gain": 0
+      },
+      "greedy": {
+        "completed": 510,
+        "calls": 192,
+        "failed_replies": 26,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 504,
+        "calls": 191,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "rollout": {
+        "completed": 531,
+        "calls": 192,
+        "failed_replies": 15,
+        "returns_without_immediate_gain": 5
+      },
+      "evc": {
+        "completed": 530,
+        "calls": 190,
+        "failed_replies": 14,
+        "returns_without_immediate_gain": 7
+      },
+      "no-signal": {
+        "completed": 530,
+        "calls": 191,
+        "failed_replies": 17,
+        "returns_without_immediate_gain": 6
+      },
+      "no-memo": {
+        "completed": 496,
+        "calls": 189,
+        "failed_replies": 16,
+        "returns_without_immediate_gain": 7
+      },
+      "oracle": {
+        "completed": 561,
+        "calls": 165,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.10416666666666667,
+        "ci95": [
+          0.03125,
+          0.17708333333333334
+        ],
+        "better": 29,
+        "worse": 10
+      },
+      "reserve": {
+        "mean": 0.13541666666666666,
+        "ci95": [
+          0.0625,
+          0.21354166666666666
+        ],
+        "better": 33,
+        "worse": 9
+      },
+      "rollout": {
+        "mean": -0.005208333333333333,
+        "ci95": [
+          -0.026041666666666668,
+          0.015625
+        ],
+        "better": 2,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": 0,
+        "ci95": [
+          -0.03125,
+          0.03125
+        ],
+        "better": 5,
+        "worse": 5
+      },
+      "no-memo": {
+        "mean": 0.17708333333333334,
+        "ci95": [
+          0.09375,
+          0.265625
+        ],
+        "better": 19,
+        "worse": 1
+      }
+    }
+  },
+  "shuffled-2": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 536,
+        "calls": 322,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 12
+      },
+      "edf": {
+        "completed": 542,
+        "calls": 332,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 12
+      },
+      "lst": {
+        "completed": 544,
+        "calls": 331,
+        "failed_replies": 46,
+        "returns_without_immediate_gain": 10
+      },
+      "total": {
+        "completed": 542,
+        "calls": 322,
+        "failed_replies": 47,
+        "returns_without_immediate_gain": 8
+      },
+      "greedy": {
+        "completed": 561,
+        "calls": 323,
+        "failed_replies": 49,
+        "returns_without_immediate_gain": 7
+      },
+      "reserve": {
+        "completed": 570,
+        "calls": 325,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 590,
+        "calls": 315,
+        "failed_replies": 32,
+        "returns_without_immediate_gain": 9
+      },
+      "evc": {
+        "completed": 591,
+        "calls": 316,
+        "failed_replies": 35,
+        "returns_without_immediate_gain": 6
+      },
+      "no-signal": {
+        "completed": 592,
+        "calls": 312,
+        "failed_replies": 37,
+        "returns_without_immediate_gain": 7
+      },
+      "no-memo": {
+        "completed": 570,
+        "calls": 319,
+        "failed_replies": 37,
+        "returns_without_immediate_gain": 8
+      },
+      "oracle": {
+        "completed": 623,
+        "calls": 227,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.15625,
+        "ci95": [
+          0.078125,
+          0.22916666666666666
+        ],
+        "better": 37,
+        "worse": 9
+      },
+      "reserve": {
+        "mean": 0.109375,
+        "ci95": [
+          0.041666666666666664,
+          0.18229166666666666
+        ],
+        "better": 30,
+        "worse": 12
+      },
+      "rollout": {
+        "mean": 0.005208333333333333,
+        "ci95": [
+          -0.010416666666666666,
+          0.020833333333333332
+        ],
+        "better": 2,
+        "worse": 1
+      },
+      "no-signal": {
+        "mean": -0.005208333333333333,
+        "ci95": [
+          -0.046875,
+          0.041666666666666664
+        ],
+        "better": 4,
+        "worse": 6
+      },
+      "no-memo": {
+        "mean": 0.109375,
+        "ci95": [
+          0.057291666666666664,
+          0.171875
+        ],
+        "better": 15,
+        "worse": 0
+      }
+    }
+  },
+  "shuffled-3": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 579,
+        "calls": 406,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 15
+      },
+      "edf": {
+        "completed": 583,
+        "calls": 422,
+        "failed_replies": 58,
+        "returns_without_immediate_gain": 17
+      },
+      "lst": {
+        "completed": 586,
+        "calls": 421,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 14
+      },
+      "total": {
+        "completed": 582,
+        "calls": 406,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 11
+      },
+      "greedy": {
+        "completed": 599,
+        "calls": 403,
+        "failed_replies": 58,
+        "returns_without_immediate_gain": 10
+      },
+      "reserve": {
+        "completed": 607,
+        "calls": 406,
+        "failed_replies": 55,
+        "returns_without_immediate_gain": 5
+      },
+      "rollout": {
+        "completed": 617,
+        "calls": 403,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 13
+      },
+      "evc": {
+        "completed": 622,
+        "calls": 404,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 8
+      },
+      "no-signal": {
+        "completed": 619,
+        "calls": 403,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 13
+      },
+      "no-memo": {
+        "completed": 607,
+        "calls": 411,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 10
+      },
+      "oracle": {
+        "completed": 648,
+        "calls": 252,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.11979166666666667,
+        "ci95": [
+          0.046875,
+          0.19791666666666666
+        ],
+        "better": 25,
+        "worse": 8
+      },
+      "reserve": {
+        "mean": 0.078125,
+        "ci95": [
+          0.015625,
+          0.14583333333333334
+        ],
+        "better": 19,
+        "worse": 6
+      },
+      "rollout": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.010416666666666666,
+          0.06770833333333333
+        ],
+        "better": 5,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.015625,
+        "ci95": [
+          -0.03125,
+          0.06770833333333333
+        ],
+        "better": 7,
+        "worse": 5
+      },
+      "no-memo": {
+        "mean": 0.078125,
+        "ci95": [
+          0.03125,
+          0.13020833333333334
+        ],
+        "better": 11,
+        "worse": 1
+      }
+    }
+  },
+  "shuffled-4": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 602,
+        "calls": 454,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 15
+      },
+      "edf": {
+        "completed": 610,
+        "calls": 483,
+        "failed_replies": 67,
+        "returns_without_immediate_gain": 17
+      },
+      "lst": {
+        "completed": 614,
+        "calls": 484,
+        "failed_replies": 64,
+        "returns_without_immediate_gain": 15
+      },
+      "total": {
+        "completed": 603,
+        "calls": 451,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 11
+      },
+      "greedy": {
+        "completed": 617,
+        "calls": 447,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 11
+      },
+      "reserve": {
+        "completed": 620,
+        "calls": 446,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 6
+      },
+      "rollout": {
+        "completed": 625,
+        "calls": 452,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 16
+      },
+      "evc": {
+        "completed": 629,
+        "calls": 458,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 18
+      },
+      "no-signal": {
+        "completed": 624,
+        "calls": 457,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 19
+      },
+      "no-memo": {
+        "completed": 616,
+        "calls": 469,
+        "failed_replies": 59,
+        "returns_without_immediate_gain": 21
+      },
+      "oracle": {
+        "completed": 654,
+        "calls": 258,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.0625,
+        "ci95": [
+          0.005208333333333333,
+          0.13020833333333334
+        ],
+        "better": 15,
+        "worse": 7
+      },
+      "reserve": {
+        "mean": 0.046875,
+        "ci95": [
+          -0.005208333333333333,
+          0.10416666666666667
+        ],
+        "better": 11,
+        "worse": 6
+      },
+      "rollout": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.010416666666666666,
+          0.0625
+        ],
+        "better": 4,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.015625,
+          0.078125
+        ],
+        "better": 6,
+        "worse": 4
+      },
+      "no-memo": {
+        "mean": 0.06770833333333333,
+        "ci95": [
+          0.020833333333333332,
+          0.125
+        ],
+        "better": 11,
+        "worse": 2
+      }
+    }
+  },
+  "reversed-1": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 502,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "edf": {
+        "completed": 501,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "lst": {
+        "completed": 505,
+        "calls": 192,
+        "failed_replies": 22,
+        "returns_without_immediate_gain": 0
+      },
+      "total": {
+        "completed": 508,
+        "calls": 192,
+        "failed_replies": 24,
+        "returns_without_immediate_gain": 0
+      },
+      "greedy": {
+        "completed": 525,
+        "calls": 192,
+        "failed_replies": 26,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 522,
+        "calls": 190,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "rollout": {
+        "completed": 541,
+        "calls": 191,
+        "failed_replies": 13,
+        "returns_without_immediate_gain": 5
+      },
+      "evc": {
+        "completed": 538,
+        "calls": 188,
+        "failed_replies": 15,
+        "returns_without_immediate_gain": 5
+      },
+      "no-signal": {
+        "completed": 542,
+        "calls": 190,
+        "failed_replies": 18,
+        "returns_without_immediate_gain": 3
+      },
+      "no-memo": {
+        "completed": 487,
+        "calls": 187,
+        "failed_replies": 17,
+        "returns_without_immediate_gain": 6
+      },
+      "oracle": {
+        "completed": 575,
+        "calls": 168,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.06770833333333333,
+        "ci95": [
+          0.005208333333333333,
+          0.13020833333333334
+        ],
+        "better": 25,
+        "worse": 13
+      },
+      "reserve": {
+        "mean": 0.08333333333333333,
+        "ci95": [
+          0.020833333333333332,
+          0.15104166666666666
+        ],
+        "better": 28,
+        "worse": 13
+      },
+      "rollout": {
+        "mean": -0.015625,
+        "ci95": [
+          -0.036458333333333336,
+          0
+        ],
+        "better": 0,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": -0.020833333333333332,
+        "ci95": [
+          -0.057291666666666664,
+          0.010416666666666666
+        ],
+        "better": 4,
+        "worse": 8
+      },
+      "no-memo": {
+        "mean": 0.265625,
+        "ci95": [
+          0.16145833333333334,
+          0.3854166666666667
+        ],
+        "better": 26,
+        "worse": 1
+      }
+    }
+  },
+  "reversed-2": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 556,
+        "calls": 321,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 8
+      },
+      "edf": {
+        "completed": 557,
+        "calls": 329,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 10
+      },
+      "lst": {
+        "completed": 559,
+        "calls": 329,
+        "failed_replies": 46,
+        "returns_without_immediate_gain": 9
+      },
+      "total": {
+        "completed": 562,
+        "calls": 321,
+        "failed_replies": 47,
+        "returns_without_immediate_gain": 7
+      },
+      "greedy": {
+        "completed": 575,
+        "calls": 317,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 7
+      },
+      "reserve": {
+        "completed": 583,
+        "calls": 320,
+        "failed_replies": 44,
+        "returns_without_immediate_gain": 5
+      },
+      "rollout": {
+        "completed": 590,
+        "calls": 307,
+        "failed_replies": 34,
+        "returns_without_immediate_gain": 7
+      },
+      "evc": {
+        "completed": 591,
+        "calls": 308,
+        "failed_replies": 36,
+        "returns_without_immediate_gain": 5
+      },
+      "no-signal": {
+        "completed": 599,
+        "calls": 305,
+        "failed_replies": 37,
+        "returns_without_immediate_gain": 4
+      },
+      "no-memo": {
+        "completed": 566,
+        "calls": 316,
+        "failed_replies": 38,
+        "returns_without_immediate_gain": 7
+      },
+      "oracle": {
+        "completed": 633,
+        "calls": 225,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.08333333333333333,
+        "ci95": [
+          0.010416666666666666,
+          0.15104166666666666
+        ],
+        "better": 26,
+        "worse": 12
+      },
+      "reserve": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          -0.026041666666666668,
+          0.11458333333333333
+        ],
+        "better": 23,
+        "worse": 18
+      },
+      "rollout": {
+        "mean": 0.005208333333333333,
+        "ci95": [
+          -0.026041666666666668,
+          0.036458333333333336
+        ],
+        "better": 3,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": -0.041666666666666664,
+        "ci95": [
+          -0.08333333333333333,
+          -0.005208333333333333
+        ],
+        "better": 2,
+        "worse": 9
+      },
+      "no-memo": {
+        "mean": 0.13020833333333334,
+        "ci95": [
+          0.07291666666666667,
+          0.19270833333333334
+        ],
+        "better": 18,
+        "worse": 0
+      }
+    }
+  },
+  "reversed-3": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 592,
+        "calls": 399,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 11
+      },
+      "edf": {
+        "completed": 591,
+        "calls": 413,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 17
+      },
+      "lst": {
+        "completed": 596,
+        "calls": 411,
+        "failed_replies": 57,
+        "returns_without_immediate_gain": 14
+      },
+      "total": {
+        "completed": 595,
+        "calls": 399,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 10
+      },
+      "greedy": {
+        "completed": 607,
+        "calls": 395,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 11
+      },
+      "reserve": {
+        "completed": 612,
+        "calls": 393,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 7
+      },
+      "rollout": {
+        "completed": 616,
+        "calls": 385,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 11
+      },
+      "evc": {
+        "completed": 622,
+        "calls": 389,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 5
+      },
+      "no-signal": {
+        "completed": 632,
+        "calls": 392,
+        "failed_replies": 52,
+        "returns_without_immediate_gain": 7
+      },
+      "no-memo": {
+        "completed": 601,
+        "calls": 399,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 6
+      },
+      "oracle": {
+        "completed": 652,
+        "calls": 244,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.078125,
+        "ci95": [
+          0.010416666666666666,
+          0.15104166666666666
+        ],
+        "better": 19,
+        "worse": 9
+      },
+      "reserve": {
+        "mean": 0.052083333333333336,
+        "ci95": [
+          -0.015625,
+          0.13020833333333334
+        ],
+        "better": 15,
+        "worse": 9
+      },
+      "rollout": {
+        "mean": 0.03125,
+        "ci95": [
+          -0.010416666666666666,
+          0.078125
+        ],
+        "better": 7,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": -0.052083333333333336,
+        "ci95": [
+          -0.09895833333333333,
+          -0.010416666666666666
+        ],
+        "better": 2,
+        "worse": 10
+      },
+      "no-memo": {
+        "mean": 0.109375,
+        "ci95": [
+          0.057291666666666664,
+          0.171875
+        ],
+        "better": 15,
+        "worse": 0
+      }
+    }
+  },
+  "reversed-4": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 610,
+        "calls": 436,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 11
+      },
+      "edf": {
+        "completed": 615,
+        "calls": 465,
+        "failed_replies": 66,
+        "returns_without_immediate_gain": 17
+      },
+      "lst": {
+        "completed": 618,
+        "calls": 466,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 15
+      },
+      "total": {
+        "completed": 612,
+        "calls": 435,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 10
+      },
+      "greedy": {
+        "completed": 624,
+        "calls": 435,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 12
+      },
+      "reserve": {
+        "completed": 625,
+        "calls": 428,
+        "failed_replies": 59,
+        "returns_without_immediate_gain": 9
+      },
+      "rollout": {
+        "completed": 628,
+        "calls": 437,
+        "failed_replies": 62,
+        "returns_without_immediate_gain": 13
+      },
+      "evc": {
+        "completed": 632,
+        "calls": 441,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 14
+      },
+      "no-signal": {
+        "completed": 636,
+        "calls": 447,
+        "failed_replies": 61,
+        "returns_without_immediate_gain": 13
+      },
+      "no-memo": {
+        "completed": 615,
+        "calls": 457,
+        "failed_replies": 60,
+        "returns_without_immediate_gain": 16
+      },
+      "oracle": {
+        "completed": 657,
+        "calls": 249,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.041666666666666664,
+        "ci95": [
+          -0.010416666666666666,
+          0.09895833333333333
+        ],
+        "better": 13,
+        "worse": 7
+      },
+      "reserve": {
+        "mean": 0.036458333333333336,
+        "ci95": [
+          -0.015625,
+          0.09375
+        ],
+        "better": 10,
+        "worse": 7
+      },
+      "rollout": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.010416666666666666,
+          0.057291666666666664
+        ],
+        "better": 5,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": -0.020833333333333332,
+        "ci95": [
+          -0.0625,
+          0.020833333333333332
+        ],
+        "better": 3,
+        "worse": 7
+      },
+      "no-memo": {
+        "mean": 0.08854166666666667,
+        "ci95": [
+          0.036458333333333336,
+          0.14583333333333334
+        ],
+        "better": 14,
+        "worse": 1
+      }
+    }
+  },
+  "static-1": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 522,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "edf": {
+        "completed": 526,
+        "calls": 192,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "lst": {
+        "completed": 531,
+        "calls": 192,
+        "failed_replies": 22,
+        "returns_without_immediate_gain": 0
+      },
+      "total": {
+        "completed": 527,
+        "calls": 192,
+        "failed_replies": 24,
+        "returns_without_immediate_gain": 0
+      },
+      "greedy": {
+        "completed": 556,
+        "calls": 192,
+        "failed_replies": 26,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 553,
+        "calls": 190,
+        "failed_replies": 25,
+        "returns_without_immediate_gain": 0
+      },
+      "rollout": {
+        "completed": 559,
+        "calls": 191,
+        "failed_replies": 12,
+        "returns_without_immediate_gain": 4
+      },
+      "evc": {
+        "completed": 555,
+        "calls": 188,
+        "failed_replies": 13,
+        "returns_without_immediate_gain": 4
+      },
+      "no-signal": {
+        "completed": 553,
+        "calls": 189,
+        "failed_replies": 17,
+        "returns_without_immediate_gain": 4
+      },
+      "no-memo": {
+        "completed": 534,
+        "calls": 187,
+        "failed_replies": 16,
+        "returns_without_immediate_gain": 5
+      },
+      "oracle": {
+        "completed": 588,
+        "calls": 162,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": -0.005208333333333333,
+        "ci95": [
+          -0.07291666666666667,
+          0.0625
+        ],
+        "better": 16,
+        "worse": 17
+      },
+      "reserve": {
+        "mean": 0.010416666666666666,
+        "ci95": [
+          -0.057291666666666664,
+          0.078125
+        ],
+        "better": 17,
+        "worse": 15
+      },
+      "rollout": {
+        "mean": -0.020833333333333332,
+        "ci95": [
+          -0.041666666666666664,
+          -0.005208333333333333
+        ],
+        "better": 0,
+        "worse": 4
+      },
+      "no-signal": {
+        "mean": 0.010416666666666666,
+        "ci95": [
+          -0.03125,
+          0.046875
+        ],
+        "better": 8,
+        "worse": 6
+      },
+      "no-memo": {
+        "mean": 0.109375,
+        "ci95": [
+          0.036458333333333336,
+          0.1875
+        ],
+        "better": 12,
+        "worse": 1
+      }
+    }
+  },
+  "static-2": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 579,
+        "calls": 309,
+        "failed_replies": 43,
+        "returns_without_immediate_gain": 1
+      },
+      "edf": {
+        "completed": 584,
+        "calls": 318,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 1
+      },
+      "lst": {
+        "completed": 587,
+        "calls": 319,
+        "failed_replies": 43,
+        "returns_without_immediate_gain": 1
+      },
+      "total": {
+        "completed": 584,
+        "calls": 309,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 1
+      },
+      "greedy": {
+        "completed": 605,
+        "calls": 306,
+        "failed_replies": 46,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 603,
+        "calls": 308,
+        "failed_replies": 46,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 604,
+        "calls": 298,
+        "failed_replies": 33,
+        "returns_without_immediate_gain": 1
+      },
+      "evc": {
+        "completed": 604,
+        "calls": 299,
+        "failed_replies": 35,
+        "returns_without_immediate_gain": 1
+      },
+      "no-signal": {
+        "completed": 600,
+        "calls": 294,
+        "failed_replies": 37,
+        "returns_without_immediate_gain": 1
+      },
+      "no-memo": {
+        "completed": 586,
+        "calls": 292,
+        "failed_replies": 36,
+        "returns_without_immediate_gain": 3
+      },
+      "oracle": {
+        "completed": 642,
+        "calls": 216,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": -0.005208333333333333,
+        "ci95": [
+          -0.06770833333333333,
+          0.052083333333333336
+        ],
+        "better": 14,
+        "worse": 15
+      },
+      "reserve": {
+        "mean": 0.005208333333333333,
+        "ci95": [
+          -0.0625,
+          0.06770833333333333
+        ],
+        "better": 19,
+        "worse": 19
+      },
+      "rollout": {
+        "mean": 0,
+        "ci95": [
+          -0.026041666666666668,
+          0.026041666666666668
+        ],
+        "better": 1,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.026041666666666668,
+          0.07291666666666667
+        ],
+        "better": 7,
+        "worse": 6
+      },
+      "no-memo": {
+        "mean": 0.09375,
+        "ci95": [
+          0.046875,
+          0.14583333333333334
+        ],
+        "better": 14,
+        "worse": 0
+      }
+    }
+  },
+  "static-3": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 607,
+        "calls": 368,
+        "failed_replies": 49,
+        "returns_without_immediate_gain": 1
+      },
+      "edf": {
+        "completed": 613,
+        "calls": 386,
+        "failed_replies": 56,
+        "returns_without_immediate_gain": 2
+      },
+      "lst": {
+        "completed": 615,
+        "calls": 384,
+        "failed_replies": 54,
+        "returns_without_immediate_gain": 1
+      },
+      "total": {
+        "completed": 610,
+        "calls": 368,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 1
+      },
+      "greedy": {
+        "completed": 625,
+        "calls": 364,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 628,
+        "calls": 362,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 622,
+        "calls": 352,
+        "failed_replies": 48,
+        "returns_without_immediate_gain": 1
+      },
+      "evc": {
+        "completed": 629,
+        "calls": 358,
+        "failed_replies": 47,
+        "returns_without_immediate_gain": 1
+      },
+      "no-signal": {
+        "completed": 632,
+        "calls": 357,
+        "failed_replies": 45,
+        "returns_without_immediate_gain": 1
+      },
+      "no-memo": {
+        "completed": 613,
+        "calls": 353,
+        "failed_replies": 47,
+        "returns_without_immediate_gain": 2
+      },
+      "oracle": {
+        "completed": 658,
+        "calls": 232,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.020833333333333332,
+        "ci95": [
+          -0.036458333333333336,
+          0.08333333333333333
+        ],
+        "better": 14,
+        "worse": 11
+      },
+      "reserve": {
+        "mean": 0.005208333333333333,
+        "ci95": [
+          -0.057291666666666664,
+          0.07291666666666667
+        ],
+        "better": 11,
+        "worse": 12
+      },
+      "rollout": {
+        "mean": 0.036458333333333336,
+        "ci95": [
+          -0.005208333333333333,
+          0.08333333333333333
+        ],
+        "better": 8,
+        "worse": 3
+      },
+      "no-signal": {
+        "mean": -0.015625,
+        "ci95": [
+          -0.06770833333333333,
+          0.041666666666666664
+        ],
+        "better": 6,
+        "worse": 9
+      },
+      "no-memo": {
+        "mean": 0.08333333333333333,
+        "ci95": [
+          0.036458333333333336,
+          0.140625
+        ],
+        "better": 13,
+        "worse": 1
+      }
+    }
+  },
+  "static-4": {
+    "n": 192,
+    "targets": 681,
+    "methods": {
+      "fifo": {
+        "completed": 620,
+        "calls": 384,
+        "failed_replies": 49,
+        "returns_without_immediate_gain": 1
+      },
+      "edf": {
+        "completed": 631,
+        "calls": 419,
+        "failed_replies": 58,
+        "returns_without_immediate_gain": 2
+      },
+      "lst": {
+        "completed": 636,
+        "calls": 421,
+        "failed_replies": 54,
+        "returns_without_immediate_gain": 1
+      },
+      "total": {
+        "completed": 622,
+        "calls": 384,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 1
+      },
+      "greedy": {
+        "completed": 633,
+        "calls": 384,
+        "failed_replies": 55,
+        "returns_without_immediate_gain": 0
+      },
+      "reserve": {
+        "completed": 633,
+        "calls": 380,
+        "failed_replies": 50,
+        "returns_without_immediate_gain": 3
+      },
+      "rollout": {
+        "completed": 635,
+        "calls": 388,
+        "failed_replies": 55,
+        "returns_without_immediate_gain": 1
+      },
+      "evc": {
+        "completed": 638,
+        "calls": 391,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 1
+      },
+      "no-signal": {
+        "completed": 636,
+        "calls": 391,
+        "failed_replies": 53,
+        "returns_without_immediate_gain": 1
+      },
+      "no-memo": {
+        "completed": 625,
+        "calls": 385,
+        "failed_replies": 51,
+        "returns_without_immediate_gain": 2
+      },
+      "oracle": {
+        "completed": 661,
+        "calls": 235,
+        "failed_replies": 0,
+        "returns_without_immediate_gain": 0
+      }
+    },
+    "differences": {
+      "greedy": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.026041666666666668,
+          0.078125
+        ],
+        "better": 11,
+        "worse": 8
+      },
+      "reserve": {
+        "mean": 0.026041666666666668,
+        "ci95": [
+          -0.026041666666666668,
+          0.08333333333333333
+        ],
+        "better": 9,
+        "worse": 8
+      },
+      "rollout": {
+        "mean": 0.015625,
+        "ci95": [
+          -0.010416666666666666,
+          0.052083333333333336
+        ],
+        "better": 4,
+        "worse": 2
+      },
+      "no-signal": {
+        "mean": 0.010416666666666666,
+        "ci95": [
+          -0.041666666666666664,
+          0.0625
+        ],
+        "better": 6,
+        "worse": 6
+      },
+      "no-memo": {
+        "mean": 0.06770833333333333,
+        "ci95": [
+          0.020833333333333332,
+          0.11458333333333333
+        ],
+        "better": 11,
+        "worse": 1
+      }
+    }
+  }
+}

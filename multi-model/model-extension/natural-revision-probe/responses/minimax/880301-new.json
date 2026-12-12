@@ -1,0 +1,39 @@
+{
+  "seed": 880301,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "b54d5380233fc6af66cf6fa577fe2f2aa48802a7834d588460b26ec691d4e670",
+  "request_sha256": "69bed6111b4f7fe018796ce69e166f2943c3ed904ffda28074391ca44a3f6a28",
+  "started_utc": "2026-11-27T11:26:31.855501+00:00",
+  "reply": {
+    "id": "07589be963c2e43d639af743b6270147",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12067,
+      "total_characters": 0,
+      "prompt_tokens": 11477,
+      "completion_tokens": 590,
+      "completion_tokens_details": {
+        "reasoning_tokens": 102
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"3822adf50728\",\"observation_tick\":15580,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    p = (state.get(\\\"economy_plan\\\") or {}).copy()\\n    p[\\\"harvester_target\\\"] = 6\\n    p[\\\"refinery_target\\\"] = 3\\n    p[\\\"reserve\\\"] = 100\\n    p[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    p[\\\"unit_targets\\\"] = {\\\"e1\\\":18,\\\"e3\\\":12,\\\"1tnk\\\":2,\\\"2tnk\\\":18,\\\"3tnk\\\":18,\\\"arty\\\":5,\\\"v2rl\\\":5,\\\"ftrk\\\":2}\\n    wake = False\\n    m = state.get(\\\"metrics\\\") or {}\\n    ec = state.get(\\\"economy\\\") or {}\\n    if m.get(\\\"harvester_loss\\\",0) > 0 or m.get(\\\"base_hp_drop\\\",0) > 0:\\n        wake = True\\n    if ec.get(\\\"power_drained\\\",0) > ec.get(\\\"power_provided\\\",0):\\n        wake = True\\n    if ec.get(\\\"harvester_count\\\",0) < 6:\\n        wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\\n\",\"valid_for_seconds\":120,\"reason\":\"Soviet base has six harvesters, three refineries, advanced technology, and 4183 ore with no visible enemies. Preserve the covered six-harvester/three-refinery economy, finish the active weapon-factory, V2 rocket, and antiarmor queues, then continue replenishing e1/e3, 3tnk, and V2RL toward the campaign stock floors. Power is adequate at 500/430; request a wake if losses or power drain occurs.\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:37.460962+00:00",
+  "elapsed_s": 5.609
+}

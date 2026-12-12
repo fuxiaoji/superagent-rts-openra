@@ -1,0 +1,320 @@
+seed,model,role,request_id,id,actual_model,reason,tick,source_link,completion_tick,elapsed_s,accepted,installed,finish_reason,input_tokens,output_tokens,reported_reasoning_tokens,error,overlaps_other_role,condition
+880301,glm-5.3-flash,strategy,research-00001-strategy,chatcmpl-f8277a9c,glm-5.3-flash,initial,5,,65,2.422,1,0,stop,4397,198,9,,1,Cap120
+880301,glm-5.3-flash,logistics,research-00002-logistics,chatcmpl-18a273e7,glm-5.3-flash,initial,5,,110,4.218,1,1,stop,4420,540,14,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00003-tactics,chatcmpl-b21740bd,glm-5.3-flash,initial,5,,110,4.265,1,0,stop,4376,669,23,,1,Cap120
+880301,glm-5.3-flash,strategy,research-00004-strategy,chatcmpl-576fcfb9,glm-5.3-flash,heartbeat,2900,,2980,3.218,1,0,stop,6547,224,39,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00006-tactics,chatcmpl-2dbcfa0e,glm-5.3-flash,heartbeat,2900,,3005,4.297,1,0,stop,6526,536,30,,1,Cap120
+880301,glm-5.3-flash,logistics,research-00005-logistics,chatcmpl-50f77079,glm-5.3-flash,heartbeat,2900,,3010,4.562,1,1,stop,6856,518,44,,1,Cap120
+880301,glm-5.3-flash,strategy,research-00007-strategy,chatcmpl-0327eeb4,glm-5.3-flash,heartbeat,5820,,5890,2.781,1,0,stop,8152,195,15,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00009-tactics,chatcmpl-1c0306d2,glm-5.3-flash,heartbeat,5820,,5910,3.609,1,0,stop,8131,441,91,,1,Cap120
+880301,glm-5.3-flash,logistics,research-00008-logistics,chatcmpl-93c685fc,glm-5.3-flash,heartbeat,5820,,5930,4.39,1,1,stop,8461,511,50,,1,Cap120
+880301,glm-5.3-flash,strategy,research-00010-strategy,chatcmpl-55edee39,glm-5.3-flash,heartbeat,8750,,8840,3.578,1,0,stop,9612,287,67,,1,Cap120
+880301,glm-5.3-flash,logistics,research-00011-logistics,chatcmpl-309a7abf,glm-5.3-flash,heartbeat,8750,,8870,4.687,1,1,stop,9921,519,44,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00012-tactics,chatcmpl-20cacc4d,glm-5.3-flash,heartbeat,8750,,8890,5.641,1,0,stop,9591,740,167,,1,Cap120
+880301,glm-5.3-flash,strategy,research-00013-strategy,chatcmpl-3e95651f,glm-5.3-flash,heartbeat,11700,,11785,3.359,1,0,stop,11576,255,29,,1,Cap120
+880301,glm-5.3-flash,logistics,research-00014-logistics,chatcmpl-60c1516e,glm-5.3-flash,heartbeat,11700,,11830,5.079,1,1,stop,11885,511,38,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00015-tactics,chatcmpl-10844f6a,glm-5.3-flash,heartbeat,11700,,11855,6.125,1,0,stop,11555,876,85,,1,Cap120
+880301,glm-5.3-flash,tactics,research-00018-tactics,,,heartbeat,14650,,14665,0.484,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,strategy,research-00016-strategy,,,heartbeat,14650,,14665,0.562,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,logistics,research-00017-logistics,,,heartbeat,14650,,14665,0.563,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,strategy,research-00019-strategy,,,heartbeat,17590,,17605,0.516,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,logistics,research-00020-logistics,,,heartbeat,17590,,17605,0.531,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,tactics,research-00021-tactics,,,heartbeat,17590,,17605,0.547,0,0,,0,0,,HTTP 429,1,Cap120
+880301,glm-5.3-flash,strategy,research-00001-strategy,,,initial,5,,20,0.578,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,glm-5.3-flash,logistics,research-00008-logistics,,,initial,20,,35,0.579,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,glm-5.3-flash,tactics,research-00012-tactics,,,initial,35,,50,0.516,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,glm-5.3-flash,strategy,research-00013-strategy,,,heartbeat,2850,,2870,0.718,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,glm-5.3-flash,logistics,research-00015-logistics,,,heartbeat,2870,,2895,0.968,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,glm-5.3-flash,tactics,research-00019-tactics,,,heartbeat,2895,,2915,0.656,0,0,,0,0,,HTTP 429,0,OneWorker
+880301,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,20,0.562,0,0,,0,0,,HTTP 429,1,MiniEvent
+880301,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,20,0.563,0,0,,0,0,,HTTP 429,1,MiniEvent
+880301,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,20,0.563,0,0,,0,0,,HTTP 429,1,MiniEvent
+880301,minimax-m3.1-flash,tactics,research-00004-tactics,,,objective_event,285,,300,0.547,0,0,,0,0,,HTTP 429,0,MiniEvent
+880301,minimax-m3.1-flash,logistics,research-00005-logistics,,,objective_event,355,,370,0.515,0,0,,0,0,,HTTP 429,0,MiniEvent
+880301,minimax-m3.1-flash,tactics,research-00006-tactics,,,objective_event,570,,585,0.61,0,0,,0,0,,HTTP 429,0,MiniEvent
+880301,minimax-m3.1-flash,logistics,research-00002-logistics,0752fee85948cf3f53a274a413463094,minimax-m3.1-flash,initial,5,,115,4.234,1,1,stop,4666,711,151,,1,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00001-strategy,0752fee7abdc71bf160d0693e89e2192,minimax-m3.1-flash,initial,5,,155,5.922,1,0,stop,4655,348,66,,1,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00003-tactics,0752fee82fb77ade5e5dac35988c7422,minimax-m3.1-flash,initial,5,,200,7.703,1,1,stop,4628,722,331,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00004-logistics,0752fef7153dc6a67717c79390014c1b,minimax-m3.1-flash,model_written_script,385,,510,4.812,1,1,stop,6759,991,150,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00005-logistics,0752ff067a1736672d73f75aa06e651a,minimax-m3.1-flash,model_written_script,760,,865,4.016,1,1,stop,7777,946,173,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00006-logistics,0752ff153d2f3d118206e5c2b4325f50,minimax-m3.1-flash,model_written_script,1135,,1275,5.594,1,1,stop,8147,843,64,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00007-logistics,0752ff4198828c72bd7e92f857d07e17,minimax-m3.1-flash,model_written_script,2230,382009a8a49101236a3e244caf7bceb66f6a8df26e08dc45fd0df40de3972bbd,2325,3.609,1,1,stop,8312,935,146,,0,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00008-strategy,0752ff60554d8b2e0edeea8950936e6e,minimax-m3.1-flash,heartbeat,3005,,3200,7.891,1,0,stop,7964,352,126,,1,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00009-tactics,0752ff600b3b0987515597c027595d56,minimax-m3.1-flash,heartbeat,3005,,3330,13.172,1,0,stop,8245,783,147,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00010-logistics,0752ff95d4d601f4bf4eecc993e15e43,minimax-m3.1-flash,model_written_script,4300,382009a8a49101236a3e244caf7bceb66f6a8df26e08dc45fd0df40de3972bbd,4800,20.422,1,1,stop,8520,1083,326,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00011-logistics,0752ffb330a0d44a934df60bd2b04fde,minimax-m3.1-flash,model_written_script,5045,64e686410ec69c54e1b5dadbb4c1524b487d3c4925a35367f06432ce1650b5a9,5460,16.829,1,1,stop,9708,1118,331,,0,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00013-tactics,0752ffd8e7f2d922055a01cbc4933cb9,minimax-m3.1-flash,heartbeat,5930,,6135,8.468,1,1,stop,10170,862,240,,1,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00012-strategy,0752ffd80e0ff8125507221ec10f8fcb,minimax-m3.1-flash,heartbeat,5930,,6140,8.546,1,0,stop,9901,664,400,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00014-logistics,0752ffdc888d7e339c6098e57734fea1,minimax-m3.1-flash,model_written_script,6035,f2624ba171355f92c0b11acb345d3acc88e219112a87eab94644dd540d26e983,6165,5.266,1,1,stop,10702,939,251,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00015-logistics,0752ffecc57a1d620ba8fff16c5cbf84,minimax-m3.1-flash,model_written_script,6430,f25b7ff1e2cab9c2d8b28924d2cdb4266ffbe4cd642268d58045457a71e86e6c,6550,4.75,1,1,stop,10900,873,179,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00016-logistics,07530012f2f55713679428f1e9f3675b,minimax-m3.1-flash,model_written_script,7360,f48a0e18f4ce464d3e74c189569e71573c5e5d9fd70da13c26e6d7ce4bfc0eb8,7515,6.141,1,1,stop,10454,861,79,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00017-logistics,0753003253a9f29e9fc436ab85bc88fb,minimax-m3.1-flash,model_written_script,8125,0e6c78c65ba1cb8ca2e51c15da170bbd9b32bb08263abf16c9e1182dd0b63ca2,8255,5.328,1,1,stop,11620,1121,352,,0,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00019-tactics,075300505855225eaa9fca5a095a3e83,minimax-m3.1-flash,heartbeat,8865,,8970,4.266,1,1,stop,12115,811,170,,1,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00018-strategy,07530050fec901faf55a18cc886d1014,minimax-m3.1-flash,heartbeat,8865,,9020,6.171,1,0,stop,11656,332,96,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00020-logistics,075300aabe62a5d5f2136d79656c08e4,minimax-m3.1-flash,heartbeat,11075,,11240,6.515,1,1,stop,13715,1136,403,,0,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00021-strategy,075300c882dd8df03aac6e74efe302c1,minimax-m3.1-flash,heartbeat,11815,,12065,9.875,1,0,stop,13022,580,351,,1,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00022-tactics,075300c8ef293b369d88aa306a355499,minimax-m3.1-flash,heartbeat,11815,,12150,13.438,1,1,stop,13511,2418,1198,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00023-logistics,075301224499f66e61c6bd1167a34bfa,minimax-m3.1-flash,heartbeat,14040,,14460,17.078,1,1,stop,14967,918,279,,0,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00024-logistics,075301345d88d671337e5e8a1ea384f7,minimax-m3.1-flash,model_written_script,14460,61255350bf14283cef986094915908af6413f76de6ac31f2ec98694c162d1861,14650,7.531,1,1,stop,15355,1022,412,,0,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00025-strategy,07530140395c389747a48e0b0cf60019,minimax-m3.1-flash,heartbeat,14780,,14885,4.016,1,0,stop,13452,462,210,,1,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00026-tactics,07530140d743b18fe09bb1d96f56a0b6,minimax-m3.1-flash,heartbeat,14780,,15010,9.094,1,1,stop,14496,883,196,,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00027-logistics,,,heartbeat,17430,,17445,0.562,0,0,,0,0,,HTTP 429,0,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00029-tactics,,,heartbeat,17750,,17770,0.64,0,0,,0,0,,HTTP 429,1,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00028-strategy,,,heartbeat,17750,,17770,0.687,0,0,,0,0,,HTTP 429,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00030-logistics,,,model_written_script,17805,,17830,0.953,0,0,,0,0,,HTTP 429,0,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00031-strategy,,,heartbeat,20700,,20720,0.609,0,0,,0,0,,HTTP 429,1,MiniMax
+880301,minimax-m3.1-flash,logistics,research-00033-logistics,,,heartbeat,20750,,20770,0.687,0,0,,0,0,,HTTP 429,1,MiniMax
+880301,minimax-m3.1-flash,tactics,research-00032-tactics,,,heartbeat,20700,,20810,4.312,0,0,,0,0,,HTTP 429,1,MiniMax
+880301,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,20,0.578,0,0,,0,0,,HTTP 429,1,MiniFixed
+880301,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniFixed
+880301,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,30,0.844,0,0,,0,0,,HTTP 429,1,MiniFixed
+880301,minimax-m3.1-flash,tactics,research-00004-tactics,,,periodic,715,,730,0.625,0,0,,0,0,,HTTP 429,0,MiniFixed
+880301,minimax-m3.1-flash,logistics,research-00005-logistics,,,periodic,1065,,1085,0.641,0,0,,0,0,,HTTP 429,0,MiniFixed
+880301,minimax-m3.1-flash,tactics,research-00006-tactics,,,periodic,1415,,1430,0.594,0,0,,0,0,,HTTP 429,0,MiniFixed
+880307,glm-5.3-flash,strategy,research-00001-strategy,,,initial,5,,25,0.656,0,0,,0,0,,HTTP 429,0,OneWorker
+880307,glm-5.3-flash,logistics,research-00010-logistics,,,initial,25,,40,0.578,0,0,,0,0,,HTTP 429,0,OneWorker
+880307,glm-5.3-flash,tactics,research-00014-tactics,,,initial,40,,55,0.594,0,0,,0,0,,HTTP 429,0,OneWorker
+880307,glm-5.3-flash,strategy,research-00015-strategy,,,heartbeat,2850,,2870,0.641,0,0,,0,0,,HTTP 429,0,OneWorker
+880307,glm-5.3-flash,logistics,research-00016-logistics,,,heartbeat,2870,,2890,0.609,0,0,,0,0,,HTTP 429,0,OneWorker
+880307,glm-5.3-flash,tactics,research-00017-tactics,,,heartbeat,2890,,2905,0.547,0,0,,0,0,,HTTP 429,0,OneWorker
+880310,glm-5.3-flash,tactics,research-00003-tactics,,,initial,5,,25,0.594,0,0,,0,0,,HTTP 429,1,Cap30
+880310,glm-5.3-flash,strategy,research-00001-strategy,,,initial,5,,25,0.61,0,0,,0,0,,HTTP 429,1,Cap30
+880310,glm-5.3-flash,logistics,research-00002-logistics,,,initial,5,,25,0.625,0,0,,0,0,,HTTP 429,1,Cap30
+880310,glm-5.3-flash,tactics,research-00006-tactics,,,heartbeat,2850,,2865,0.594,0,0,,0,0,,HTTP 429,1,Cap30
+880310,glm-5.3-flash,strategy,research-00004-strategy,,,heartbeat,2850,,2865,0.594,0,0,,0,0,,HTTP 429,1,Cap30
+880310,glm-5.3-flash,logistics,research-00005-logistics,,,heartbeat,2850,,2870,0.609,0,0,,0,0,,HTTP 429,1,Cap30
+880311,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,20,0.578,0,0,,0,0,,HTTP 429,1,MiniMax
+880311,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniMax
+880311,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniMax
+880311,minimax-m3.1-flash,strategy,research-00004-strategy,,,heartbeat,2875,,2890,0.515,0,0,,0,0,,HTTP 429,1,MiniMax
+880311,minimax-m3.1-flash,tactics,research-00006-tactics,,,heartbeat,2875,,2890,0.531,0,0,,0,0,,HTTP 429,1,MiniMax
+880311,minimax-m3.1-flash,logistics,research-00005-logistics,,,heartbeat,2875,,2890,0.547,0,0,,0,0,,HTTP 429,1,MiniMax
+880316,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniEvent
+880316,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniEvent
+880316,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniEvent
+880316,minimax-m3.1-flash,tactics,research-00004-tactics,,,objective_event,290,,310,0.734,0,0,,0,0,,HTTP 429,0,MiniEvent
+880316,minimax-m3.1-flash,logistics,research-00005-logistics,,,objective_event,360,,380,0.781,0,0,,0,0,,HTTP 429,0,MiniEvent
+880316,minimax-m3.1-flash,tactics,research-00006-tactics,,,objective_event,580,,595,0.61,0,0,,0,0,,HTTP 429,0,MiniEvent
+880316,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniFixed
+880316,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,20,0.578,0,0,,0,0,,HTTP 429,1,MiniFixed
+880316,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,20,0.594,0,0,,0,0,,HTTP 429,1,MiniFixed
+880316,minimax-m3.1-flash,tactics,research-00004-tactics,,,periodic,715,,730,0.546,0,0,,0,0,,HTTP 429,0,MiniFixed
+880316,minimax-m3.1-flash,logistics,research-00005-logistics,,,periodic,1070,,1085,0.531,0,0,,0,0,,HTTP 429,0,MiniFixed
+880316,minimax-m3.1-flash,tactics,research-00006-tactics,,,periodic,1430,,1450,0.64,0,0,,0,0,,HTTP 429,0,MiniFixed
+880321,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,30,0.797,0,0,,0,0,,HTTP 429,1,MiniMax
+880321,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,30,0.781,0,0,,0,0,,HTTP 429,1,MiniMax
+880321,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,35,1.016,0,0,,0,0,,HTTP 429,1,MiniMax
+880321,minimax-m3.1-flash,strategy,research-00004-strategy,,,heartbeat,3010,,3030,0.687,0,0,,0,0,,HTTP 429,1,MiniMax
+880321,minimax-m3.1-flash,logistics,research-00005-logistics,,,heartbeat,3010,,3030,0.687,0,0,,0,0,,HTTP 429,1,MiniMax
+880321,minimax-m3.1-flash,tactics,research-00006-tactics,,,heartbeat,3010,,3030,0.688,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,logistics,research-00002-logistics,,,initial,5,,25,0.578,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,strategy,research-00001-strategy,,,initial,5,,25,0.593,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,tactics,research-00003-tactics,,,initial,5,,25,0.594,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,strategy,research-00004-strategy,,,heartbeat,3010,,3025,0.516,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,tactics,research-00006-tactics,,,heartbeat,3010,,3025,0.516,0,0,,0,0,,HTTP 429,1,MiniMax
+880323,minimax-m3.1-flash,logistics,research-00005-logistics,,,heartbeat,3010,,3025,0.594,0,0,,0,0,,HTTP 429,1,MiniMax
+880309,deepseek-flash,logistics,research-00002-logistics,cd02edd8-b78e-4995-863b-859bfa1e44d0,deepseek-flash,initial,5,,80,2.969,1,1,stop,4738,612,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00003-tactics,c769ece3-330f-4104-aea1-295f962fe3b9,deepseek-flash,initial,5,,85,3.046,1,1,stop,4698,425,,,1,DeepSeek
+880309,deepseek-flash,strategy,research-00001-strategy,6a8c87fa-4b58-45bd-a600-320cd068221a,deepseek-flash,initial,5,,100,3.75,1,0,stop,4719,767,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00005-logistics,006c1898-ccbc-4c72-b9f7-ad76b2cca54b,deepseek-flash,heartbeat,2810,,2900,3.594,1,1,stop,8453,598,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00006-tactics,aa6c383f-f738-4c82-a95b-cff4e4d6e42a,deepseek-flash,heartbeat,2810,,2905,3.907,1,1,stop,8302,552,,,1,DeepSeek
+880309,deepseek-flash,strategy,research-00004-strategy,e573a254-221a-46e6-ac04-6d3b2e3c8bd1,deepseek-flash,heartbeat,2810,,2945,5.39,1,0,stop,8029,1039,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00007-logistics,b1f53696-8b8f-4155-90bd-4e8ae3b8a9e1,deepseek-flash,model_written_script,3275,c3636f72f3cf5a97f47d199c3c0c623f843f7ab5a404cbe858578fdac74788ed,3345,2.796,1,1,stop,8945,582,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00008-logistics,6c4763d7-7d4a-405a-8f7c-87a5110a3a8a,deepseek-flash,model_written_script,3630,c3636f72f3cf5a97f47d199c3c0c623f843f7ab5a404cbe858578fdac74788ed,3705,3.063,1,1,stop,8930,623,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00009-logistics,474a3338-9854-4697-89f2-4282dc424315,deepseek-flash,model_written_script,3985,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,4060,3.0,1,1,stop,9403,627,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00010-logistics,3890ebb7-632f-41aa-9d6b-e049ec1500a0,deepseek-flash,model_written_script,4340,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,4430,3.61,1,1,stop,9141,642,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00011-logistics,426238d3-ac70-4bcd-89a7-f7ab717b2701,deepseek-flash,model_written_script,4705,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,4790,3.453,1,1,stop,9381,639,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00012-logistics,5ba3f70e-67ed-4e2c-acee-32c567fa48ea,deepseek-flash,model_written_script,5065,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,5155,3.578,1,1,stop,9445,619,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00013-logistics,ce4a813f-013d-4f59-8313-c5f6831c33c3,deepseek-flash,model_written_script,5435,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,5505,2.766,1,1,stop,9749,603,,,0,DeepSeek
+880309,deepseek-flash,strategy,research-00014-strategy,c1511ef7-900a-4f1b-9ec5-671966cea0ff,deepseek-flash,heartbeat,5670,,5730,2.344,1,0,stop,10018,229,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00015-tactics,5c2196a2-525e-43b7-9715-d4e214b62218,deepseek-flash,heartbeat,5670,,5740,2.765,1,1,stop,10396,534,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00016-logistics,9860f605-17d2-440c-8440-4de821108561,deepseek-flash,model_written_script,5800,f1befa196b6f83afe08909b78f207e478ff343f8e2d7f14253b2f1091c96635f,5880,3.188,1,1,stop,10585,707,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00017-logistics,7f1db71c-b3d4-47d9-bfdd-7708ded471f6,deepseek-flash,model_written_script,6165,c17e80c07ed2d896c41fa8907e263f69168bb285d5a7c3a83dc20c7ef7054427,6245,3.297,1,1,stop,8377,663,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00018-logistics,0a8d99ba-1b1a-4e74-b729-ccf5d3cbd5ad,deepseek-flash,model_written_script,6535,afacfb9c2f7c5cbcbc3debd17163ce47a07bdbb5d208353a77410ad04f9ee030,6615,3.187,1,1,stop,8280,706,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00019-logistics,b4c7a48f-5625-4dc9-a37e-63946d20f98e,deepseek-flash,model_written_script,6895,60d1e12e9b435986cd2c3954387255d5277237504f0e5207f2dec5e631979f5d,6970,3.266,1,1,stop,8946,702,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00020-logistics,87498334-dcf7-4d92-bd49-61ad45943f08,deepseek-flash,model_written_script,7255,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,7330,3.156,1,1,stop,9093,693,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00021-logistics,5aa631e6-8baa-4dce-a8f1-3cca741239b5,deepseek-flash,model_written_script,7615,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,7710,3.844,1,1,stop,9227,695,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00022-logistics,5f0d0c2d-b21c-4392-9e3e-d5fe833bf1bf,deepseek-flash,model_written_script,7980,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,8070,3.718,1,1,stop,9144,689,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00023-logistics,814f9eac-00ec-42fa-a13d-1de72ab46255,deepseek-flash,model_written_script,8350,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,8435,3.344,1,1,stop,9182,694,,,0,DeepSeek
+880309,deepseek-flash,strategy,research-00024-strategy,52ab03a9-3b13-4f33-9020-8a06ebcd6a18,deepseek-flash,heartbeat,8540,,8605,2.593,1,0,stop,8816,262,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00025-tactics,f7e1989d-e954-44e4-97be-dd7e16aa8255,deepseek-flash,heartbeat,8540,,8620,3.265,1,1,stop,9170,618,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00026-logistics,e0b54be1-2e3f-4986-bf06-4a8c470b7a5f,deepseek-flash,model_written_script,8715,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,8795,3.328,1,1,stop,9969,694,,,0,DeepSeek
+880309,deepseek-flash,tactics,research-00027-tactics,76c7a35a-7217-40c7-a4b0-8188773f7a19,deepseek-flash,model_written_script,8875,eaf6004506c422ea75ff63097957566bc7cf7ff5eeecbb9561946a058da46a95,8955,3.25,1,1,stop,9460,674,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00028-logistics,43bd82a9-617e-442a-8e61-ec80d1e5f4c3,deepseek-flash,model_written_script,9075,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,9160,3.437,1,1,stop,10227,695,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00029-logistics,a8a4c716-1ccc-4587-8681-b66470c0b9da,deepseek-flash,model_written_script,9440,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,9525,3.438,1,1,stop,10221,690,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00030-logistics,b87de6c6-9c4d-4266-a6f0-06c4bdbb65e6,deepseek-flash,model_written_script,9800,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,9875,3.171,1,1,stop,10302,719,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00031-logistics,1b0c0eec-ef93-4c31-ae1f-b8dceeef1f53,deepseek-flash,model_written_script,10160,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,10235,2.969,1,1,stop,10772,679,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00032-logistics,a5d869d9-c339-4562-9761-b8af3a075341,deepseek-flash,model_written_script,10520,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,10610,3.593,1,1,stop,11106,703,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00033-logistics,e7542144-dc81-421b-9560-b981945a30e5,deepseek-flash,model_written_script,10885,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,10965,3.109,1,1,stop,11510,699,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00034-logistics,ce23c4a5-4581-4244-9281-986d9669b050,deepseek-flash,model_written_script,11245,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,11350,4.219,1,1,stop,12315,734,,,0,DeepSeek
+880309,deepseek-flash,strategy,research-00035-strategy,7f7fa0bb-7600-4f0b-8d4b-d469432ec074,deepseek-flash,heartbeat,11415,,11485,2.719,1,0,stop,9267,269,,,0,DeepSeek
+880309,deepseek-flash,tactics,research-00036-tactics,094cdd4e-9ea7-455d-a2c4-f2ebde5b4d03,deepseek-flash,model_written_script,11520,a0041f5f83f37205dae75c544f20d2b6535d6e477794e4a7b3edb2c974062ef1,11600,3.25,1,1,stop,8591,678,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00037-logistics,2788bbaf-fca7-4596-9d8c-25e447f5404e,deepseek-flash,model_written_script,11610,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,11700,3.875,1,1,stop,8366,698,,,0,DeepSeek
+880309,deepseek-flash,tactics,research-00038-tactics,4cd42758-a250-4029-94bb-b490e5ab0b6e,deepseek-flash,model_written_script,11895,a0041f5f83f37205dae75c544f20d2b6535d6e477794e4a7b3edb2c974062ef1,11975,3.281,1,1,stop,9324,677,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00039-logistics,d1dfe782-595f-4404-827f-ee4bb6d60148,deepseek-flash,model_written_script,11970,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,12060,3.609,1,1,stop,9482,696,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00040-logistics,d46f1410-cbb6-4cb2-8902-117da9114452,deepseek-flash,model_written_script,12335,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,12420,3.203,1,1,stop,9637,688,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00041-logistics,f6327514-f27c-478b-9bda-962fa48febac,deepseek-flash,model_written_script,12710,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,12870,6.609,1,1,stop,9679,1652,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00042-logistics,a6755867-d183-40d5-8116-0180c204d58e,deepseek-flash,model_written_script,13075,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,13155,3.313,1,1,stop,10177,697,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00043-logistics,2309bf02-ec47-4c44-96f5-e2da71eee5cc,deepseek-flash,model_written_script,13435,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,13540,4.437,1,1,stop,10350,714,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00044-logistics,0bc75d38-d40f-4516-a5d1-68c8fd1febcb,deepseek-flash,model_written_script,13795,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,13960,6.828,1,1,stop,9429,1664,,,0,DeepSeek
+880309,deepseek-flash,tactics,research-00046-tactics,3e00950e-9e61-4f74-a94a-3a2651842008,deepseek-flash,model_written_script,14185,a0041f5f83f37205dae75c544f20d2b6535d6e477794e4a7b3edb2c974062ef1,14270,3.297,1,1,stop,9622,660,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00045-logistics,c82fe05e-b585-440e-a0ee-5369776b6481,deepseek-flash,model_written_script,14160,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,14330,6.766,1,1,stop,9706,1651,,,1,DeepSeek
+880309,deepseek-flash,strategy,research-00047-strategy,7e0ea9c3-9d35-4d9e-aa88-b70583edb523,deepseek-flash,heartbeat,14310,,14435,5.062,1,0,stop,9310,842,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00048-tactics,f245b5d5-1855-4059-ae48-e05a355fde69,deepseek-flash,model_written_script,14480,a0041f5f83f37205dae75c544f20d2b6535d6e477794e4a7b3edb2c974062ef1,14575,3.734,1,1,stop,9560,748,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00049-logistics,51fb705a-a65e-4bd4-9f1d-69e9ee31481f,deepseek-flash,model_written_script,14525,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,14610,3.437,1,1,stop,9840,711,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00050-tactics,14f34393-f266-42b5-bf0c-3b153a928696,deepseek-flash,model_written_script,14795,a5a1abdeca9bcfb9f6d77d5a6e5b48aee1e2e2394ef9934584622176f4555aa5,14915,4.844,1,1,stop,10043,1054,,,1,DeepSeek
+880309,deepseek-flash,logistics,research-00051-logistics,ea99f7c6-045d-4d41-9385-1e13fe185730,deepseek-flash,model_written_script,14885,c124c8a001253461a7b22ccc0d4270cca95933fd0ed3999db73d12128bcc56b3,14990,4.188,1,1,stop,9650,736,,,1,DeepSeek
+880309,deepseek-flash,tactics,research-00052-tactics,2dee8a0d-f875-4029-89ee-63f64fac10f5,deepseek-flash,model_written_script,15105,868f7a163e5f33af97d58bf96f1ef8058cdde6d3920850b23c2c37bcebb812c1,15230,4.797,1,1,stop,10068,1046,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00053-logistics,95cd1655-b602-43cd-9a20-a3b2457ed7cf,deepseek-flash,model_written_script,15260,3a84a1a77aa92f55ab4b83909ba1d0be5e287244c14f8844ba142e6f76f1b7cf,15350,3.797,1,1,stop,9444,752,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00054-logistics,562f2776-043d-42f5-a79b-29f719f2da6f,deepseek-flash,model_written_script,15620,12869819913b027c97a95f491d2818aa5af10c84ece98d47f9bb978d1062d2c0,15705,3.407,1,1,stop,8080,729,,,0,DeepSeek
+880309,deepseek-flash,logistics,research-00055-logistics,90070e1f-39d7-4c23-beb0-6265d9ca631d,deepseek-flash,model_written_script,15980,0392eca437d981aa65f7e353067c8177179126d64fb8217342df900bcfbca39f,16080,3.938,1,1,stop,7678,752,,,0,DeepSeek
+880321,deepseek-flash,strategy,research-00001-strategy,95454d93-6825-4569-bb81-3c65e7d52549,deepseek-flash,initial,5,,75,2.796,1,0,stop,4721,228,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00002-logistics,97f8570d-a23d-4639-bede-e607dcf237e0,deepseek-flash,initial,5,,80,3.046,1,1,stop,4740,611,,,1,DeepSeek
+880321,deepseek-flash,tactics,research-00003-tactics,c2c4436b-0817-45fc-af8b-d691776ed61d,deepseek-flash,initial,5,,90,3.375,1,0,stop,4700,633,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00004-logistics,57d2695f-31dc-4be0-8d45-258b61242b5b,deepseek-flash,model_written_script,1070,9f9de6074b02f007fb2320acbc46d2804012f920e2f524ab917be99523f87445,1155,3.531,1,1,stop,6527,609,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00005-logistics,1b7e3a79-5da5-44df-8123-8ecce7957f21,deepseek-flash,model_written_script,1430,9f9de6074b02f007fb2320acbc46d2804012f920e2f524ab917be99523f87445,1520,3.484,1,1,stop,6817,618,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00006-logistics,b67f0823-d70d-4d23-b68b-29cd7736dcad,deepseek-flash,model_written_script,1800,9f9de6074b02f007fb2320acbc46d2804012f920e2f524ab917be99523f87445,1880,3.266,1,1,stop,7546,669,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00007-logistics,c4c66caa-2c0d-4fa0-9964-ae17f9e0c962,deepseek-flash,model_written_script,2160,4d3f9dabd413140ebcf6ed746383c9020dd4f1d86122e5b0244e04d09872bb43,2230,2.907,1,1,stop,7740,630,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00008-logistics,c8e6c67b-9bce-4845-aceb-bf386078c6e2,deepseek-flash,model_written_script,2515,4d3f9dabd413140ebcf6ed746383c9020dd4f1d86122e5b0244e04d09872bb43,2595,3.422,1,1,stop,7936,668,,,0,DeepSeek
+880321,deepseek-flash,strategy,research-00009-strategy,9f04f351-529f-4696-8ca2-17cbe924baa6,deepseek-flash,heartbeat,2865,,2920,2.109,1,0,stop,7521,198,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00011-logistics,48400137-544e-4847-b13f-7447d1de32f8,deepseek-flash,model_written_script,2870,4d3f9dabd413140ebcf6ed746383c9020dd4f1d86122e5b0244e04d09872bb43,2975,4.172,1,1,stop,8034,643,,,1,DeepSeek
+880321,deepseek-flash,tactics,research-00010-tactics,b44f774e-4bc3-4ab1-8694-03070a9733aa,deepseek-flash,heartbeat,2865,,2990,4.891,1,1,stop,7500,860,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00012-logistics,8b7513d7-67d9-4342-a345-43f2acb843e4,deepseek-flash,model_written_script,3230,4d3f9dabd413140ebcf6ed746383c9020dd4f1d86122e5b0244e04d09872bb43,3310,3.203,1,1,stop,8507,680,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00013-logistics,0a30fcca-cd8d-42d7-b5cc-fb4eb713b21a,deepseek-flash,model_written_script,3590,489af486f302c07cc825fcae1ec6d7c179f2805ce0de3420dd493819fc66a088,3680,3.704,1,1,stop,9110,707,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00014-logistics,6c8dc566-09df-49a4-946c-ceb2a4fe7fc5,deepseek-flash,model_written_script,3950,885a1de62bf977bc4c81e79c9eb9eee7c2fad147e6c6a95e4ce5e2762f38b239,4035,3.546,1,1,stop,8975,708,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00015-logistics,ddc62b21-920d-43ab-8e30-22c83739ea47,deepseek-flash,model_written_script,4310,eaa4e72fb17de36b91c2046e2e8731b2120498bbc12a7a53a6a05df28b03ad6c,4390,3.109,1,1,stop,9176,710,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00016-logistics,ca5ea439-efde-47d5-b4f7-63e5f7cfb5ba,deepseek-flash,model_written_script,4675,eaa4e72fb17de36b91c2046e2e8731b2120498bbc12a7a53a6a05df28b03ad6c,4765,3.64,1,1,stop,9183,723,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00017-logistics,00aa99ae-3a0c-40aa-9d0a-2c2cf223cfc3,deepseek-flash,model_written_script,5040,eaa4e72fb17de36b91c2046e2e8731b2120498bbc12a7a53a6a05df28b03ad6c,5125,3.343,1,1,stop,8896,726,,,0,DeepSeek
+880321,deepseek-flash,strategy,research-00018-strategy,6799e542-71da-4aa9-a112-1b8a3988ad66,deepseek-flash,heartbeat,5750,,5870,4.875,1,0,stop,8600,1035,,,1,DeepSeek
+880321,deepseek-flash,tactics,research-00019-tactics,54b4e21a-7752-4893-9acb-6e859a173709,deepseek-flash,heartbeat,5750,,5880,5.25,1,1,stop,9264,1340,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00020-logistics,731dc032-c07a-439e-b514-b9e1169804e1,deepseek-flash,model_written_script,5905,eaa4e72fb17de36b91c2046e2e8731b2120498bbc12a7a53a6a05df28b03ad6c,5985,3.078,1,1,stop,10348,710,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00021-logistics,27807265-e8f0-4730-b603-ef91b2ac463d,deepseek-flash,model_written_script,6590,98a0c428479e6e4fce4351d692bd9f8190a491f35bb091ea45fca899c4a85dd5,6680,3.641,1,1,stop,10351,767,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00022-tactics,0d55ef15-623f-4343-bd5c-1014a31c2bbc,deepseek-flash,model_written_script,6755,a068d572720b9a672a00e9deec54bfff9ebcd67a2c1f54f56377d30d9a58e3d7,6865,4.406,1,1,stop,10522,822,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00023-logistics,de01d384-00c1-40df-9149-bb0bc5936db1,deepseek-flash,model_written_script,6955,5b6b1d2297cfa16c5399e4538f047e337d11830fd8df155289d1b31717564631,7045,3.75,1,1,stop,9890,765,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00024-tactics,74c33e28-dc7e-42a8-8a12-877d35d15282,deepseek-flash,model_written_script,7205,a068d572720b9a672a00e9deec54bfff9ebcd67a2c1f54f56377d30d9a58e3d7,7310,4.172,1,1,stop,8832,828,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00025-logistics,97cc2c5f-bc6a-4c8f-ac7c-eee40bf28a56,deepseek-flash,model_written_script,7320,bcae1235bec53149353160149599c5e824b21d74204a6276f156bef9e2bc92c4,7405,3.282,1,1,stop,8814,719,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00026-logistics,c232ffc2-d6e3-4ea0-846c-5b8af585ef3c,deepseek-flash,model_written_script,7810,bcae1235bec53149353160149599c5e824b21d74204a6276f156bef9e2bc92c4,7895,3.422,1,1,stop,9816,747,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00027-logistics,b0a4b2e0-b260-416c-b490-edc730f696d1,deepseek-flash,model_written_script,8180,d4f53556e3d6e342c9dcd6d33b99f01943c7858ade449f58088923bab090b3a6,8265,3.375,1,1,stop,10080,734,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00028-logistics,4078b990-ae5f-4292-b89f-7615d620d237,deepseek-flash,model_written_script,8555,d4f53556e3d6e342c9dcd6d33b99f01943c7858ade449f58088923bab090b3a6,8655,4.047,1,1,stop,9867,766,,,1,DeepSeek
+880321,deepseek-flash,strategy,research-00029-strategy,0a69a1f4-5b35-4a32-bf13-e1a126ae4dff,deepseek-flash,heartbeat,8645,,8700,2.188,1,0,stop,9277,240,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00030-logistics,03ab1153-3b8b-447f-993e-b0216b7b1e69,deepseek-flash,model_written_script,8920,d4f53556e3d6e342c9dcd6d33b99f01943c7858ade449f58088923bab090b3a6,9010,3.562,1,1,stop,10018,746,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00031-tactics,c1bae519-5e4e-4055-a8d2-b8a5ad916a18,deepseek-flash,model_written_script,9050,6445162717c2d89c9c64b9acab0d76d1863f0d6efde01e92c2c6390721a58d1c,9130,3.25,1,1,stop,10045,814,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00032-logistics,60a54462-3eac-4917-bc86-2858c11efaaa,deepseek-flash,model_written_script,9280,d4f53556e3d6e342c9dcd6d33b99f01943c7858ade449f58088923bab090b3a6,9400,3.906,1,1,stop,10287,741,,,1,DeepSeek
+880321,deepseek-flash,tactics,research-00033-tactics,340275ef-886a-442c-af9b-6b296ba5c1a5,deepseek-flash,model_written_script,9340,6445162717c2d89c9c64b9acab0d76d1863f0d6efde01e92c2c6390721a58d1c,9505,3.375,1,1,stop,10444,802,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00034-logistics,48e77902-4b50-40e0-8acf-75d90bf4cb75,deepseek-flash,model_written_script,9635,d4f53556e3d6e342c9dcd6d33b99f01943c7858ade449f58088923bab090b3a6,9720,3.375,1,1,stop,10854,741,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00035-logistics,4e4c8846-3fd4-4766-a6b3-4df0370e3a1b,deepseek-flash,model_written_script,10000,32630e698df6cd900f193a623874a4a9a86c1e4fa41411f0c0ba22a75c196787,10105,4.204,1,1,stop,11982,747,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00036-tactics,ed9df899-d36b-4b2f-85b7-511ea4561d35,deepseek-flash,model_written_script,10255,6445162717c2d89c9c64b9acab0d76d1863f0d6efde01e92c2c6390721a58d1c,10345,3.547,1,1,stop,11929,837,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00037-logistics,18ada0c1-665f-4a5e-8670-f8e7b9a1b630,deepseek-flash,model_written_script,10370,32630e698df6cd900f193a623874a4a9a86c1e4fa41411f0c0ba22a75c196787,10455,3.297,1,1,stop,12015,742,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00038-tactics,ea44b9e9-ffea-4f82-83b7-dc70e18e3394,deepseek-flash,model_written_script,10550,6445162717c2d89c9c64b9acab0d76d1863f0d6efde01e92c2c6390721a58d1c,10645,3.797,1,1,stop,12178,829,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00039-logistics,5731c01e-3a1b-4ff0-ae6c-6bf705ef8253,deepseek-flash,model_written_script,10735,32630e698df6cd900f193a623874a4a9a86c1e4fa41411f0c0ba22a75c196787,10820,3.469,1,1,stop,12665,739,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00040-tactics,59d70d30-c765-479b-a3bd-efde7e191f9c,deepseek-flash,model_written_script,10845,6445162717c2d89c9c64b9acab0d76d1863f0d6efde01e92c2c6390721a58d1c,10945,4.032,1,1,stop,12824,855,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00041-logistics,cb3eefbc-841c-49aa-8157-953bf80cabf8,deepseek-flash,model_written_script,11105,32630e698df6cd900f193a623874a4a9a86c1e4fa41411f0c0ba22a75c196787,11195,3.546,1,1,stop,13857,739,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00042-logistics,be0f6500-97b3-4a37-9069-a4d8b08ac315,deepseek-flash,model_written_script,11480,32630e698df6cd900f193a623874a4a9a86c1e4fa41411f0c0ba22a75c196787,11570,3.594,1,1,stop,13830,757,,,1,DeepSeek
+880321,deepseek-flash,strategy,research-00043-strategy,f7843f6a-ae54-4a86-b782-049d7819b71a,deepseek-flash,heartbeat,11555,,11675,4.796,1,0,stop,13245,887,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00044-logistics,2d637d41-feca-47ef-ad50-5f6304f35c55,deepseek-flash,model_written_script,11845,03658245e68fa390d0aaeb5b5bf546be23219ef9c23ddc1a051d65e9557adca9,11930,3.454,1,1,stop,12862,763,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00045-logistics,bca5cd3a-01d1-49d8-8c43-93dbb8e91b40,deepseek-flash,model_written_script,12205,03658245e68fa390d0aaeb5b5bf546be23219ef9c23ddc1a051d65e9557adca9,12290,3.407,1,1,stop,11823,774,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00046-logistics,e1015eb3-2078-4f56-96c7-09bac57ecc45,deepseek-flash,model_written_script,12565,03658245e68fa390d0aaeb5b5bf546be23219ef9c23ddc1a051d65e9557adca9,12660,3.844,1,1,stop,12327,776,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00047-logistics,1c76de2b-300f-4d2e-a4bc-6aaceab2beac,deepseek-flash,model_written_script,12935,03658245e68fa390d0aaeb5b5bf546be23219ef9c23ddc1a051d65e9557adca9,13025,3.5,1,1,stop,12682,703,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00048-logistics,3c2d7013-e8c7-457b-aa12-cf0ce5e1803f,deepseek-flash,model_written_script,13705,b302eddea50d58889f8c19fabf37627ffe44c9657720fe7574fc72815eecfd54,13800,3.657,1,1,stop,13776,709,,,1,DeepSeek
+880321,deepseek-flash,tactics,research-00049-tactics,d6cee48d-5885-4501-a7d5-76003803db2f,deepseek-flash,heartbeat,13770,,13870,4.0,1,1,stop,13960,890,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00050-logistics,a2bf4c36-7a5b-4847-9be4-bf2be9e5f5ce,deepseek-flash,model_written_script,14155,b302eddea50d58889f8c19fabf37627ffe44c9657720fe7574fc72815eecfd54,14245,3.672,1,1,stop,14286,702,,,0,DeepSeek
+880321,deepseek-flash,strategy,research-00051-strategy,7e6657ff-a768-4771-8b51-28b434ee31cb,deepseek-flash,heartbeat,14480,,14605,5.078,1,0,stop,14527,839,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00052-logistics,6d6fe5bf-24bb-46e2-9e04-dd991ddc46bd,deepseek-flash,model_written_script,14525,b302eddea50d58889f8c19fabf37627ffe44c9657720fe7574fc72815eecfd54,14610,3.516,1,1,stop,14039,710,,,1,DeepSeek
+880321,deepseek-flash,logistics,research-00053-logistics,f54bc12b-37d7-4328-bdec-b0039b8d8a95,deepseek-flash,model_written_script,14890,b302eddea50d58889f8c19fabf37627ffe44c9657720fe7574fc72815eecfd54,14980,3.579,1,1,stop,14010,724,,,0,DeepSeek
+880321,deepseek-flash,tactics,research-00054-tactics,6afaacf8-2cc8-4263-bda9-34928dc859cb,deepseek-flash,heartbeat,16690,,16785,3.671,1,1,stop,15102,846,,,0,DeepSeek
+880321,deepseek-flash,strategy,research-00055-strategy,2d9731e6-79df-41a1-8f99-803d1f8e43e3,deepseek-flash,heartbeat,17395,,17530,5.329,1,0,stop,14831,1059,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00056-logistics,39798168-feca-4437-9313-3e948d196337,deepseek-flash,heartbeat,17805,,17895,3.485,1,1,stop,15249,699,,,0,DeepSeek
+880321,deepseek-flash,logistics,research-00057-logistics,1af08264-7438-4d2c-9abc-e0d5207b3954,deepseek-flash,model_written_script,18435,8a4784c965d99e9c759168def1b45d0476468f2448765fc085336afd7d531284,18530,3.781,1,1,stop,15793,703,,,0,DeepSeek
+880323,deepseek-flash,strategy,research-00001-strategy,a193fede-34df-48ff-9ade-37c0bd31120f,deepseek-flash,initial,5,,65,2.312,1,0,stop,4715,221,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00002-logistics,58139e54-1eea-4ace-890c-50977ef6851a,deepseek-flash,initial,5,,90,3.375,1,1,stop,4734,631,,,1,DeepSeek
+880323,deepseek-flash,tactics,research-00003-tactics,650b94aa-761a-41e6-bcf7-e9d76eb48f92,deepseek-flash,initial,5,,95,3.547,1,1,stop,4694,675,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00004-logistics,b2bdbc28-f059-4fbe-b11c-75c3d8145db6,deepseek-flash,model_written_script,365,,445,3.5,1,1,stop,7149,643,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00005-logistics,497a27cb-9a70-4a89-b2aa-e70973d5e790,deepseek-flash,model_written_script,720,,830,4.594,1,1,stop,7838,728,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00006-logistics,c223ed50-8049-45bd-8d7f-670eeb0eaa31,deepseek-flash,model_written_script,1075,,1160,3.484,1,1,stop,8153,655,,,0,DeepSeek
+880323,deepseek-flash,strategy,research-00007-strategy,7f9ae9ea-8e51-4050-ad67-f5e7ba8590bb,deepseek-flash,heartbeat,2865,,2935,2.875,1,0,stop,8109,220,,,1,DeepSeek
+880323,deepseek-flash,tactics,research-00008-tactics,e31368b7-e526-4867-ad70-a375e7abebd5,deepseek-flash,heartbeat,2865,,2945,3.312,1,1,stop,8623,731,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00009-logistics,223f6ceb-79e4-4323-a1e7-c6397fbe13fd,deepseek-flash,heartbeat,3950,,4040,3.718,1,1,stop,9467,708,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00010-logistics,5335ebf1-bee5-472d-8652-81d9c4c99c67,deepseek-flash,model_written_script,4310,8d0a5644789c40fd6ec57113fb1fb48ef6b69176cf59f4e6c47f437e45fee1a2,4400,3.672,1,1,stop,9362,717,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00011-logistics,694ced5b-0dae-43b0-b372-a86c1c55a13f,deepseek-flash,model_written_script,4670,eb66c8bd3289bf366abb68017dc4b677ca483195f218e4ed36654e7a045832aa,4755,3.36,1,1,stop,9479,674,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00012-logistics,f1746a76-e8dd-4a83-a479-17893aedb696,deepseek-flash,model_written_script,5035,24b3e1f1b19a4837c255700528675c1d0fbc8bc9e6b2ba6cb2c6dce1816d7c4e,5120,3.375,1,1,stop,10172,676,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00014-tactics,98b71641-8162-461d-a6b4-5d0499a19fcc,deepseek-flash,heartbeat,5750,,5835,3.672,1,1,stop,10147,747,,,1,DeepSeek
+880323,deepseek-flash,strategy,research-00013-strategy,9955cece-8b75-43e0-9ca2-c1e77038b1da,deepseek-flash,heartbeat,5750,,5860,4.703,1,0,stop,9567,853,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00015-logistics,62556a83-1fca-4135-9d79-30fe6492e177,deepseek-flash,model_written_script,7535,24b3e1f1b19a4837c255700528675c1d0fbc8bc9e6b2ba6cb2c6dce1816d7c4e,7630,3.688,1,1,stop,11955,678,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00017-logistics,84407196-ff0e-4783-9696-2a3d7939b621,deepseek-flash,model_written_script,8630,24b3e1f1b19a4837c255700528675c1d0fbc8bc9e6b2ba6cb2c6dce1816d7c4e,8725,3.735,1,1,stop,13310,675,,,1,DeepSeek
+880323,deepseek-flash,tactics,research-00018-tactics,7cdb63da-53f8-4bc8-be41-584f4e606272,deepseek-flash,heartbeat,8630,,8725,3.75,1,1,stop,13352,734,,,1,DeepSeek
+880323,deepseek-flash,strategy,research-00016-strategy,bc36b770-db14-4314-88a3-02e2fcfe277c,deepseek-flash,heartbeat,8630,,8765,5.328,1,0,stop,12790,969,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00019-logistics,831eb49b-33e6-4961-b840-c10e4976f780,deepseek-flash,model_written_script,8995,24b3e1f1b19a4837c255700528675c1d0fbc8bc9e6b2ba6cb2c6dce1816d7c4e,9095,3.985,1,1,stop,13906,776,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00020-logistics,64b4b082-06db-4950-8f59-f09941270814,deepseek-flash,model_written_script,9405,9f801d4e969f2b4169afd08e42dc29dffad2141f133cc36c4b16c322de66a8c6,9510,4.328,1,1,stop,13945,795,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00021-logistics,00cbed1d-3eb8-4ab6-a260-2c168c5c4360,deepseek-flash,model_written_script,9770,9f801d4e969f2b4169afd08e42dc29dffad2141f133cc36c4b16c322de66a8c6,9865,3.86,1,1,stop,13869,740,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00022-logistics,01772621-84b0-4ea9-a04a-ac4b913c93b9,deepseek-flash,model_written_script,10135,2d8608d8ad799d8e7b85f7d41b37d1edba1c1accba31e3386650adb3a94c5b4a,10230,3.813,1,1,stop,13977,719,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00023-logistics,7ea54f9c-9e10-4185-9ba7-91e1a00ddb9c,deepseek-flash,model_written_script,10505,2d8608d8ad799d8e7b85f7d41b37d1edba1c1accba31e3386650adb3a94c5b4a,10630,5.078,1,1,stop,11246,707,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00024-logistics,849777e7-313e-4af1-a031-ea310a71030b,deepseek-flash,model_written_script,10870,2b4f95a23d96d1829f988f972728e0e93fdba50486a3444269c1ed28ee6da29c,10970,4.109,1,1,stop,11349,706,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00026-tactics,017694fe-107d-411e-8f97-8100abcd610c,deepseek-flash,heartbeat,11535,,11645,4.438,1,1,stop,12110,771,,,1,DeepSeek
+880323,deepseek-flash,strategy,research-00025-strategy,7b68b3e8-40fe-48d1-9adb-109650a75090,deepseek-flash,heartbeat,11535,,11675,5.657,1,0,stop,11550,1282,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00027-logistics,10f70314-564f-40a7-8196-31300cbcce02,deepseek-flash,model_written_script,12570,0f04779afe48fde019d4eeb9d7877d1257aa0dab38e4ec6936788beb79ab2727,12670,4.171,1,1,stop,12979,716,,,0,DeepSeek
+880323,deepseek-flash,strategy,research-00028-strategy,493c168a-a23a-4818-a10f-b52f8ddc4eff,deepseek-flash,heartbeat,14435,,14505,2.703,1,0,stop,10573,267,,,1,DeepSeek
+880323,deepseek-flash,tactics,research-00029-tactics,c35d0d54-3ef0-415f-8f07-5d31a46eb60a,deepseek-flash,heartbeat,14435,,14535,3.938,1,1,stop,11181,803,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00030-logistics,2c0349b3-26c7-45dd-af66-0714aa7f0a58,deepseek-flash,heartbeat,15485,,15570,3.375,1,1,stop,11956,714,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00031-logistics,1be36669-fae2-4ae4-a6d8-d8ad9022bf60,deepseek-flash,model_written_script,16950,0f04779afe48fde019d4eeb9d7877d1257aa0dab38e4ec6936788beb79ab2727,17040,3.594,1,1,stop,12334,772,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00033-tactics,2deaa7c9-be50-4760-81cf-12f31fa0feaa,deepseek-flash,heartbeat,17355,,17450,3.781,1,1,stop,12407,798,,,1,DeepSeek
+880323,deepseek-flash,strategy,research-00032-strategy,4d40e6f1-310c-463d-a846-75f18753b638,deepseek-flash,heartbeat,17355,,17475,4.937,1,0,stop,11799,1105,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00034-logistics,d3140ad7-426f-490a-9086-77c5b5dc4c1c,deepseek-flash,model_written_script,17735,bc9cd15fa2cfa4712d2e6c979d142188980faeb246e5578a046811e502d663fa,17825,3.532,1,1,stop,13076,748,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00035-tactics,4d3332eb-5348-4ab5-b20f-cbc4b6e096f0,deepseek-flash,model_written_script,18870,5d0c536e5ca0e40d93f690872d8f3c490fad27674d40e0f6f24b8386234c7f72,18955,3.437,1,1,stop,8838,787,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00036-logistics,2e7a09d5-bc9c-459f-ad79-a71c89ab8598,deepseek-flash,model_written_script,19025,bc9cd15fa2cfa4712d2e6c979d142188980faeb246e5578a046811e502d663fa,19120,3.672,1,1,stop,8239,752,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00037-tactics,b8f9d8be-56c9-47f9-9e6c-22285b14ddd2,deepseek-flash,model_written_script,19360,5d0c536e5ca0e40d93f690872d8f3c490fad27674d40e0f6f24b8386234c7f72,19465,4.203,1,1,stop,9640,859,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00038-logistics,25c34a3a-8f18-4bfc-b351-ac0ce75f3595,deepseek-flash,model_written_script,19560,5fdd6ddf99357b4de8bf6b606a4a4983569b90967b2141998e9ec3286e3c666a,19650,3.484,1,1,stop,8719,761,,,0,DeepSeek
+880323,deepseek-flash,tactics,research-00039-tactics,3de99085-ce40-4eea-ba86-bcd237b3dc83,deepseek-flash,model_written_script,19750,7f3b5f1a69b6e7d7aeb22e58becb69128fb294b43fef7e56bdc79beb75d36bc3,19850,3.813,1,1,stop,8839,854,,,0,DeepSeek
+880323,deepseek-flash,logistics,research-00040-logistics,82c59f66-37c0-43ae-a6a8-0be38ea3c707,deepseek-flash,model_written_script,19930,5fdd6ddf99357b4de8bf6b606a4a4983569b90967b2141998e9ec3286e3c666a,20035,4.062,1,1,stop,8503,774,,,0,DeepSeek
+880323,deepseek-flash,strategy,research-00041-strategy,7cf4b8ce-d557-41b0-b99b-78374c528216,deepseek-flash,heartbeat,20295,,20365,2.797,1,0,stop,7479,242,,,1,DeepSeek
+880323,deepseek-flash,logistics,research-00042-logistics,dbeb3ce6-30a6-463d-ad49-e58979f6faaa,deepseek-flash,model_written_script,20300,4e8ff7c9c2cf45e5bb42b360eb7a60de3842111ff522f89f8becd05f44927942,20380,3.234,1,1,stop,8030,741,,,1,DeepSeek
+880312,deepseek-flash,strategy,research-00001-strategy,85326095-de29-4824-8349-4f05f8367ca2,deepseek-flash,initial,5,,60,2.172,1,0,stop,4711,207,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00002-logistics,49482033-3847-47c1-85c1-5e70ef534aae,deepseek-flash,initial,5,,70,2.609,1,1,stop,4730,510,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00003-tactics,35f9644a-f4db-4ca3-9a9d-e4bb00b0d67e,deepseek-flash,initial,5,,95,3.641,1,1,stop,4690,715,,,1,DeepSeek
+880312,deepseek-flash,strategy,research-00004-strategy,c658f701-96b9-467f-8a12-9005ccb6f6f4,deepseek-flash,heartbeat,2840,,2905,2.781,1,0,stop,7701,251,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00005-logistics,cebffdb2-9267-4cbb-bf11-71079ecabccb,deepseek-flash,heartbeat,2840,,2915,3.171,1,1,stop,8048,559,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00006-tactics,c28ff480-c9ec-49e5-a124-94134fb837cc,deepseek-flash,heartbeat,2840,,2925,3.531,1,1,stop,8259,690,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00007-logistics,3a026411-bb82-4845-9a56-82440943d220,deepseek-flash,model_written_script,3270,bb39c0aea184b19fc7d7d24a309adca268f9868ee3fd303d0f4350bdc50d892f,3350,3.328,1,1,stop,9121,589,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00008-logistics,43f0717d-13b7-4b71-b730-9ce52f135e26,deepseek-flash,model_written_script,3785,bb39c0aea184b19fc7d7d24a309adca268f9868ee3fd303d0f4350bdc50d892f,3865,3.344,1,1,stop,9115,543,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00009-logistics,75924672-afd5-4437-8af4-7cd0317692aa,deepseek-flash,model_written_script,4145,bb39c0aea184b19fc7d7d24a309adca268f9868ee3fd303d0f4350bdc50d892f,4220,3.062,1,1,stop,9108,545,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00010-logistics,09495ed4-037d-4942-b073-03f1538da387,deepseek-flash,model_written_script,4510,bb39c0aea184b19fc7d7d24a309adca268f9868ee3fd303d0f4350bdc50d892f,4595,3.453,1,1,stop,8894,577,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00011-logistics,c5954528-6ced-460a-97b3-e0caf39b0173,deepseek-flash,model_written_script,4870,8ca0737c2a4157d18f5b2eab5b80c575e839677730542d040d96affc4ce2275d,4960,3.641,1,1,stop,8963,559,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00012-logistics,9573f8d8-90e3-49f2-bf0b-06e36dbe96f8,deepseek-flash,model_written_script,5235,8ca0737c2a4157d18f5b2eab5b80c575e839677730542d040d96affc4ce2275d,5315,3.188,1,1,stop,9388,561,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00013-strategy,3be15199-6689-474d-9e41-3a75d3718711,deepseek-flash,heartbeat,5700,,5775,3.204,1,0,stop,9733,280,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00014-tactics,cabd178d-d57e-4a5b-9448-71a18c92eaca,deepseek-flash,heartbeat,5700,,5780,3.266,1,1,stop,10266,699,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00015-logistics,10b5c936-ae15-42bd-ac58-a5bb97c6fe9e,deepseek-flash,heartbeat,8115,,8190,2.985,1,1,stop,13082,549,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00016-strategy,74bc7dbc-9c14-4868-bbae-d7cc22471238,deepseek-flash,heartbeat,8585,,8650,2.64,1,0,stop,13001,246,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00017-tactics,0cb95090-98a4-42dc-a434-2b9bb092c23b,deepseek-flash,heartbeat,8585,,8675,3.5,1,1,stop,13523,695,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00018-logistics,03b4f557-ff76-41e8-9bc0-b22fabbbeb22,deepseek-flash,heartbeat,11025,,11105,3.11,1,1,stop,14255,561,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00019-strategy,26596e74-124e-4ab6-a658-d2ea8d034df3,deepseek-flash,heartbeat,11500,,11565,2.5,1,0,stop,9082,227,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00020-tactics,d69e75e6-6cfb-4524-8bce-af1adc8faf2a,deepseek-flash,heartbeat,11500,,11585,3.5,1,1,stop,9604,710,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00021-logistics,8993ead6-1029-4715-98e0-a61bc0152d01,deepseek-flash,model_written_script,12760,8ca0737c2a4157d18f5b2eab5b80c575e839677730542d040d96affc4ce2275d,12830,2.703,1,1,stop,9967,561,,,0,DeepSeek
+880312,deepseek-flash,tactics,research-00023-tactics,d1b6d6e6-76f7-4db3-976e-85850f7698fe,deepseek-flash,heartbeat,14415,,14500,3.515,1,1,stop,11288,705,,,1,DeepSeek
+880312,deepseek-flash,strategy,research-00022-strategy,b4d3e087-b852-4e83-a3c5-6d60f4e33328,deepseek-flash,heartbeat,14415,,14525,4.422,1,0,stop,10766,939,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00024-logistics,b6ec4c7b-3427-4505-a8ac-d57e2d608873,deepseek-flash,heartbeat,15665,,15740,3.031,1,1,stop,11711,559,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00025-strategy,55598e4f-9856-4e11-b268-59e56246e198,deepseek-flash,heartbeat,17330,,17405,2.953,1,0,stop,12168,238,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00026-tactics,48e51f63-adf9-4ac2-a761-e9d13b13d3f4,deepseek-flash,heartbeat,17330,,17425,3.859,1,1,stop,12695,742,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00027-logistics,3451de40-5fda-4794-aa74-d404a9ff608e,deepseek-flash,heartbeat,18585,,18665,3.156,1,1,stop,13896,565,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00028-strategy,f71088cf-07c3-428d-a5d8-8a0fcb1723f2,deepseek-flash,heartbeat,20270,,20345,2.938,1,0,stop,11005,293,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00029-tactics,2eead342-df6f-41d5-9cb1-8345765963a8,deepseek-flash,heartbeat,20270,,20360,3.453,1,1,stop,11558,777,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00030-logistics,f09ec58f-07b4-4127-b25d-68003d60cc8e,deepseek-flash,heartbeat,21565,,21650,3.219,1,1,stop,12230,553,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00031-strategy,53fd44d9-3a49-47ff-9535-82f23e4a8850,deepseek-flash,heartbeat,23270,,23325,2.141,1,0,stop,12100,218,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00032-tactics,e27da229-fd57-4915-87e1-ad45f1bb3bea,deepseek-flash,heartbeat,23270,,23380,4.188,1,1,stop,12680,890,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00033-tactics,1cf8f3e6-ec4a-4f09-b16b-18824c6c770b,deepseek-flash,model_written_script,23570,,23685,4.547,1,1,stop,13772,905,,,0,DeepSeek
+880312,deepseek-flash,tactics,research-00034-tactics,6c385175-897d-4af9-bf56-19f2fe283f22,deepseek-flash,model_written_script,23870,,23975,4.125,1,1,stop,13535,877,,,0,DeepSeek
+880312,deepseek-flash,tactics,research-00035-tactics,335f3f3b-f35b-4c8a-9031-a2877068787c,deepseek-flash,model_written_script,24170,,24270,3.891,1,1,stop,13712,885,,,0,DeepSeek
+880312,deepseek-flash,tactics,research-00036-tactics,11914b41-dd7b-4907-b8a1-18f9063697a8,deepseek-flash,model_written_script,24470,,24575,4.157,1,1,stop,13877,900,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00037-logistics,48bd0c05-9309-4a03-896b-1885b38ea5d1,deepseek-flash,heartbeat,24565,,24650,3.328,1,1,stop,13401,556,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00038-logistics,ca0b1bcc-cf55-4035-a6ae-fe150eb86ae5,deepseek-flash,model_written_script,25595,8ca0737c2a4157d18f5b2eab5b80c575e839677730542d040d96affc4ce2275d,25675,3.047,1,1,stop,11341,565,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00039-tactics,db67c20a-518b-4df6-988f-b0b4fb23e3ed,deepseek-flash,model_written_script,25595,d0c0107ce20383ea4ad7d014dc9490f2eb93a7349a63ddb5099fb737f2e0e1f9,25700,4.063,1,1,stop,11640,904,,,1,DeepSeek
+880312,deepseek-flash,strategy,research-00040-strategy,90ed602a-94bf-457f-9b8a-e1669830af86,deepseek-flash,heartbeat,26270,,26340,2.625,1,0,stop,10170,262,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00041-logistics,ecd77f34-73e4-40b2-9f7e-8d419f33533e,deepseek-flash,model_written_script,27790,8ca0737c2a4157d18f5b2eab5b80c575e839677730542d040d96affc4ce2275d,27875,3.391,1,1,stop,10183,643,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00042-tactics,24990f63-0b86-4807-87cb-9ebffca2dc44,deepseek-flash,model_written_script,27790,d0c0107ce20383ea4ad7d014dc9490f2eb93a7349a63ddb5099fb737f2e0e1f9,27895,4.047,0,0,stop,10482,876,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00043-tactics,eece2f21-5e4b-4326-b3d3-6d58132a7187,deepseek-flash,model_written_script,28140,d0c0107ce20383ea4ad7d014dc9490f2eb93a7349a63ddb5099fb737f2e0e1f9,28245,4.157,1,1,stop,10218,893,,,1,DeepSeek
+880312,deepseek-flash,logistics,research-00044-logistics,1ea0a8a4-b62e-40e4-8159-77e516527b07,deepseek-flash,model_written_script,28195,0cfadd95dbaf336cafbbecc6d9ac096a403c629bd6522fcf508cf2829913b8e6,28280,3.235,1,1,stop,9846,644,,,1,DeepSeek
+880312,deepseek-flash,tactics,research-00045-tactics,5f92e14b-694d-4d94-ba4c-81a72a4b489e,deepseek-flash,model_written_script,28440,d0c0107ce20383ea4ad7d014dc9490f2eb93a7349a63ddb5099fb737f2e0e1f9,28550,4.25,1,1,stop,10346,908,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00046-logistics,2cbf3ef1-a905-4d79-a874-637672def53f,deepseek-flash,model_written_script,28580,3c2cb4e58d0db2e62bc9056ebbb52a70f883e55c4eaf6af9e06da2320eb35073,28675,3.64,1,1,stop,10222,661,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00047-logistics,2ea372aa-0a46-477d-b3fe-38a32ce4ad52,deepseek-flash,model_written_script,28960,3c2cb4e58d0db2e62bc9056ebbb52a70f883e55c4eaf6af9e06da2320eb35073,29055,3.781,1,1,stop,7706,716,,,0,DeepSeek
+880312,deepseek-flash,strategy,research-00048-strategy,b5540403-e8aa-474e-b1b4-959484c1ec17,deepseek-flash,heartbeat,29270,,29330,2.36,1,0,stop,7738,234,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00049-logistics,201c7be3-f5ae-4adc-8fc1-f0f028663e20,deepseek-flash,model_written_script,29340,cb2a347509405e687fde1030273fb0bc599a950254428b7b135da627a9c5c571,29425,3.36,1,1,stop,8234,712,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00050-logistics,cf0f3baa-3af8-4255-802c-419074027c99,deepseek-flash,model_written_script,29715,d40daa3b3ea790099198c9d9fcea03a068feec4133d8ce62ea111b0270be5404,29825,4.203,1,1,stop,8840,797,,,0,DeepSeek
+880312,deepseek-flash,logistics,research-00051-logistics,b58e9a3e-b423-40e9-92d4-ddf6a343a355,deepseek-flash,model_written_script,30090,5e57d298c2def845fffe5bf57ea311f9ba3099282b17d01b1de3ab31a7f5e96a,30205,4.516,1,1,stop,8863,809,,,0,DeepSeek

@@ -1,0 +1,39 @@
+{
+  "seed": 880310,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00026-logistics",
+  "messages_sha256": "8857fb32a0e66bf4501916458d8568f3ffb9f839a1ff1ce1eadac71fd786f5f7",
+  "request_sha256": "1226d7bb3f6c9a4cacbd7ae35045c6a5abf5010e14bb34c110a5ad86229564e1",
+  "started_utc": "2026-11-27T11:28:38.488136+00:00",
+  "reply": {
+    "id": "07589c67d31594ba8eae518fa793722f",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 10839,
+      "total_characters": 0,
+      "prompt_tokens": 10248,
+      "completion_tokens": 591,
+      "completion_tokens_details": {
+        "reasoning_tokens": 168
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00026-logistics\",\"episode_id\":\"92c5e5cb1914\",\"observation_tick\":8860,\"role\":\"logistics\",\"task_version\":9,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\") or {}\\n    p = {\\\"harvester_target\\\": plan.get(\\\"harvester_target\\\", 6), \\\"refinery_target\\\": plan.get(\\\"refinery_target\\\", 3), \\\"reserve\\\": 100, \\\"unit_targets\\\": dict(plan.get(\\\"unit_targets\\\") or {}), \\\"tech_level\\\": plan.get(\\\"tech_level\\\", \\\"advanced\\\")}\\n    if not p[\\\"unit_targets\\\"]:\\n        p[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    m = state.get(\\\"metrics\\\") or {}\\n    wake = m.get(\\\"base_hp_drop\\\", 0) > 0 or m.get(\\\"harvester_loss\\\", 0) > 0\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries are already present, with positive income and active production. Maintain campaign stock floors, advanced tech, and reserve 100. Continue the repair and vehicle queues, replenish the infantry screen and mixed force, and wake logistics if base or harvester losses recur.\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:44.443601+00:00",
+  "elapsed_s": 5.953
+}

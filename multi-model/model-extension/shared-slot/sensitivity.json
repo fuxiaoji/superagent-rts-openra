@@ -1,0 +1,118 @@
+{
+  "answer_delay": {
+    "tight/glm-5.3-flash": {
+      "seeds": 16,
+      "choice_at_1": 0.375,
+      "choice_at_8": 1,
+      "speed_edf": 0.625,
+      "speed_coverage": 0,
+      "choice_delay_interaction": 0.625,
+      "repair_by_correctness": {
+        "True": {
+          "cells": 64,
+          "change": 0
+        },
+        "False": {
+          "cells": 0,
+          "change": null
+        }
+      }
+    },
+    "generous/glm-5.3-flash": {
+      "seeds": 8,
+      "choice_at_1": 0,
+      "choice_at_8": 0,
+      "speed_edf": 0,
+      "speed_coverage": 0,
+      "choice_delay_interaction": 0,
+      "repair_by_correctness": {
+        "True": {
+          "cells": 32,
+          "change": 0
+        },
+        "False": {
+          "cells": 0,
+          "change": null
+        }
+      }
+    },
+    "tight/minimax-m3.1-flash": {
+      "seeds": 16,
+      "choice_at_1": 0.3125,
+      "choice_at_8": 0.625,
+      "speed_edf": 0.3125,
+      "speed_coverage": 0.0,
+      "choice_delay_interaction": 0.3125,
+      "repair_by_correctness": {
+        "True": {
+          "cells": 40,
+          "change": 0
+        },
+        "False": {
+          "cells": 24,
+          "change": 0.7083333333333334
+        }
+      }
+    },
+    "generous/minimax-m3.1-flash": {
+      "seeds": 8,
+      "choice_at_1": 0.0,
+      "choice_at_8": 0.0,
+      "speed_edf": 0.0,
+      "speed_coverage": 0.0,
+      "choice_delay_interaction": 0.0,
+      "repair_by_correctness": {
+        "True": {
+          "cells": 12,
+          "change": 0
+        },
+        "False": {
+          "cells": 20,
+          "change": 1
+        }
+      }
+    }
+  },
+  "duration_sensitivity": {
+    "stratified": {
+      "6": 32,
+      "8.156": 32,
+      "10": 32,
+      "expected": 32,
+      "any_feasible": 24,
+      "strict_disagreements": 8
+    },
+    "independent": {
+      "6": 28,
+      "8.156": 28,
+      "10": 25,
+      "expected": 29,
+      "any_feasible": 28,
+      "strict_disagreements": 0
+    },
+    "all": {
+      "6": 60,
+      "8.156": 60,
+      "10": 57,
+      "expected": 61,
+      "any_feasible": 52,
+      "strict_disagreements": 8
+    }
+  },
+  "wake_openings": {
+    "periodic": {
+      "reduction": 46.45748987854251,
+      "interval": [
+        39.152892561983464,
+        52.55767301905717
+      ]
+    },
+    "event": {
+      "reduction": 54.51418744625967,
+      "interval": [
+        48.58657243816255,
+        59.6551724137931
+      ]
+    }
+  }
+}

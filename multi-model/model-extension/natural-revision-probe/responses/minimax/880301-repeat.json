@@ -1,0 +1,39 @@
+{
+  "seed": 880301,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "37dc76a457506f371d30f059a6ebc9fca56fc234cffb33801801f4ca5def1317",
+  "request_sha256": "4db4cd5ef81d14933140280246af9123885095a146871c4ac54d66c7a21fbf77",
+  "started_utc": "2026-11-27T11:26:37.461969+00:00",
+  "reply": {
+    "id": "07589bf033a8cfe0171a7eb0c56d583a",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12215,
+      "total_characters": 0,
+      "prompt_tokens": 11480,
+      "completion_tokens": 735,
+      "completion_tokens_details": {
+        "reasoning_tokens": 144
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 11479
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"3822adf50728\",\"observation_tick\":15580,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    p = (state.get(\\\"economy_plan\\\") or {}).copy()\\n    p[\\\"harvester_target\\\"] = 6\\n    p[\\\"refinery_target\\\"] = 3\\n    p[\\\"reserve\\\"] = 100\\n    p[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    p[\\\"unit_targets\\\"] = {\\\"e1\\\":18,\\\"e3\\\":12,\\\"1tnk\\\":2,\\\"2tnk\\\":18,\\\"3tnk\\\":18,\\\"arty\\\":5,\\\"v2rl\\\":5,\\\"ftrk\\\":2}\\n    wake = False\\n    m = state.get(\\\"metrics\\\") or {}\\n    ec = state.get(\\\"economy\\\") or {}\\n    if m.get(\\\"harvester_loss\\\",0) > 0 or m.get(\\\"base_hp_drop\\\",0) > 0:\\n        wake = True\\n    if ec.get(\\\"power_drained\\\",0) > ec.get(\\\"power_provided\\\",0):\\n        wake = True\\n    if ec.get(\\\"harvester_count\\\",0) < 6:\\n        wake = True\\n    types = {}\\n    for b in state.get(\\\"buildings\\\") or []:\\n        types[b.get(\\\"type\\\")] = 1\\n    if \\\"fix\\\" not in types or \\\"dome\\\" not in types:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\") or {}\\n    for name in te:\\n        t = te.get(name) or {}\\n        if t.get(\\\"stalled\\\") or t.get(\\\"blocked_readiness\\\"):\\n            wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Economy is at the 6-harvester/3-refinery baseline with advanced infrastructure and strong power. Preserve 100 reserve while campaign replenishment raises infantry, armor, artillery, and rocket stocks. Current queues already build a rocket and anti-armor infantry. No enemies are visible, so maintain the established plan; the script wakes for losses, power deficits, missing advanced structures, or stalled execution.\"}"
+  },
+  "finished_utc": "2026-11-27T11:26:46.472093+00:00",
+  "elapsed_s": 9.016
+}

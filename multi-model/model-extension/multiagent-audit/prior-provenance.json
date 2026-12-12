@@ -1,0 +1,14 @@
+[
+  {
+    "file": "research-v4/20261112-emergency-pilot8-analysis/paper_rows.csv",
+    "sha256": "bf7fc9783ed3ca80d4c1953f87c5ae7a48bdcaba08f3f250cee4a3a86f3cae86"
+  },
+  {
+    "file": "research-v4/20261112-deadline24-analysis/paper_rows.csv",
+    "sha256": "5a1965bf79e127096e9c744f7676b165239069038137f076a9685c99a4201c3b"
+  },
+  {
+    "file": "research-v3/20261112-final-analysis/aligned-single-vs-program-free-micro.json",
+    "sha256": "80844b517d962349a149e24e0334e387467c7619099a697e870345e8c5b3363d"
+  }
+]

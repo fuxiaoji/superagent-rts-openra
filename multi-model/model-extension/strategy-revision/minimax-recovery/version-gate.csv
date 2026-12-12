@@ -1,0 +1,17 @@
+seed,arm,start_match,hold_episode,mixed_order,mixed_completed,hold_revised_delivered
+927201,NewOld,1,a172d5a0c7cd,powr,other,0
+927201,OldNew,1,a172d5a0c7cd,powr,other,0
+927202,NewOld,1,15c15f312bc8,powr,other,0
+927202,OldNew,1,15c15f312bc8,,none,0
+927203,NewOld,1,563af802d72a,powr,other,0
+927203,OldNew,1,563af802d72a,,none,0
+927204,NewOld,1,aac2442b38bd,,none,0
+927204,OldNew,1,aac2442b38bd,proc,other,0
+927205,NewOld,1,630f978c29e7,powr,correct,0
+927205,OldNew,1,630f978c29e7,powr,correct,0
+927206,NewOld,1,94d870d393e5,,none,0
+927206,OldNew,1,94d870d393e5,powr,correct,0
+927207,NewOld,1,195d5bef8c59,powr,other,0
+927207,OldNew,1,195d5bef8c59,powr,other,0
+927208,NewOld,1,05d637041a3e,powr,correct,0
+927208,OldNew,1,05d637041a3e,powr,correct,0

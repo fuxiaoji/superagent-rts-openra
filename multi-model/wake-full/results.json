@@ -1,0 +1,141 @@
+{
+  "arms": {
+    "periodic": {
+      "wins": 4,
+      "losses": 20,
+      "caps": 0,
+      "interrupted": 0,
+      "n": 24,
+      "win_wilson95": [
+        0.0667867632863311,
+        0.35853070649698465
+      ],
+      "total_calls": 1440,
+      "mean_calls": 60,
+      "n_cap60": 24,
+      "total_accepted": 1388,
+      "installed": 462,
+      "matched_sources": 0,
+      "median_last_min": 14.42,
+      "reasons": {
+        "initial": 72,
+        "periodic": 1368,
+        "objective_event": 0,
+        "program_wakes": 0,
+        "heartbeat": 0,
+        "admission_other": 0
+      },
+      "allowance": 2.6964946,
+      "matched_window_calls": 988,
+      "interval_median_wall_s": {
+        "strategy": 90.078,
+        "logistics": 45.079,
+        "tactics": 30.079
+      },
+      "objective_with_public_event": 0
+    },
+    "event": {
+      "wins": 3,
+      "losses": 20,
+      "caps": 1,
+      "interrupted": 0,
+      "n": 24,
+      "win_wilson95": [
+        0.043443340801235575,
+        0.31003881270499467
+      ],
+      "total_calls": 1421,
+      "mean_calls": 59.208333333333336,
+      "n_cap60": 23,
+      "total_accepted": 1385,
+      "installed": 292,
+      "matched_sources": 0,
+      "median_last_min": 11.989999999999998,
+      "reasons": {
+        "initial": 72,
+        "periodic": 0,
+        "objective_event": 1232,
+        "program_wakes": 0,
+        "heartbeat": 117,
+        "admission_other": 0
+      },
+      "allowance": 2.4670872999999998,
+      "matched_window_calls": 1163,
+      "interval_median_wall_s": {},
+      "objective_with_public_event": 631
+    },
+    "program": {
+      "wins": 6,
+      "losses": 18,
+      "caps": 0,
+      "interrupted": 0,
+      "n": 24,
+      "win_wilson95": [
+        0.11999366228595243,
+        0.4489944400515343
+      ],
+      "total_calls": 1162,
+      "mean_calls": 48.416666666666664,
+      "n_cap60": 8,
+      "total_accepted": 1112,
+      "installed": 503,
+      "matched_sources": 382,
+      "median_last_min": 20.895000000000003,
+      "reasons": {
+        "initial": 72,
+        "periodic": 0,
+        "objective_event": 0,
+        "program_wakes": 445,
+        "heartbeat": 645,
+        "admission_other": 0
+      },
+      "allowance": 2.3257277999999992,
+      "matched_window_calls": 529,
+      "interval_median_wall_s": {},
+      "objective_with_public_event": 0
+    }
+  },
+  "contrasts": [
+    {
+      "arm": "program",
+      "baseline": "periodic",
+      "lower_window_calls": 23,
+      "higher_window_calls": 1,
+      "equal_window_calls": 0,
+      "favorable": 3,
+      "unfavorable": 1,
+      "ties": 20,
+      "risk_difference": 0.08333333333333333,
+      "p_exact": 0.625,
+      "p_holm": 1
+    },
+    {
+      "arm": "program",
+      "baseline": "event",
+      "lower_window_calls": 24,
+      "higher_window_calls": 0,
+      "equal_window_calls": 0,
+      "favorable": 6,
+      "unfavorable": 3,
+      "ties": 15,
+      "risk_difference": 0.125,
+      "p_exact": 0.5078125,
+      "p_holm": 1
+    },
+    {
+      "arm": "event",
+      "baseline": "periodic",
+      "lower_window_calls": 0,
+      "higher_window_calls": 24,
+      "equal_window_calls": 0,
+      "favorable": 3,
+      "unfavorable": 4,
+      "ties": 17,
+      "risk_difference": -0.041666666666666664,
+      "p_exact": 1
+    }
+  ],
+  "unique_replies": 4023,
+  "min_tps": 24.564,
+  "max_tps": 24.897
+}

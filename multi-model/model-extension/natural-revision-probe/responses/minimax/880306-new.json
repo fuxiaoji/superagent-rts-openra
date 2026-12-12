@@ -1,0 +1,39 @@
+{
+  "seed": 880306,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "65a6a5195f74a53d5ae19bcf263209b58da8c8b679ad96db404699d8d58186e2",
+  "request_sha256": "2d082f1ddeb0ccb5d78ed73dbf0224cf234abee40118ce37bc2bc0f8c2d6b5f9",
+  "started_utc": "2026-11-27T11:27:41.870957+00:00",
+  "reply": {
+    "id": "07589c2f75fb60dfe27d34106490d90e",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14486,
+      "total_characters": 0,
+      "prompt_tokens": 13638,
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "reasoning_tokens": 209
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"08b50480e9d1\",\"observation_tick\":11090,\"role\":\"logistics\",\"task_version\":11,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries provide a stable covered economy; 805 ore supports the running 2tnk queue and future radar/artillery production. Maintain the campaign stock floors, keep reserve at 100, and request wake after income loss, base damage, or task stalling.\",\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\") or {}\\n    p = {\\\"harvester_target\\\": plan.get(\\\"harvester_target\\\", 6), \\\"refinery_target\\\": plan.get(\\\"refinery_target\\\", 3), \\\"reserve\\\": plan.get(\\\"reserve\\\", 100), \\\"unit_targets\\\": dict(plan.get(\\\"unit_targets\\\") or {}), \\\"tech_level\\\": plan.get(\\\"tech_level\\\", \\\"advanced\\\")}\\n    targets = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    for k in targets:\\n        if p[\\\"unit_targets\\\"].get(k, 0) < targets[k]:\\n            p[\\\"unit_targets\\\"][k] = targets[k]\\n    if p[\\\"harvester_target\\\"] < 6:\\n        p[\\\"harvester_target\\\"] = 6\\n    if p[\\\"refinery_target\\\"] < 3:\\n        p[\\\"refinery_target\\\"] = 3\\n    if p[\\\"reserve\\\"] > 100:\\n        p[\\\"reserve\\\"] = 100\\n    wake = False\\n    m = state.get(\\\"metrics\\\") or {}\\n    if m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    economy = state.get(\\\"economy\\\") or {}\\n    if economy.get(\\\"harvester_count\\\", 6) < p[\\\"harvester_target\\\"]:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\") or {}\\n    for k in te:\\n        task = te.get(k) or {}\\n        if task.get(\\\"stalled\\\"):\\n            wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:48.580388+00:00",
+  "elapsed_s": 6.719
+}

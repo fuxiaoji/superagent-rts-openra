@@ -1,0 +1,8 @@
+seed,model,outcome,terminal_source,tick,tps,calls,replies,accepted,installed,program_wakes,source_linked_wakes,accepted_linked_wakes,authored_firings,peak_workers,postopening_overlaps,truncated,first_300_calls,first_300_accepted,responding_roles,median_service_s,units_lost,buildings_lost,buildings_killed,input_tokens,output_tokens,api_cost_upper_cny,condition,batch,provider_route
+880316,glm-5.3-flash,interrupted,infrastructure_interruption,66860,24.951,120,120,118,39,82,76,76,136,3,64,0,10,9,3,4.828,65,0,35,2243121,74411,,Cap120,service-recovery,opencode-go
+880316,minimax-m3.1-flash,interrupted,infrastructure_interruption,24565,24.83,60,60,58,49,0,0,0,0,3,30,0,21,20,3,5.867,80,0,22,690605,56728,,MiniFixed,service-recovery,minimax-official
+880319,glm-5.3-flash,interrupted,infrastructure_interruption,24425,24.85,34,34,32,10,13,5,4,14,1,0,0,10,9,3,4.085,121,3,0,339709,16091,,OneWorker,service-recovery,opencode-go
+880322,glm-5.3-flash,interrupted,infrastructure_interruption,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,,,,0,0,,OneWorker,service-recovery,opencode-go
+880322,minimax-m3.1-flash,interrupted,infrastructure_interruption,24170,24.846,33,33,33,24,10,5,5,11,3,18,0,11,11,3,5.875,124,0,4,386808,27673,,MiniMax,service-recovery,minimax-official
+880324,minimax-m3.1-flash,interrupted,infrastructure_interruption,1260,25.011,6,6,6,5,3,0,0,4,3,0,0,6,6,3,4.679,0,0,0,34361,4141,,MiniMax,service-recovery,minimax-official
+880301,minimax-m3.1-flash,interrupted,infrastructure_interruption,71820,24.943,60,60,60,44,14,7,7,14,3,15,0,14,14,3,6.335,120,0,53,949512,53978,,MiniMax,endpoint-recovery,minimax-official

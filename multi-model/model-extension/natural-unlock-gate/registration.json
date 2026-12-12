@@ -1,0 +1,112 @@
+{
+  "study": "natural-unlock-gate",
+  "purpose": "External validity in uninterrupted stock OpenRA games, with no actors, bank balances, opponent state, or midgame events injected.",
+  "map": "crossfire.oramap",
+  "opponent": "rush",
+  "cases": [
+    {
+      "seed": 973801,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973802,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973803,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973804,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973805,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973806,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973807,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973808,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973809,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973810,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    },
+    {
+      "seed": 973811,
+      "order": [
+        "StrictRefresh",
+        "StrictWait"
+      ]
+    },
+    {
+      "seed": 973812,
+      "order": [
+        "StrictWait",
+        "StrictRefresh"
+      ]
+    }
+  ],
+  "arms": [
+    "StrictWait",
+    "StrictRefresh"
+  ],
+  "model": "glm-5.3-flash",
+  "model_config": {
+    "temperature": 0,
+    "reasoning_effort": "low",
+    "max_output_tokens": 8192,
+    "workers": 3,
+    "shared_call_ceiling_after_unlock": 60
+  },
+  "native_ticks_per_second": 25,
+  "max_native_ticks_from_start": 75000,
+  "max_wall_seconds_safeguard": 3300,
+  "design_note": "Distinct from the reconstructed mature starts. Fixed order of seed pairs and balanced within-pair launch order set before games. Native continuous stock start; retain every seed irrespective of unlock, crosses, calls or outcome. Same ordinary resident V9 before observed native economic permission, no LLM calls before unlock. All three real roles become eligible upon unlock. Their initial requests establish a common admission rule for first plans; later strict validation refuses old downstream returns in both arms. The refresh arm may reconsult once per role and current version after rejection; wait follows ordinary wakes. Record realized gate behavior from logs. Pairing matches scenario and seed, not a claim of identical latent native state. No outcome-dependent replacement. Native game ends or reaches study horizon with standing programs still executing after call exhaustion. Technical failures after engine play remain assigned and are separated from natural outcomes. Setup retries only if no usable native observation and logged.",
+  "primary": "Native win by horizon per assigned start, count wins, losses, administrative cap, technical missing per arm; paired win difference, discordant seeds and exact paired sign test; a genuine cap is a nonwin, record both bounds for technically unobserved win indicators.",
+  "secondary": "Per assigned start count accepted logistics returns changing an established, effective economic target after native unlock. Report paired changes in these counts, economic production orders and observable new objects attributable at the source-evidence level, with ambiguous chains separate; stronger physical endpoint requires expansion beyond the binding old target. Measure native assets as descriptive, no invented terminal zero. Record exposed starts, fresh-reply latency, distinct receipts, calls and tokens. Analyze opportunity denominators descriptively; no pooling with reconstructed starts as if exchangeable.",
+  "stopping": "All 24 scheduled starts. Record setup failures, unreached unlock, zero opportunities, native defeats, administrative caps and any technical interruption. No reseeding or avoiding a loss.",
+  "created_utc": "2026-11-27T12:54:54.1494722Z"
+}

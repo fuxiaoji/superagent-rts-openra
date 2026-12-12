@@ -1,0 +1,39 @@
+{
+  "seed": 880309,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00008-logistics",
+  "messages_sha256": "505ac2c66761593776298e65d00938a2feebc8c5b2726600bcdb3e3d253bb8cc",
+  "request_sha256": "21c45ddc454271209b54009e1b67a7c79556dfaef1cae1295f8bf564d84a68ef",
+  "started_utc": "2026-11-27T11:28:14.083692+00:00",
+  "reply": {
+    "id": "07589c4f99726829c9cea3ec96f7fac6",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 8418,
+      "total_characters": 0,
+      "prompt_tokens": 7220,
+      "completion_tokens": 1198,
+      "completion_tokens_details": {
+        "reasoning_tokens": 324
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 768
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00008-logistics\",\"episode_id\":\"d59bc44bd13b\",\"observation_tick\":2230,\"role\":\"logistics\",\"task_version\":3,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Income infrastructure remains the bottleneck: only one harvester and one operating refinery are present, with another refinery completing. Preserve the campaign's 6-harvester, 3-refinery, 100-reserve advanced-economy proposal and required mixed stock floors. No enemy is visible, so use cash without an emergency savings reserve; wake when expansion progresses, losses occur, or fix/radar plus a launch-capable army permits the staged campaign unlock.\",\"python_program\":\"def decide(state):\\n    ep = state.get('economy_plan') or {}\\n    targets = ep.get('unit_targets') or {}\\n    plan = {\\n        'harvester_target': ep.get('harvester_target', 6),\\n        'refinery_target': ep.get('refinery_target', 3),\\n        'reserve': ep.get('reserve', 100),\\n        'unit_targets': dict(targets),\\n        'tech_level': ep.get('tech_level', 'advanced')\\n    }\\n    plan['harvester_target'] = max(6, min(8, int(plan['harvester_target'])))\\n    plan['refinery_target'] = max(3, min(4, int(plan['refinery_target'])))\\n    plan['reserve'] = max(0, min(100, int(plan['reserve'])))\\n    floors = {'e1':18, 'e3':12, '1tnk':2, '2tnk':18, '3tnk':18, 'arty':5, 'v2rl':5, 'ftrk':2}\\n    for kind, value in floors.items():\\n        if int(plan['unit_targets'].get(kind, 0)) < value:\\n            plan['unit_targets'][kind] = value\\n    units = state.get('units') or []\\n    buildings = state.get('buildings') or []\\n    harvesters = 0\\n    refineries = 0\\n    has_fix = False\\n    has_dome = False\\n    combat = 0\\n    tanks = 0\\n    for u in units:\\n        kind = u.get('type', '')\\n        if kind == 'harv':\\n            harvesters += 1\\n        if u.get('can_attack') and kind not in ('harv', 'mcv', 'husk'):\\n            combat += 1\\n            if 'tnk' in kind:\\n                tanks += 1\\n    for b in buildings:\\n        kind = b.get('type', '')\\n        if kind == 'proc':\\n            refineries += 1\\n        elif kind == 'fix':\\n            has_fix = True\\n        elif kind == 'dome':\\n            has_dome = True\\n    metrics = state.get('metrics') or {}\\n    wake = harvesters < plan['harvester_target'] or refineries < plan['refinery_target']\\n    if (metrics.get('harvester_loss', 0) or 0) > 0 or (metrics.get('base_hp_drop', 0) or 0) > 0:\\n        wake = True\\n    unlock = state.get('v9_campaign_unlock') or {}\\n    if has_fix and has_dome and not unlock.get('unlocked', False):\\n        if combat >= 28 or (combat >= 20 and tanks >= 10) or (tanks >= 6 and combat >= 12):\\n            wake = True\\n    return {'plan': plan, 'wake': wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:22.562564+00:00",
+  "elapsed_s": 8.484
+}

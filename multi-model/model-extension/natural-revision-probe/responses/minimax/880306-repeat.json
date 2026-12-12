@@ -1,0 +1,39 @@
+{
+  "seed": 880306,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00032-logistics",
+  "messages_sha256": "a9a7eff7c2389d279491912a84816e4e601b90971f7fae68d7379ff25a97abf6",
+  "request_sha256": "68bda28a381933ec80322108ccd7ee85095c51f36aa2346317f3294a559c42d1",
+  "started_utc": "2026-11-27T11:27:32.487292+00:00",
+  "reply": {
+    "id": "07589c25000dcd201939d5dd5c86e595",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14621,
+      "total_characters": 0,
+      "prompt_tokens": 13629,
+      "completion_tokens": 992,
+      "completion_tokens_details": {
+        "reasoning_tokens": 381
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 13628
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00032-logistics\",\"episode_id\":\"08b50480e9d1\",\"observation_tick\":11090,\"role\":\"logistics\",\"task_version\":11,\"plan\":{\"harvester_target\":8,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"The base has six harvesters, three refineries, a repair facility, and 805 spendable ore. Keep the advanced campaign floor, request growth toward eight harvesters and four refineries, preserve a small reserve, and maintain infantry, armor, and artillery replenishment. No enemy is currently visible, so no emergency reallocation is needed; wake for losses, stalled execution, or funded radar expansion.\",\"python_program\":\"def decide(state):\\n    ep = state.get(\\\"economy_plan\\\") or {}\\n    ut = dict(ep.get(\\\"unit_targets\\\") or {})\\n    floors = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    for k, v in floors.items():\\n        if ut.get(k, 0) < v:\\n            ut[k] = v\\n    p = {\\\"harvester_target\\\": 8, \\\"refinery_target\\\": 4, \\\"reserve\\\": 100, \\\"unit_targets\\\": ut, \\\"tech_level\\\": \\\"advanced\\\"}\\n    wake = False\\n    m = state.get(\\\"metrics\\\") or {}\\n    if m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\") or {}\\n    for k in te:\\n        t = te.get(k) or {}\\n        if t.get(\\\"stalled\\\"):\\n            wake = True\\n    b = state.get(\\\"buildings\\\") or []\\n    has_dome = False\\n    for x in b:\\n        if x.get(\\\"type\\\") == \\\"dome\\\":\\n            has_dome = True\\n            break\\n    econ = state.get(\\\"economy\\\") or {}\\n    balance = econ.get(\\\"spendable_balance\\\", econ.get(\\\"ore\\\", 0))\\n    if not has_dome and balance >= 500:\\n        wake = True\\n    return {\\\"plan\\\": p, \\\"wake\\\": wake}\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:41.863445+00:00",
+  "elapsed_s": 9.375
+}

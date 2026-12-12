@@ -1,0 +1,39 @@
+{
+  "seed": 880307,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "58daf2c975f1df5a0c234e7d3869c7e87b680ed0c1d9c5d0a86f5638a783b6ea",
+  "request_sha256": "27bb2127a34ae8ef3ef85bf41d85ec46a0f262d11ac927ed13d1a18ab1fd8bd3",
+  "started_utc": "2026-11-27T11:28:03.877167+00:00",
+  "reply": {
+    "id": "07589c47dfc991fb22a4797694ff3023",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 14370,
+      "total_characters": 0,
+      "prompt_tokens": 13650,
+      "completion_tokens": 720,
+      "completion_tokens_details": {
+        "reasoning_tokens": 98
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"95a48e1adab3\",\"observation_tick\":15615,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    old = state.get(\\\"economy_plan\\\") or {}\\n    floors = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    targets = dict(old.get(\\\"unit_targets\\\") or {})\\n    for kind, floor in floors.items():\\n        targets[kind] = max(floor, int(targets.get(kind, 0)))\\n    plan = {\\n        \\\"harvester_target\\\": max(6, min(8, int(old.get(\\\"harvester_target\\\", 6)))),\\n        \\\"refinery_target\\\": max(3, min(4, int(old.get(\\\"refinery_target\\\", 3)))),\\n        \\\"reserve\\\": max(0, min(100, int(old.get(\\\"reserve\\\", 100)))),\\n        \\\"unit_targets\\\": targets,\\n        \\\"tech_level\\\": \\\"advanced\\\"\\n    }\\n    wake = False\\n    metrics = state.get(\\\"metrics\\\") or {}\\n    if metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    economy = state.get(\\\"economy\\\") or {}\\n    if economy.get(\\\"power_drained\\\", 0) >= economy.get(\\\"power_provided\\\", 0):\\n        wake = True\\n    for task in (state.get(\\\"task_execution\\\") or {}).values():\\n        if task.get(\\\"stalled\\\") and task.get(\\\"last_progress_wall_s\\\", 0) > 60:\\n            wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Six harvesters and three refineries are already established with fix, radar and advanced power, while power remains adequate at 600 versus 410. Keep reserve 100 and campaign stock floors, continue the paid 3tnk and e3 queues, and wake logistics after base or harvester losses, power saturation, or a prolonged stalled task. Ore is spendable, so remaining production cost is not reserved again.\"}"
+  },
+  "finished_utc": "2026-11-27T11:28:23.044233+00:00",
+  "elapsed_s": 19.156
+}

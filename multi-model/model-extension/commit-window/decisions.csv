@@ -1,0 +1,17 @@
+seed,map,arm,first,offer,apply,second_build,second_queue,second_placed,refineries,harvesters
+922101,crossfire.oramap,OnProducer,1070,1070,1320,,,,1,1
+922101,crossfire.oramap,NextEpoch,1085,1500,1750,1400,1405,2255,2,2
+922102,dual-cold-front.oramap,OnProducer,1070,1070,1375,,,,1,1
+922102,dual-cold-front.oramap,NextEpoch,1070,1500,1805,1385,1390,2240,2,2
+922103,crossfire.oramap,OnProducer,1070,1070,1355,,,,1,1
+922103,crossfire.oramap,NextEpoch,1070,1500,1785,1385,1390,2240,2,2
+922104,dual-cold-front.oramap,OnProducer,1070,1070,1360,,,,1,1
+922104,dual-cold-front.oramap,NextEpoch,1085,1500,1790,1400,1405,2255,2,2
+922105,crossfire.oramap,OnProducer,1070,1070,1260,,,,1,1
+922105,crossfire.oramap,NextEpoch,1070,1500,1690,1385,1390,2240,2,2
+922106,dual-cold-front.oramap,OnProducer,1085,1085,1335,,,,1,1
+922106,dual-cold-front.oramap,NextEpoch,1085,1500,1750,1400,1405,2255,2,2
+922107,crossfire.oramap,OnProducer,1070,1070,1375,,,,1,1
+922107,crossfire.oramap,NextEpoch,1070,1500,1805,1385,1390,2240,2,2
+922108,dual-cold-front.oramap,OnProducer,1070,1070,1355,,,,1,1
+922108,dual-cold-front.oramap,NextEpoch,1070,1500,1785,1385,1390,2240,2,2

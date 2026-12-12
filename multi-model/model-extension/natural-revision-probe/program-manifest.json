@@ -1,0 +1,18 @@
+{
+  "registration_sha256": "d34e196b1f9ec7b7d6de8c6ba83b8234db69318c26a35be70e0a4cf7251e9500",
+  "states_sha256": "f8007eec8c9065e0cfb71788fbdaf20a3177d825c23e3d34869af8cc1955d1e1",
+  "native_runtime_sha256": "c64d44dcc67e105b66e33a0fbcc7d327cb15b030374d05d09882a05ed42d6fa7",
+  "native_economy_extract_sha256": "47f3d60ce16549f8c824fe03d5f78fc158ce359c1570751a5cc78cc4299740bb",
+  "original_modules_sha256": {
+    "task_program_v3": "c64d44dcc67e105b66e33a0fbcc7d327cb15b030374d05d09882a05ed42d6fa7",
+    "economy_v2": "cef49ac7d33c3a5f5209814513d4bed48be0a91edcba1686c834e1f15f7e8638",
+    "economy_v3": "0e1957a72cf83d7190dd2fdb1289b9f10b0f1ba192bcae642e5301e9ee1feb2a",
+    "rush_skills_v5": "a17ea4f1f5880f0142b4e5032547a33800ea6b595ab47a175fe5c57ae7b42970",
+    "research_coordinator": "569347a6c6b8bb8b2bd261daa8742ca934341d0007e289edea48af0e52d9be70",
+    "programmable_command_v5": "009e12a26c8c58e3c6b0812b30439a0120ecc8142a783c644e49dd17290152b9",
+    "programmable_command_v6": "9870593d31af54cb05916dc1ee8c25bffe8055ce0c54312f524c6d60881d0565",
+    "programmable_command_v7": "be158e85104f15bc9c4b80cd1a7f99fa5a2491629db17482b1d80a3b4d415d42",
+    "programmable_command_v8": "5aa8c2da55ea046a434aae3bb586d3d3266d11d9dec28270536542b4afd210e8",
+    "programmable_command_v9": "0143a053c8751c8199689b821cfc1f3d41f940b828d58a97e14eafdbefee094c"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "seed": 880311,
+  "arm": "old",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "d4a1950e89011e85a80af7aed7d8909e9265bf7c93020625139ffadbd5b77a8d",
+  "request_sha256": "0d11aaa1d8951b953d9f7bdf5a2325dd38858723fa42012093c06b5c28981dbf",
+  "started_utc": "2026-11-27T11:29:28.165633+00:00",
+  "reply": {
+    "id": "07589c9acd3f4c9d7dbb0c67a20303d5",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12255,
+      "total_characters": 0,
+      "prompt_tokens": 11436,
+      "completion_tokens": 819,
+      "completion_tokens_details": {
+        "reasoning_tokens": 338
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 11392
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"e6bba4b4ca07\",\"observation_tick\":15655,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":7,\"refinery_target\":4,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":18,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":8,\"ftrk\":2},\"tech_level\":\"advanced\"},\"valid_for_seconds\":120,\"reason\":\"Income supports concurrent growth, the factory is nearly complete, and the v2rl and infantry queues are active. Request a seventh harvester and fourth refinery while retaining a 100 reserve; advanced structures already exist. Keep Soviet 3tnk, e1/e3, artillery, and rocket stock floors to complete the mixed assault. Campaign controls will defer any increase that cannot yet be executed safely.\",\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    plan[\\\"harvester_target\\\"] = 7\\n    plan[\\\"refinery_target\\\"] = 4\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 18, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 8, \\\"ftrk\\\": 2}\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    wake = False\\n    metrics = state.get(\\\"metrics\\\", {})\\n    if metrics.get(\\\"harvester_loss\\\", 0) > 0 or metrics.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    execution = state.get(\\\"task_execution\\\", {})\\n    if isinstance(execution, dict):\\n        for task in execution.values():\\n            if task.get(\\\"stalled\\\") and task.get(\\\"blocked_readiness\\\") is None:\\n                wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": bool(wake)}\"}"
+  },
+  "finished_utc": "2026-11-27T11:29:38.169575+00:00",
+  "elapsed_s": 10.0
+}

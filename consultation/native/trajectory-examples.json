@@ -1,0 +1,440 @@
+{
+  "改善": {
+    "seed": 81812,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "delta": 1,
+    "revised": 1,
+    "first_distinct_dispatch_slot_and_key": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ],
+    "trace": [
+      {
+        "policy": "reserve",
+        "terminal_goals": [
+          {
+            "role": "B",
+            "deadline_ticks": 600,
+            "last_intervention_tick": 500,
+            "target": [
+              24,
+              11
+            ],
+            "success": false
+          },
+          {
+            "role": "A",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 300,
+            "target": [
+              11,
+              5
+            ],
+            "success": false
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 10,
+            "key": 1,
+            "latency_s": 1.094000000000051
+          },
+          {
+            "type": "return",
+            "tick": 40,
+            "key": 1
+          },
+          {
+            "type": "order",
+            "tick": 40,
+            "goal": 1,
+            "label": "amber_circle"
+          },
+          {
+            "type": "consult",
+            "tick": 205,
+            "key": 2,
+            "latency_s": 3.8600000000001273
+          },
+          {
+            "type": "return",
+            "tick": 305,
+            "key": 2
+          }
+        ]
+      },
+      {
+        "policy": "rollout",
+        "terminal_goals": [
+          {
+            "role": "B",
+            "deadline_ticks": 600,
+            "last_intervention_tick": 500,
+            "target": [
+              24,
+              11
+            ],
+            "success": true
+          },
+          {
+            "role": "A",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 300,
+            "target": [
+              11,
+              5
+            ],
+            "success": false
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 205,
+            "key": 2,
+            "latency_s": 3.8600000000001273
+          },
+          {
+            "type": "return",
+            "tick": 305,
+            "key": 2
+          },
+          {
+            "type": "consult",
+            "tick": 405,
+            "key": 3,
+            "latency_s": 1.4369999999998981
+          },
+          {
+            "type": "return",
+            "tick": 445,
+            "key": 3
+          },
+          {
+            "type": "order",
+            "tick": 445,
+            "goal": 2,
+            "label": "jade_circle"
+          }
+        ]
+      }
+    ]
+  },
+  "退化": {
+    "seed": 81846,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "delta": -1,
+    "revised": 0,
+    "first_distinct_dispatch_slot_and_key": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "trace": [
+      {
+        "policy": "reserve",
+        "terminal_goals": [
+          {
+            "role": "A",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 200,
+            "target": [
+              8,
+              5
+            ],
+            "success": true
+          },
+          {
+            "role": "B",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 300,
+            "target": [
+              21,
+              5
+            ],
+            "success": true
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 10,
+            "key": 1,
+            "latency_s": 1.8119999999998981
+          },
+          {
+            "type": "return",
+            "tick": 60,
+            "key": 1
+          },
+          {
+            "type": "order",
+            "tick": 60,
+            "goal": 1,
+            "label": "amber_circle"
+          },
+          {
+            "type": "consult",
+            "tick": 105,
+            "key": 0,
+            "latency_s": 1.5
+          },
+          {
+            "type": "return",
+            "tick": 145,
+            "key": 0
+          },
+          {
+            "type": "order",
+            "tick": 145,
+            "goal": 0,
+            "label": "amber_square"
+          }
+        ]
+      },
+      {
+        "policy": "rollout",
+        "terminal_goals": [
+          {
+            "role": "A",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 200,
+            "target": [
+              8,
+              5
+            ],
+            "success": true
+          },
+          {
+            "role": "B",
+            "deadline_ticks": 400,
+            "last_intervention_tick": 300,
+            "target": [
+              21,
+              5
+            ],
+            "success": false
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 10,
+            "key": 0,
+            "latency_s": 1.5
+          },
+          {
+            "type": "return",
+            "tick": 50,
+            "key": 0
+          },
+          {
+            "type": "order",
+            "tick": 50,
+            "goal": 0,
+            "label": "amber_square"
+          },
+          {
+            "type": "consult",
+            "tick": 205,
+            "key": 1,
+            "latency_s": 1.8119999999998981
+          },
+          {
+            "type": "return",
+            "tick": 255,
+            "key": 1
+          },
+          {
+            "type": "order",
+            "tick": 255,
+            "goal": 1,
+            "label": "amber_circle"
+          }
+        ]
+      }
+    ]
+  },
+  "分派改变但同分": {
+    "seed": 81802,
+    "family": "separate",
+    "paths": [
+      [
+        1,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "delta": 0,
+    "revised": 1,
+    "first_distinct_dispatch_slot_and_key": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "trace": [
+      {
+        "policy": "reserve",
+        "terminal_goals": [
+          {
+            "role": "A",
+            "deadline_ticks": 500,
+            "last_intervention_tick": 400,
+            "target": [
+              5,
+              5
+            ],
+            "success": true
+          },
+          {
+            "role": "B",
+            "deadline_ticks": 500,
+            "last_intervention_tick": 300,
+            "target": [
+              27,
+              11
+            ],
+            "success": true
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 10,
+            "key": 1,
+            "latency_s": 1.4369999999998981
+          },
+          {
+            "type": "return",
+            "tick": 50,
+            "key": 1
+          },
+          {
+            "type": "order",
+            "tick": 50,
+            "goal": 1,
+            "label": "jade_circle"
+          },
+          {
+            "type": "consult",
+            "tick": 205,
+            "key": 3,
+            "latency_s": 1.3130000000001019
+          },
+          {
+            "type": "return",
+            "tick": 240,
+            "key": 3
+          },
+          {
+            "type": "order",
+            "tick": 240,
+            "goal": 2,
+            "label": "jade_square"
+          }
+        ]
+      },
+      {
+        "policy": "rollout",
+        "terminal_goals": [
+          {
+            "role": "A",
+            "deadline_ticks": 500,
+            "last_intervention_tick": 400,
+            "target": [
+              5,
+              5
+            ],
+            "success": true
+          },
+          {
+            "role": "B",
+            "deadline_ticks": 500,
+            "last_intervention_tick": 300,
+            "target": [
+              27,
+              11
+            ],
+            "success": true
+          }
+        ],
+        "events": [
+          {
+            "type": "consult",
+            "tick": 205,
+            "key": 3,
+            "latency_s": 1.3130000000001019
+          },
+          {
+            "type": "return",
+            "tick": 240,
+            "key": 3
+          },
+          {
+            "type": "order",
+            "tick": 240,
+            "goal": 2,
+            "label": "jade_square"
+          },
+          {
+            "type": "consult",
+            "tick": 305,
+            "key": 0,
+            "latency_s": 1.094000000000051
+          },
+          {
+            "type": "return",
+            "tick": 335,
+            "key": 0
+          },
+          {
+            "type": "order",
+            "tick": 335,
+            "goal": 0,
+            "label": "amber_circle"
+          }
+        ]
+      }
+    ]
+  }
+}

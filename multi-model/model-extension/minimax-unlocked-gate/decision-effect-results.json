@@ -1,0 +1,1887 @@
+{
+  "model": "MiniMax-M3.1-Flash",
+  "suite": "minimax-unlocked-gate",
+  "study_registration_sha256": "71ddd1e1f28f140d76eef1bd72f8585d0020f50c5e883f3834fb9fae7c1875f3",
+  "effect_registration_sha256": "b9b97cb22cbba6d069c442c45aee934e3a015872eb0df0835848179c58c86037",
+  "assigned": 48,
+  "available": 48,
+  "missing": [],
+  "technical_without_trace": {},
+  "missing_status": {},
+  "request_denominators_by_arm": {
+    "StrictWait": {
+      "requests": {
+        "dispatched": 338,
+        "native_results": 338,
+        "still_awaiting_at_end": 0,
+        "provider_receipt": 325,
+        "provider_error": 13,
+        "no_provider_attempt_record": 0,
+        "attempt_without_id_or_error": 0
+      },
+      "native_decisions": {
+        "before_unlock": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "ordinary_first": {
+          "returned": 24,
+          "accepted": 24,
+          "accepted_with_unlocked_economy": 24,
+          "effective_plan_changed": 20,
+          "rejected": 0
+        },
+        "ordinary_grace": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "active": {
+          "returned": 314,
+          "accepted": 245,
+          "accepted_with_unlocked_economy": 245,
+          "effective_plan_changed": 24,
+          "rejected": 69
+        }
+      }
+    },
+    "StrictRefresh": {
+      "requests": {
+        "dispatched": 360,
+        "native_results": 360,
+        "still_awaiting_at_end": 0,
+        "provider_receipt": 338,
+        "provider_error": 22,
+        "no_provider_attempt_record": 0,
+        "attempt_without_id_or_error": 0
+      },
+      "native_decisions": {
+        "before_unlock": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "ordinary_first": {
+          "returned": 24,
+          "accepted": 23,
+          "accepted_with_unlocked_economy": 23,
+          "effective_plan_changed": 14,
+          "rejected": 1
+        },
+        "ordinary_grace": {
+          "returned": 0,
+          "accepted": 0,
+          "rejected": 0,
+          "accepted_with_unlocked_economy": 0,
+          "effective_plan_changed": 0
+        },
+        "active": {
+          "returned": 336,
+          "accepted": 266,
+          "accepted_with_unlocked_economy": 266,
+          "effective_plan_changed": 27,
+          "rejected": 70
+        }
+      }
+    }
+  },
+  "groups": {
+    "StrictWait": {
+      "runs": 24,
+      "seeds": 24,
+      "end_states": {
+        "terminal_win": 10,
+        "terminal_lose": 14
+      },
+      "original_logistics_requests": 338,
+      "logistics_with_provider_id": 325,
+      "distinct_logistics_receipts": 325,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "URLError": 11,
+        "subscription_allowance_guard": 1,
+        "RemoteDisconnected": 1
+      },
+      "wire_model_counts": {
+        "MiniMax-M3.1-Flash": 338
+      },
+      "returned_model_counts": {
+        "MiniMax-M3.1-Flash": 325
+      },
+      "exact_physical_endpoints": 20,
+      "known_terminal_results": 24,
+      "complete_for_process": 24,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 24,
+      "ordinary_changed_plans": 20,
+      "ordinary_plans_with_order": 19,
+      "ordinary_plans_with_net_growth": 18,
+      "stages": {
+        "ordinary_first": 24,
+        "active": 314
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 24,
+        "active": 245
+      },
+      "retained_logistics_results": 314,
+      "accepted_unlocked": 245,
+      "effective_changes": 24,
+      "increased_item_targets": 50,
+      "eligible_anchors_with_increase": 19,
+      "item_counts": {
+        "first_item_submission": 11,
+        "witness": 4,
+        "queue_entered": 4,
+        "placement_submission": 2,
+        "new_actor": 2,
+        "net_growth": 2
+      },
+      "anchor_counts": {
+        "first_item_submission": 9,
+        "witness": 4,
+        "queue_entered": 4,
+        "placement_submission": 2,
+        "new_actor": 2,
+        "net_growth": 2
+      }
+    },
+    "StrictRefresh": {
+      "runs": 24,
+      "seeds": 24,
+      "end_states": {
+        "terminal_lose": 14,
+        "terminal_win": 10
+      },
+      "original_logistics_requests": 360,
+      "logistics_with_provider_id": 338,
+      "distinct_logistics_receipts": 338,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "URLError": 16,
+        "subscription_allowance_guard": 4,
+        "TimeoutError": 1,
+        "RemoteDisconnected": 1
+      },
+      "wire_model_counts": {
+        "MiniMax-M3.1-Flash": 360
+      },
+      "returned_model_counts": {
+        "MiniMax-M3.1-Flash": 338
+      },
+      "exact_physical_endpoints": 17,
+      "known_terminal_results": 24,
+      "complete_for_process": 24,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 24,
+      "ordinary_changed_plans": 14,
+      "ordinary_plans_with_order": 13,
+      "ordinary_plans_with_net_growth": 12,
+      "stages": {
+        "ordinary_first": 24,
+        "active": 336
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 23,
+        "active": 266
+      },
+      "retained_logistics_results": 336,
+      "accepted_unlocked": 266,
+      "effective_changes": 27,
+      "increased_item_targets": 74,
+      "eligible_anchors_with_increase": 25,
+      "item_counts": {
+        "first_item_submission": 36,
+        "witness": 27,
+        "queue_entered": 27,
+        "placement_submission": 6,
+        "new_actor": 18,
+        "net_growth": 18
+      },
+      "anchor_counts": {
+        "first_item_submission": 16,
+        "witness": 14,
+        "queue_entered": 14,
+        "placement_submission": 6,
+        "new_actor": 12,
+        "net_growth": 12
+      }
+    }
+  },
+  "by_endpoint": {
+    "terminal_lose": {
+      "runs": 28,
+      "seeds": 15,
+      "end_states": {
+        "terminal_lose": 28
+      },
+      "original_logistics_requests": 543,
+      "logistics_with_provider_id": 513,
+      "distinct_logistics_receipts": 513,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "URLError": 23,
+        "subscription_allowance_guard": 4,
+        "RemoteDisconnected": 2,
+        "TimeoutError": 1
+      },
+      "wire_model_counts": {
+        "MiniMax-M3.1-Flash": 543
+      },
+      "returned_model_counts": {
+        "MiniMax-M3.1-Flash": 513
+      },
+      "exact_physical_endpoints": 21,
+      "known_terminal_results": 28,
+      "complete_for_process": 28,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 28,
+      "ordinary_changed_plans": 20,
+      "ordinary_plans_with_order": 19,
+      "ordinary_plans_with_net_growth": 18,
+      "stages": {
+        "ordinary_first": 28,
+        "active": 515
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 27,
+        "active": 426
+      },
+      "retained_logistics_results": 515,
+      "accepted_unlocked": 426,
+      "effective_changes": 39,
+      "increased_item_targets": 86,
+      "eligible_anchors_with_increase": 32,
+      "item_counts": {
+        "first_item_submission": 22,
+        "witness": 10,
+        "queue_entered": 10,
+        "placement_submission": 4,
+        "new_actor": 9,
+        "net_growth": 9
+      },
+      "anchor_counts": {
+        "first_item_submission": 14,
+        "witness": 7,
+        "queue_entered": 7,
+        "placement_submission": 4,
+        "new_actor": 6,
+        "net_growth": 6
+      }
+    },
+    "terminal_win": {
+      "runs": 20,
+      "seeds": 11,
+      "end_states": {
+        "terminal_win": 20
+      },
+      "original_logistics_requests": 155,
+      "logistics_with_provider_id": 150,
+      "distinct_logistics_receipts": 150,
+      "no_provider_attempt_record": 0,
+      "logistics_service_errors": {
+        "URLError": 4,
+        "subscription_allowance_guard": 1
+      },
+      "wire_model_counts": {
+        "MiniMax-M3.1-Flash": 155
+      },
+      "returned_model_counts": {
+        "MiniMax-M3.1-Flash": 150
+      },
+      "exact_physical_endpoints": 16,
+      "known_terminal_results": 20,
+      "complete_for_process": 20,
+      "zero_request_runs": 0,
+      "no_recorded_unlock": 0,
+      "runs_with_unlock_instrumentation": 20,
+      "ordinary_changed_plans": 14,
+      "ordinary_plans_with_order": 13,
+      "ordinary_plans_with_net_growth": 12,
+      "stages": {
+        "ordinary_first": 20,
+        "active": 135
+      },
+      "accepted_unlocked_by_stage": {
+        "ordinary_first": 20,
+        "active": 85
+      },
+      "retained_logistics_results": 135,
+      "accepted_unlocked": 85,
+      "effective_changes": 12,
+      "increased_item_targets": 38,
+      "eligible_anchors_with_increase": 12,
+      "item_counts": {
+        "first_item_submission": 25,
+        "witness": 21,
+        "queue_entered": 21,
+        "placement_submission": 4,
+        "new_actor": 11,
+        "net_growth": 11
+      },
+      "anchor_counts": {
+        "first_item_submission": 11,
+        "witness": 11,
+        "queue_entered": 11,
+        "placement_submission": 4,
+        "new_actor": 8,
+        "net_growth": 8
+      }
+    }
+  },
+  "examples": {
+    "terminal_lose/net_growth": {
+      "seed": 938402,
+      "arm": "StrictRefresh",
+      "id": "research-00029-logistics",
+      "tick": 10695,
+      "trace": {
+        "activation": {
+          "available": true,
+          "harvesters": 7,
+          "ids": [
+            298,
+            300,
+            302,
+            304,
+            306,
+            356,
+            468
+          ],
+          "native_target_count": 7,
+          "queue": [
+            {
+              "item": "tsla",
+              "progress": 0.4027777910232544,
+              "type": "Defense"
+            },
+            {
+              "item": "e1",
+              "progress": 0.38333332538604736,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 7,
+          "tick": 10695
+        },
+        "active_from": 10695,
+        "active_until_exclusive": 10880,
+        "first_item_submission": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-1007",
+          "index": 0,
+          "item": "harv",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 10695
+        },
+        "follow_end": 12195,
+        "item": "harv",
+        "item_submissions": 1,
+        "net_growth": {
+          "baseline": 7,
+          "ids": [
+            586
+          ],
+          "stock": 8,
+          "tick": 11330,
+          "visible_ids": [
+            298,
+            300,
+            302,
+            304,
+            306,
+            356,
+            468,
+            586
+          ]
+        },
+        "new": 8,
+        "new_actor": {
+          "baseline": 7,
+          "ids": [
+            586
+          ],
+          "stock": 8,
+          "tick": 11330,
+          "visible_ids": [
+            298,
+            300,
+            302,
+            304,
+            306,
+            356,
+            468,
+            586
+          ]
+        },
+        "next_accepted_logistics_tick": 10880,
+        "next_competing_submission": 12360,
+        "old": 7,
+        "pre_order": {
+          "available": true,
+          "harvesters": 7,
+          "ids": [
+            298,
+            300,
+            302,
+            304,
+            306,
+            356,
+            468
+          ],
+          "native_target_count": 7,
+          "queue": [
+            {
+              "item": "tsla",
+              "progress": 0.4027777910232544,
+              "type": "Defense"
+            },
+            {
+              "item": "e1",
+              "progress": 0.38333332538604736,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 7,
+          "tick": 10695
+        },
+        "queue_entered": {
+          "item": "harv",
+          "progress": 0.006060600280761719,
+          "tick": 10705,
+          "type": "Vehicle"
+        },
+        "superseding_target_tick": null,
+        "window_end": 12195,
+        "witness": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-1007",
+          "index": 0,
+          "item": "harv",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 10695
+        }
+      }
+    },
+    "terminal_win/net_growth": {
+      "seed": 938404,
+      "arm": "StrictWait",
+      "id": "research-00004-logistics",
+      "tick": 1030,
+      "trace": {
+        "activation": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            216,
+            218,
+            220
+          ],
+          "native_target_count": 3,
+          "queue": [
+            {
+              "item": "weap",
+              "progress": 0.8500000238418579,
+              "type": "Building"
+            },
+            {
+              "item": "2tnk",
+              "progress": 0.9764705896377563,
+              "type": "Vehicle"
+            },
+            {
+              "item": "e3",
+              "progress": 0.25,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 3,
+          "tick": 1030
+        },
+        "active_from": 1030,
+        "active_until_exclusive": 2531,
+        "first_item_submission": {
+          "acceptance": "unknown",
+          "action": 6,
+          "actor": 0,
+          "batch": "framework-109",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 1220
+        },
+        "follow_end": 2720,
+        "item": "proc",
+        "item_submissions": 1,
+        "net_growth": {
+          "baseline": 3,
+          "ids": [
+            367
+          ],
+          "stock": 4,
+          "tick": 2075,
+          "visible_ids": [
+            216,
+            218,
+            220,
+            367
+          ]
+        },
+        "new": 4,
+        "new_actor": {
+          "baseline": 3,
+          "ids": [
+            367
+          ],
+          "stock": 4,
+          "tick": 2075,
+          "visible_ids": [
+            216,
+            218,
+            220,
+            367
+          ]
+        },
+        "next_accepted_logistics_tick": 6690,
+        "next_competing_submission": null,
+        "old": 3,
+        "placement_submission": {
+          "acceptance": "unknown",
+          "action": 11,
+          "actor": 0,
+          "batch": "framework-199",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            44,
+            62
+          ],
+          "tick": 2065
+        },
+        "pre_order": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            216,
+            218,
+            220
+          ],
+          "native_target_count": 3,
+          "queue": [
+            {
+              "item": "2tnk",
+              "progress": 0.31372547149658203,
+              "type": "Vehicle"
+            },
+            {
+              "item": "e3",
+              "progress": 0.23888885974884033,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 3,
+          "tick": 1220
+        },
+        "queue_entered": {
+          "item": "proc",
+          "progress": 0.0,
+          "tick": 1225,
+          "type": "Building"
+        },
+        "superseding_target_tick": null,
+        "window_end": 2530,
+        "witness": {
+          "acceptance": "unknown",
+          "action": 6,
+          "actor": 0,
+          "batch": "framework-109",
+          "index": 0,
+          "item": "proc",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 1220
+        }
+      }
+    },
+    "terminal_win/queued_only": {
+      "seed": 938404,
+      "arm": "StrictWait",
+      "id": "research-00015-logistics",
+      "tick": 9950,
+      "trace": {
+        "activation": {
+          "available": true,
+          "harvesters": 7,
+          "ids": [
+            460,
+            464,
+            491,
+            503,
+            512,
+            524,
+            528,
+            530,
+            534,
+            537,
+            542
+          ],
+          "native_target_count": 12,
+          "queue": [
+            {
+              "item": "2tnk",
+              "progress": 0.07329845428466797,
+              "type": "Vehicle"
+            },
+            {
+              "item": "e3",
+              "progress": 0.3571428656578064,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 11,
+          "tick": 9950
+        },
+        "active_from": 9950,
+        "active_until_exclusive": 10305,
+        "first_item_submission": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-1234",
+          "index": 0,
+          "item": "e3",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 10175
+        },
+        "follow_end": 10514,
+        "item": "e3",
+        "item_submissions": 1,
+        "new": 14,
+        "next_accepted_logistics_tick": 10305,
+        "next_competing_submission": 10515,
+        "old": 12,
+        "pre_order": {
+          "available": true,
+          "harvesters": 7,
+          "ids": [
+            460,
+            464,
+            491,
+            503,
+            512,
+            524,
+            528,
+            530,
+            534,
+            537,
+            542,
+            546
+          ],
+          "native_target_count": 12,
+          "queue": [
+            {
+              "item": "2tnk",
+              "progress": 0.6623036861419678,
+              "type": "Vehicle"
+            }
+          ],
+          "resident_stock": 12,
+          "tick": 10175
+        },
+        "queue_entered": {
+          "item": "e3",
+          "progress": 0.0,
+          "tick": 10180,
+          "type": "Infantry"
+        },
+        "superseding_target_tick": null,
+        "window_end": 11450,
+        "witness": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-1234",
+          "index": 0,
+          "item": "e3",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 10175
+        }
+      }
+    },
+    "terminal_lose/queued_only": {
+      "seed": 938419,
+      "arm": "StrictWait",
+      "id": "research-00014-logistics",
+      "tick": 5325,
+      "trace": {
+        "activation": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            243,
+            245,
+            247,
+            249,
+            251,
+            253
+          ],
+          "native_target_count": 6,
+          "queue": [
+            {
+              "item": "tsla",
+              "progress": 0.19305557012557983,
+              "type": "Defense"
+            },
+            {
+              "item": "e3",
+              "progress": 0.605555534362793,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 6,
+          "tick": 5325
+        },
+        "active_from": 5325,
+        "active_until_exclusive": 5720,
+        "first_item_submission": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-400",
+          "index": 0,
+          "item": "harv",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 5710
+        },
+        "follow_end": 7210,
+        "item": "harv",
+        "item_submissions": 1,
+        "new": 8,
+        "next_accepted_logistics_tick": 5720,
+        "next_competing_submission": null,
+        "old": 6,
+        "pre_order": {
+          "available": true,
+          "harvesters": 6,
+          "ids": [
+            243,
+            245,
+            247,
+            249,
+            251,
+            253
+          ],
+          "native_target_count": 6,
+          "queue": [
+            {
+              "item": "weap",
+              "progress": 0.12833333015441895,
+              "type": "Building"
+            },
+            {
+              "item": "tsla",
+              "progress": 0.6777777671813965,
+              "type": "Defense"
+            },
+            {
+              "item": "e1",
+              "progress": 0.9666666388511658,
+              "type": "Infantry"
+            }
+          ],
+          "resident_stock": 6,
+          "tick": 5710
+        },
+        "queue_entered": {
+          "item": "harv",
+          "progress": 0.0030303001403808594,
+          "tick": 5720,
+          "type": "Vehicle"
+        },
+        "superseding_target_tick": 8740,
+        "window_end": 6825,
+        "witness": {
+          "acceptance": "unknown",
+          "action": 7,
+          "actor": 0,
+          "batch": "framework-400",
+          "index": 0,
+          "item": "harv",
+          "target": [
+            0,
+            0
+          ],
+          "tick": 5710
+        }
+      }
+    }
+  },
+  "paired_refresh_minus_wait": {
+    "changed_plans": {
+      "n": 24,
+      "positive": 11,
+      "negative": 7,
+      "tie": 6,
+      "mean": 0.125,
+      "exact_two_sided_p": 0.480682373046875
+    },
+    "plans_with_witness": {
+      "n": 24,
+      "positive": 10,
+      "negative": 2,
+      "tie": 12,
+      "mean": 0.4166666666666667,
+      "exact_two_sided_p": 0.03857421875
+    }
+  },
+  "recovery": {
+    "938401-StrictWait": [
+      {
+        "denial": "research-00011-logistics",
+        "tick": 9430,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938401-StrictRefresh": [
+      {
+        "denial": "research-00015-logistics",
+        "tick": 3285,
+        "first_request": "research-00017-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00017-logistics",
+        "first_accepted_lag": 540
+      },
+      {
+        "denial": "research-00027-logistics",
+        "tick": 6515,
+        "first_request": "research-00029-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00029-logistics",
+        "first_accepted_lag": 195
+      },
+      {
+        "denial": "research-00046-logistics",
+        "tick": 17810,
+        "first_request": "research-00048-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00048-logistics",
+        "first_accepted_lag": 255
+      }
+    ],
+    "938402-StrictWait": [
+      {
+        "denial": "research-00019-logistics",
+        "tick": 9655,
+        "first_request": "research-00020-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00020-logistics",
+        "first_accepted_lag": 260
+      },
+      {
+        "denial": "research-00028-logistics",
+        "tick": 12335,
+        "first_request": "research-00029-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00029-logistics",
+        "first_accepted_lag": 190
+      }
+    ],
+    "938402-StrictRefresh": [
+      {
+        "denial": "research-00016-logistics",
+        "tick": 6985,
+        "first_request": "research-00018-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00018-logistics",
+        "first_accepted_lag": 205
+      },
+      {
+        "denial": "research-00025-logistics",
+        "tick": 10250,
+        "first_request": "research-00029-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": true,
+        "first_accepted": "research-00029-logistics",
+        "first_accepted_lag": 445
+      }
+    ],
+    "938403-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3230,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2595,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00011-logistics",
+        "first_accepted_lag": 5695
+      },
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6295,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2385,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": false,
+        "first_accepted": "research-00011-logistics",
+        "first_accepted_lag": 2630
+      }
+    ],
+    "938403-StrictRefresh": [
+      {
+        "denial": "research-00016-logistics",
+        "tick": 9520,
+        "first_request": "research-00018-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00018-logistics",
+        "first_accepted_lag": 255
+      },
+      {
+        "denial": "research-00024-logistics",
+        "tick": 12780,
+        "first_request": "research-00028-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00030-logistics",
+        "first_accepted_lag": 530
+      }
+    ],
+    "938404-StrictWait": [
+      {
+        "denial": "research-00007-logistics",
+        "tick": 4225,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 2325,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00010-logistics",
+        "first_accepted_lag": 2465
+      }
+    ],
+    "938404-StrictRefresh": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6360,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00010-logistics",
+        "first_accepted_lag": 585
+      }
+    ],
+    "938405-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3125,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2595,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00008-logistics",
+        "first_accepted_lag": 2765
+      },
+      {
+        "denial": "research-00011-logistics",
+        "tick": 8890,
+        "first_request": "research-00014-logistics",
+        "first_dispatch_lag": 2370,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00014-logistics",
+        "first_accepted_lag": 2560
+      },
+      {
+        "denial": "research-00017-logistics",
+        "tick": 14365,
+        "first_request": "research-00020-logistics",
+        "first_dispatch_lag": 2385,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00020-logistics",
+        "first_accepted_lag": 3045
+      }
+    ],
+    "938405-StrictRefresh": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 3360,
+        "first_request": "research-00009-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00009-logistics",
+        "first_accepted_lag": 155
+      },
+      {
+        "denial": "research-00032-logistics",
+        "tick": 20230,
+        "first_request": "research-00034-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00034-logistics",
+        "first_accepted_lag": 240
+      }
+    ],
+    "938406-StrictWait": [
+      {
+        "denial": "research-00021-logistics",
+        "tick": 9185,
+        "first_request": "research-00022-logistics",
+        "first_dispatch_lag": 460,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00023-logistics",
+        "first_accepted_lag": 1940
+      }
+    ],
+    "938406-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3170,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 605
+      },
+      {
+        "denial": "research-00020-logistics",
+        "tick": 11935,
+        "first_request": "research-00021-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00021-logistics",
+        "first_accepted_lag": 200
+      }
+    ],
+    "938407-StrictWait": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6360,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2770,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938407-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3175,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 390
+      }
+    ],
+    "938408-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 4950,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 1180,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6560,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2570,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00011-logistics",
+        "tick": 9725,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938408-StrictRefresh": [
+      {
+        "denial": "research-00007-logistics",
+        "tick": 3530,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00008-logistics",
+        "first_accepted_lag": 175
+      },
+      {
+        "denial": "research-00012-logistics",
+        "tick": 6715,
+        "first_request": "research-00013-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00013-logistics",
+        "first_accepted_lag": 225
+      }
+    ],
+    "938409-StrictWait": [
+      {
+        "denial": "research-00033-logistics",
+        "tick": 19385,
+        "first_request": "research-00036-logistics",
+        "first_dispatch_lag": 165,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00036-logistics",
+        "first_accepted_lag": 355
+      },
+      {
+        "denial": "research-00041-logistics",
+        "tick": 21585,
+        "first_request": "research-00043-logistics",
+        "first_dispatch_lag": 230,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00043-logistics",
+        "first_accepted_lag": 550
+      }
+    ],
+    "938409-StrictRefresh": [],
+    "938410-StrictWait": [
+      {
+        "denial": "research-00007-logistics",
+        "tick": 3455,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 2680,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00010-logistics",
+        "first_accepted_lag": 3355
+      },
+      {
+        "denial": "research-00013-logistics",
+        "tick": 9465,
+        "first_request": "research-00016-logistics",
+        "first_dispatch_lag": 2670,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00019-logistics",
+        "first_accepted_lag": 5990
+      },
+      {
+        "denial": "research-00016-logistics",
+        "tick": 13785,
+        "first_request": "research-00019-logistics",
+        "first_dispatch_lag": 1350,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00019-logistics",
+        "first_accepted_lag": 1670
+      }
+    ],
+    "938410-StrictRefresh": [
+      {
+        "denial": "research-00009-logistics",
+        "tick": 3615,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00010-logistics",
+        "first_accepted_lag": 155
+      }
+    ],
+    "938411-StrictWait": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 3655,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 225,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": false,
+        "first_accepted": "research-00010-logistics",
+        "first_accepted_lag": 540
+      },
+      {
+        "denial": "research-00023-logistics",
+        "tick": 8145,
+        "first_request": "research-00026-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00026-logistics",
+        "first_accepted_lag": 385
+      },
+      {
+        "denial": "research-00029-logistics",
+        "tick": 9930,
+        "first_request": "research-00033-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00033-logistics",
+        "first_accepted_lag": 155
+      },
+      {
+        "denial": "research-00041-logistics",
+        "tick": 12420,
+        "first_request": "research-00042-logistics",
+        "first_dispatch_lag": 105,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00042-logistics",
+        "first_accepted_lag": 540
+      }
+    ],
+    "938411-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3345,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": true,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 700
+      },
+      {
+        "denial": "research-00015-logistics",
+        "tick": 6500,
+        "first_request": "research-00017-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00017-logistics",
+        "first_accepted_lag": 1245
+      },
+      {
+        "denial": "research-00027-logistics",
+        "tick": 9935,
+        "first_request": "research-00030-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938412-StrictWait": [
+      {
+        "denial": "research-00015-logistics",
+        "tick": 4200,
+        "first_request": "research-00023-logistics",
+        "first_dispatch_lag": 2225,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00023-logistics",
+        "first_accepted_lag": 2515
+      }
+    ],
+    "938412-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3405,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 325
+      },
+      {
+        "denial": "research-00030-logistics",
+        "tick": 9290,
+        "first_request": "research-00031-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00031-logistics",
+        "first_accepted_lag": 190
+      },
+      {
+        "denial": "research-00043-logistics",
+        "tick": 12300,
+        "first_request": "research-00047-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00047-logistics",
+        "first_accepted_lag": 195
+      }
+    ],
+    "938413-StrictWait": [
+      {
+        "denial": "research-00048-logistics",
+        "tick": 13430,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938413-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3360,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": true,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 295
+      }
+    ],
+    "938414-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3425,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2705,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00013-logistics",
+        "first_accepted_lag": 6895
+      },
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6645,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2485,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00013-logistics",
+        "first_accepted_lag": 3675
+      },
+      {
+        "denial": "research-00011-logistics",
+        "tick": 9545,
+        "first_request": "research-00013-logistics",
+        "first_dispatch_lag": 610,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00013-logistics",
+        "first_accepted_lag": 775
+      }
+    ],
+    "938414-StrictRefresh": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 6500,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00011-logistics",
+        "first_accepted_lag": 960
+      },
+      {
+        "denial": "research-00020-logistics",
+        "tick": 17025,
+        "first_request": "research-00023-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00026-logistics",
+        "first_accepted_lag": 3660
+      },
+      {
+        "denial": "research-00028-logistics",
+        "tick": 21620,
+        "first_request": "research-00029-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00029-logistics",
+        "first_accepted_lag": 1085
+      },
+      {
+        "denial": "research-00033-logistics",
+        "tick": 25415,
+        "first_request": "research-00035-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00035-logistics",
+        "first_accepted_lag": 780
+      }
+    ],
+    "938415-StrictWait": [],
+    "938415-StrictRefresh": [],
+    "938416-StrictWait": [
+      {
+        "denial": "research-00014-logistics",
+        "tick": 10735,
+        "first_request": "research-00017-logistics",
+        "first_dispatch_lag": 60,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00017-logistics",
+        "first_accepted_lag": 2015
+      },
+      {
+        "denial": "research-00020-logistics",
+        "tick": 13445,
+        "first_request": "research-00023-logistics",
+        "first_dispatch_lag": 170,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00023-logistics",
+        "first_accepted_lag": 765
+      }
+    ],
+    "938416-StrictRefresh": [],
+    "938417-StrictWait": [
+      {
+        "denial": "research-00007-logistics",
+        "tick": 4070,
+        "first_request": "research-00011-logistics",
+        "first_dispatch_lag": 2060,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00011-logistics",
+        "tick": 7060,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938417-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3745,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 1600
+      },
+      {
+        "denial": "research-00013-logistics",
+        "tick": 11770,
+        "first_request": "research-00014-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00014-logistics",
+        "first_accepted_lag": 440
+      },
+      {
+        "denial": "research-00017-logistics",
+        "tick": 15820,
+        "first_request": "research-00020-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00020-logistics",
+        "first_accepted_lag": 415
+      }
+    ],
+    "938418-StrictWait": [],
+    "938418-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3305,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00008-logistics",
+        "first_accepted_lag": 95
+      }
+    ],
+    "938419-StrictWait": [],
+    "938419-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3285,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 140
+      },
+      {
+        "denial": "research-00032-logistics",
+        "tick": 9270,
+        "first_request": "research-00033-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00033-logistics",
+        "first_accepted_lag": 230
+      }
+    ],
+    "938420-StrictWait": [
+      {
+        "denial": "research-00042-logistics",
+        "tick": 18485,
+        "first_request": "research-00043-logistics",
+        "first_dispatch_lag": 255,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00043-logistics",
+        "first_accepted_lag": 380
+      }
+    ],
+    "938420-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3550,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 255
+      },
+      {
+        "denial": "research-00030-logistics",
+        "tick": 12265,
+        "first_request": "research-00031-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00031-logistics",
+        "first_accepted_lag": 115
+      }
+    ],
+    "938421-StrictWait": [
+      {
+        "denial": "research-00007-logistics",
+        "tick": 3465,
+        "first_request": "research-00010-logistics",
+        "first_dispatch_lag": 2665,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00016-logistics",
+        "first_accepted_lag": 5830
+      },
+      {
+        "denial": "research-00010-logistics",
+        "tick": 6285,
+        "first_request": "research-00016-logistics",
+        "first_dispatch_lag": 2845,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00016-logistics",
+        "first_accepted_lag": 3010
+      },
+      {
+        "denial": "research-00026-logistics",
+        "tick": 12320,
+        "first_request": "research-00027-logistics",
+        "first_dispatch_lag": 185,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00027-logistics",
+        "first_accepted_lag": 305
+      },
+      {
+        "denial": "research-00038-logistics",
+        "tick": 15550,
+        "first_request": "research-00041-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00041-logistics",
+        "first_accepted_lag": 120
+      }
+    ],
+    "938421-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3280,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 90
+      }
+    ],
+    "938422-StrictWait": [
+      {
+        "denial": "research-00006-logistics",
+        "tick": 3225,
+        "first_request": "research-00009-logistics",
+        "first_dispatch_lag": 2905,
+        "first_reply_accepted": false,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      },
+      {
+        "denial": "research-00009-logistics",
+        "tick": 6240,
+        "first_request": null,
+        "first_dispatch_lag": null,
+        "first_reply_accepted": null,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": null,
+        "first_accepted_lag": null
+      }
+    ],
+    "938422-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3445,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": true,
+        "first_accepted": "research-00008-logistics",
+        "first_accepted_lag": 155
+      },
+      {
+        "denial": "research-00010-logistics",
+        "tick": 6660,
+        "first_request": "research-00013-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00013-logistics",
+        "first_accepted_lag": 185
+      }
+    ],
+    "938423-StrictWait": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3330,
+        "first_request": "research-00008-logistics",
+        "first_dispatch_lag": 2800,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00008-logistics",
+        "first_accepted_lag": 3245
+      },
+      {
+        "denial": "research-00032-logistics",
+        "tick": 15500,
+        "first_request": "research-00033-logistics",
+        "first_dispatch_lag": 20,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00033-logistics",
+        "first_accepted_lag": 225
+      },
+      {
+        "denial": "research-00039-logistics",
+        "tick": 18220,
+        "first_request": "research-00042-logistics",
+        "first_dispatch_lag": 265,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": false,
+        "first_accepted": "research-00042-logistics",
+        "first_accepted_lag": 415
+      }
+    ],
+    "938423-StrictRefresh": [
+      {
+        "denial": "research-00005-logistics",
+        "tick": 3400,
+        "first_request": "research-00007-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00007-logistics",
+        "first_accepted_lag": 205
+      },
+      {
+        "denial": "research-00023-logistics",
+        "tick": 12250,
+        "first_request": "research-00025-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00025-logistics",
+        "first_accepted_lag": 140
+      }
+    ],
+    "938424-StrictWait": [
+      {
+        "denial": "research-00008-logistics",
+        "tick": 3375,
+        "first_request": "research-00012-logistics",
+        "first_dispatch_lag": 2755,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": true,
+        "first_reply_witness": false,
+        "first_accepted": "research-00012-logistics",
+        "first_accepted_lag": 2975
+      }
+    ],
+    "938424-StrictRefresh": [
+      {
+        "denial": "research-00021-logistics",
+        "tick": 15415,
+        "first_request": "research-00023-logistics",
+        "first_dispatch_lag": 0,
+        "first_reply_accepted": true,
+        "first_reply_effective_change": false,
+        "first_reply_witness": false,
+        "first_accepted": "research-00023-logistics",
+        "first_accepted_lag": 185
+      }
+    ]
+  }
+}

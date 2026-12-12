@@ -1,0 +1,561 @@
+{
+  "seed_pairs": {
+    "86300": {
+      "family": "transfer-opportunity",
+      "local": 2,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 1
+    },
+    "86301": {
+      "family": "transfer-opportunity",
+      "local": 2,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 2
+    },
+    "86304": {
+      "family": "transfer-opportunity",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86305": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86306": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 1
+    },
+    "86307": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 3
+    },
+    "86308": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 1
+    },
+    "86309": {
+      "family": "transfer-opportunity",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86310": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 1
+    },
+    "86312": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 1
+    },
+    "86313": {
+      "family": "transfer-opportunity",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86314": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86315": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86316": {
+      "family": "transfer-opportunity",
+      "local": 3,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 2
+    },
+    "86317": {
+      "family": "transfer-opportunity",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 1,
+      "shared_calls": 1,
+      "witnesses": 0
+    },
+    "86319": {
+      "family": "transfer-opportunity",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86387": {
+      "family": "separate",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 1,
+      "shared_calls": 1,
+      "witnesses": 0
+    },
+    "86459": {
+      "family": "separate",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86485": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86555": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86727": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86792": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86795": {
+      "family": "separate",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86836": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86954": {
+      "family": "separate",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "86977": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87018": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87340": {
+      "family": "separate",
+      "local": 4,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87485": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87538": {
+      "family": "separate",
+      "local": 4,
+      "shared": 4,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87542": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    },
+    "87591": {
+      "family": "separate",
+      "local": 3,
+      "shared": 3,
+      "local_calls": 2,
+      "shared_calls": 2,
+      "witnesses": 0
+    }
+  },
+  "cross_role_witnesses": [
+    {
+      "seed": 86300,
+      "recipient": "B",
+      "version": 10,
+      "label": "jade_circle",
+      "source_call": 551,
+      "other_role_dispatch": [
+        80,
+        "dispatch",
+        {
+          "A": 3
+        },
+        551
+      ],
+      "cache_tick": 100,
+      "memo_tick": 540,
+      "final_goal": 3,
+      "shared_hold_tick": 585,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86301,
+      "recipient": "B",
+      "version": 4,
+      "label": "jade_circle",
+      "source_call": 576,
+      "other_role_dispatch": [
+        55,
+        "dispatch",
+        {
+          "A": 2
+        },
+        576
+      ],
+      "cache_tick": 70,
+      "memo_tick": 75,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86301,
+      "recipient": "B",
+      "version": 7,
+      "label": "azure_square",
+      "source_call": 261,
+      "other_role_dispatch": [
+        35,
+        "dispatch",
+        {
+          "A": 1
+        },
+        261
+      ],
+      "cache_tick": 55,
+      "memo_tick": 115,
+      "final_goal": 1,
+      "shared_hold_tick": 240,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86306,
+      "recipient": "A",
+      "version": 5,
+      "label": "azure_square",
+      "source_call": 256,
+      "other_role_dispatch": [
+        50,
+        "dispatch",
+        {
+          "B": 1
+        },
+        256
+      ],
+      "cache_tick": 70,
+      "memo_tick": 80,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86307,
+      "recipient": "A",
+      "version": 6,
+      "label": "azure_circle",
+      "source_call": 403,
+      "other_role_dispatch": [
+        65,
+        "dispatch",
+        {
+          "B": 2
+        },
+        403
+      ],
+      "cache_tick": 85,
+      "memo_tick": 90,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86307,
+      "recipient": "A",
+      "version": 9,
+      "label": "azure_circle",
+      "source_call": 403,
+      "other_role_dispatch": [
+        65,
+        "dispatch",
+        {
+          "B": 2
+        },
+        403
+      ],
+      "cache_tick": 85,
+      "memo_tick": 515,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86307,
+      "recipient": "A",
+      "version": 10,
+      "label": "jade_square",
+      "source_call": 499,
+      "other_role_dispatch": [
+        50,
+        "dispatch",
+        {
+          "B": 1
+        },
+        499
+      ],
+      "cache_tick": 65,
+      "memo_tick": 525,
+      "final_goal": 2,
+      "shared_hold_tick": 660,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86308,
+      "recipient": "B",
+      "version": 10,
+      "label": "jade_circle",
+      "source_call": 551,
+      "other_role_dispatch": [
+        60,
+        "dispatch",
+        {
+          "A": 2
+        },
+        551
+      ],
+      "cache_tick": 80,
+      "memo_tick": 530,
+      "final_goal": 3,
+      "shared_hold_tick": 695,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86310,
+      "recipient": "B",
+      "version": 11,
+      "label": "azure_circle",
+      "source_call": 535,
+      "other_role_dispatch": [
+        100,
+        "dispatch",
+        {
+          "A": 4
+        },
+        535
+      ],
+      "cache_tick": 125,
+      "memo_tick": 525,
+      "final_goal": 2,
+      "shared_hold_tick": 705,
+      "local_hold_tick": 720,
+      "local_repeated_same_call": [
+        545,
+        "dispatch",
+        {
+          "B": 11
+        },
+        535
+      ],
+      "later_goal_after_budget_release": [
+        {
+          "role": "A",
+          "version": 9,
+          "dispatch_tick": 565,
+          "source_call": 424,
+          "team_hold_tick": 715
+        }
+      ]
+    },
+    {
+      "seed": 86312,
+      "recipient": "B",
+      "version": 8,
+      "label": "amber_circle",
+      "source_call": 587,
+      "other_role_dispatch": [
+        125,
+        "dispatch",
+        {
+          "A": 4
+        },
+        587
+      ],
+      "cache_tick": 145,
+      "memo_tick": 495,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86316,
+      "recipient": "B",
+      "version": 7,
+      "label": "jade_square",
+      "source_call": 501,
+      "other_role_dispatch": [
+        100,
+        "dispatch",
+        {
+          "A": 5
+        },
+        501
+      ],
+      "cache_tick": 120,
+      "memo_tick": 120,
+      "final_goal": 1,
+      "shared_hold_tick": 270,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    },
+    {
+      "seed": 86316,
+      "recipient": "B",
+      "version": 8,
+      "label": "jade_circle",
+      "source_call": 303,
+      "other_role_dispatch": [
+        120,
+        "dispatch",
+        {
+          "A": 6
+        },
+        303
+      ],
+      "cache_tick": 135,
+      "memo_tick": 500,
+      "final_goal": null,
+      "shared_hold_tick": null,
+      "local_hold_tick": null,
+      "local_repeated_same_call": null,
+      "later_goal_after_budget_release": []
+    }
+  ],
+  "later_goal_witnesses": [
+    {
+      "seed": 86310,
+      "reused_role": "B",
+      "memo_tick": 525,
+      "local_duplicate": [
+        545,
+        "dispatch",
+        {
+          "B": 11
+        },
+        535
+      ],
+      "role": "A",
+      "version": 9,
+      "dispatch_tick": 565,
+      "source_call": 424,
+      "team_hold_tick": 715
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "map_uid": null,
+  "seed": 1015201,
+  "port": 29601,
+  "engine_pid": 54392,
+  "engine_command": [
+    "dotnet",
+    "artifacts/red_alert/g0/20261111-native/bin-v7/OpenRA.dll",
+    "Engine.EngineDir=artifacts/red_alert/g0/20261111-native/source/OpenRA",
+    "Engine.SupportDir=artifacts/embodied_openra/confirm-01/worker-engines/1/support",
+    "Game.Mod=ra",
+    "Game.Platform=Null",
+    "Launch.Map=civilian-checkpoints.oramap",
+    "Launch.Bots=Multi1:rl-agent",
+    "Server.RecordReplays=True"
+  ],
+  "role_actor_ids": {
+    "A": 4,
+    "B": 5
+  },
+  "initial_observation": {
+    "tick": 0,
+    "engine_tick": 5,
+    "positions": {
+      "A": [
+        8,
+        8
+      ],
+      "B": [
+        24,
+        8
+      ]
+    },
+    "received_monotonic": 14369.843
+  },
+  "only_action": "MOVE to declared checkpoint",
+  "startup_wall_seconds": 3.42200000000048,
+  "timer_policy": {
+    "applied": true,
+    "control_mask": 4,
+    "state_mask": 0,
+    "error": null,
+    "scope": "own_engine_child_only"
+  }
+}

@@ -1,0 +1,5 @@
+seed,arm,status,outcome,issued,receipts,prompt_tokens,completion_tokens
+973801,StrictWait,terminal_state,win,6,0,0,0
+973801,StrictRefresh,terminal_observation,win,6,0,0,0
+973804,StrictWait,terminal_observation,win,6,0,0,0
+973804,StrictRefresh,terminal_observation,win,6,0,0,0

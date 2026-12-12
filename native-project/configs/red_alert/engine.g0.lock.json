@@ -1,0 +1,117 @@
+{
+  "schema": "red-alert-g0-engine-lock-v6",
+  "date": "2026-11-11",
+  "status": "instrumentation_guard_runtime_audit_pending",
+  "wrapper": {
+    "url": "https://github.com/yxc20089/OpenRA-RL",
+    "commit": "5dadd449c912ac2d4021cc8ed84fc0b385b1543c",
+    "path": "artifacts\\red_alert\\g0\\20261111-native\\source"
+  },
+  "engine": {
+    "url": "https://github.com/yxc20089/OpenRA",
+    "commit": "9b271c1a5562a07deeb1c3f81d9a556cd563a676",
+    "path": "artifacts\\red_alert\\g0\\20261111-native\\source\\OpenRA",
+    "mod": "ra",
+    "patch": {
+      "path": "configs/red_alert/patches/g0-stable-runtime.patch",
+      "sha256": "1d9f4081714cc35d6e52bd1ce530dcd51f6515fb12bf4c103046f85465fbb1a4",
+      "kind": "instrumentation_and_legality_adapter",
+      "changes": {
+        "Server.cs": "fixed local RNG seed via environment; normal defaults unchanged",
+        "ExternalBotBridge.cs": "synchronized unpause and evaluator-only visibility/seed audit; visibility audit skips non-spatial system actors",
+        "ObservationSerializer.cs": "canonical cloak/fog visibility and perceived disguise type/owner",
+        "NullPlatform.cs": "optional Windows timer resolution, simulation timestep unchanged",
+        "rl-bot.yaml": "observation interval 9999 to 5 ticks",
+        "World.cs": "pin local bot RNG; evaluator-only post-tick sync/terminal/replay audit and optional replay exit",
+        "TraitsInterfaces.cs": "optional perceived ActorInfo on IEffectiveOwner (default null)",
+        "Disguise.cs": "expose existing perceived actor type to serializer"
+      },
+      "files": [
+        {
+          "file": "OpenRA.Game/Server/Server.cs",
+          "sha256": "f049141e815334c11adcc717b4be7bae98aca63b5d1bec0df68761b3842685b3"
+        },
+        {
+          "file": "OpenRA.Game/Traits/TraitsInterfaces.cs",
+          "sha256": "bc832be42b11f8623009b2b2af29bc3ae1280b0c82589fda208b92380ea741de"
+        },
+        {
+          "file": "OpenRA.Game/World.cs",
+          "sha256": "d2d2464bc4b2da1899259d88f15b76d9cc535597d1c75ad346527d497a98239c"
+        },
+        {
+          "file": "OpenRA.Mods.Cnc/Traits/Disguise.cs",
+          "sha256": "53761e1391a37b8cfdfeccfcdb6049e36fe97a47e98ee2b2597d20dfbb928c6b"
+        },
+        {
+          "file": "OpenRA.Mods.Common/Traits/Player/ExternalBotBridge.cs",
+          "sha256": "d40803bcbfac215727cfb0ac57ef8f99619173b6a0778a8f73c3c911f6c0c6b9"
+        },
+        {
+          "file": "OpenRA.Mods.Common/Traits/Player/ObservationSerializer.cs",
+          "sha256": "5fbd9fbb49e1fe82e0f5bd1c6c0ea0b66edbbef85bc9175e69a8316124b90c2b"
+        },
+        {
+          "file": "OpenRA.Platforms.Null/NullPlatform.cs",
+          "sha256": "d1ddf6fba8fb5abd776568546f93914b0bbbfee95cfde5da26a8bd66a112ef14"
+        },
+        {
+          "file": "mods/ra/rules/rl-bot.yaml",
+          "sha256": "1b04a3956194508e0ca8501ecdd45a61fee65cbd3feefbc5076c2551b9708c60"
+        }
+      ]
+    }
+  },
+  "protocol_sha256": "54df7b29d79ada3eb231ffba026c478c1aa13e7f1a68cb1e9b0c03519b2476ee",
+  "generated_python_protocol_sha256": "8f3fe68fb2c3931e2c85aaef91d34c3ce03feda90fbaedd6d84ca6fd336868f2",
+  "selected_transport": "GameSession bidirectional stream + GetState; no FastAdvance",
+  "build_filter": "artifacts/red_alert/g0/20261111-native/native-minimal.slnf",
+  "build": {
+    "result": "passed",
+    "log": "artifacts/red_alert/g0/20261111-native/native-build-10.log",
+    "skip_protoc": false,
+    "engine_dll_sha256": "476705de7b50fa655dd8f932494782afb696d4b2d4355179672f7a20b7192e6c"
+  },
+  "model_calls_enabled": false,
+  "g0_complete": false,
+  "clock_formal_calibration_pending": true,
+  "seed_status": "local server SharedRandom=base seed; World.LocalRandom=base seed XOR 0x5EED5EED; comparison pending",
+  "visibility_status": "canonical fog/cloak; perceived disguise type; policy input whitelist. Runtime cloak diagnostic pending.",
+  "observation_interval_ticks": 5,
+  "timer_resolution": "optional Windows timeBeginPeriod(1); no timestep change; measurement pending",
+  "evaluator_audit": "opt-in first250 ticks; hashes/hidden IDs only in isolated log, never policy",
+  "runtime_assemblies": [
+    {
+      "file": "bin/OpenRA.dll",
+      "sha256": "476705de7b50fa655dd8f932494782afb696d4b2d4355179672f7a20b7192e6c",
+      "path": "artifacts/red_alert/g0/20261111-native/bin-v6/OpenRA.dll"
+    },
+    {
+      "file": "bin/OpenRA.Game.dll",
+      "sha256": "9545c29bd303ae668d719f3364d49a75568793be88046300b2688d83af430b7b",
+      "path": "artifacts/red_alert/g0/20261111-native/bin-v6/OpenRA.Game.dll"
+    },
+    {
+      "file": "bin/OpenRA.Mods.Cnc.dll",
+      "sha256": "436df7423fdf99875bafcfcbc88b1d39eb4591e7a3f993afd52be677c329f8d2",
+      "path": "artifacts/red_alert/g0/20261111-native/bin-v6/OpenRA.Mods.Cnc.dll"
+    },
+    {
+      "file": "bin/OpenRA.Mods.Common.dll",
+      "sha256": "48168b79c167e75cc2acb197c122e3fb22035315658a04128afebec4459da498",
+      "path": "artifacts/red_alert/g0/20261111-native/bin-v6/OpenRA.Mods.Common.dll"
+    },
+    {
+      "file": "bin/OpenRA.Platforms.Null.dll",
+      "sha256": "aa5d17f47284107be8b79d0779b5fd4b96a0ebf0cdbc12310ddd928e4fb2e1c5",
+      "path": "artifacts/red_alert/g0/20261111-native/bin-v6/OpenRA.Platforms.Null.dll"
+    }
+  ],
+  "local_bot_rng": {
+    "enabled_when": "OPENRA_RESEARCH_SEED is set",
+    "base_seed_env": "OPENRA_RESEARCH_SEED",
+    "derivation": "int32(base_seed XOR 0x5EED5EED)",
+    "purpose": "paired built-in bot choices; default unseeded behavior unchanged"
+  },
+  "runtime_bin": "artifacts/red_alert/g0/20261111-native/bin-v6"
+}

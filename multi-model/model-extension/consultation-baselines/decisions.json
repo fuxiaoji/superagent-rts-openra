@@ -1,0 +1,1058 @@
+[
+  {
+    "seed": 893601,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893602,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893603,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893604,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893605,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893606,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893607,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893608,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893609,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893610,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893611,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893612,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893613,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893614,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893615,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893616,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893617,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893618,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893619,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893620,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893621,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893622,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893623,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893624,
+    "workload": "stratified",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 1,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893625,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893626,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893627,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 0,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 0,
+      "Expected timely count": 0
+    }
+  },
+  {
+    "seed": 893628,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893629,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893630,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 0,
+      "Feasible EDF": 0,
+      "Fanout": 0,
+      "EDF": 0,
+      "Maximum slack": 0,
+      "Feasible least slack": 0,
+      "Expected timely count": 0
+    }
+  },
+  {
+    "seed": 893631,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893632,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 2,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893633,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893634,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "single",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "single",
+      "Expected timely count": "single"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 0,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893635,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 1,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893636,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 0,
+      "Feasible EDF": 0,
+      "Fanout": 0,
+      "EDF": 0,
+      "Maximum slack": 0,
+      "Feasible least slack": 0,
+      "Expected timely count": 0
+    }
+  },
+  {
+    "seed": 893637,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 1,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893638,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 1,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893639,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893640,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893641,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "single",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 1,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893642,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893643,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 2,
+      "Fanout": 2,
+      "EDF": 0,
+      "Maximum slack": 2,
+      "Feasible least slack": 2,
+      "Expected timely count": 2
+    }
+  },
+  {
+    "seed": 893644,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893645,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893646,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 1,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893647,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "shared",
+      "Fanout": "shared",
+      "EDF": "single",
+      "Maximum slack": "shared",
+      "Feasible least slack": "shared",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 1,
+      "Feasible EDF": 1,
+      "Fanout": 1,
+      "EDF": 0,
+      "Maximum slack": 1,
+      "Feasible least slack": 1,
+      "Expected timely count": 1
+    }
+  },
+  {
+    "seed": 893648,
+    "workload": "independent",
+    "choices": {
+      "Coverage": "shared",
+      "Feasible EDF": "single",
+      "Fanout": "shared",
+      "EDF": "shared",
+      "Maximum slack": "shared",
+      "Feasible least slack": "single",
+      "Expected timely count": "shared"
+    },
+    "timely_holds": {
+      "Coverage": 2,
+      "Feasible EDF": 1,
+      "Fanout": 2,
+      "EDF": 2,
+      "Maximum slack": 2,
+      "Feasible least slack": 1,
+      "Expected timely count": 2
+    }
+  }
+]

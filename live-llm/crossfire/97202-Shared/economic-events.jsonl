@@ -1,0 +1,144 @@
+{"event": "dispatch", "tick": 5, "roles": ["strategy"], "snapshot": {"cash": 5000, "ore": 0, "harvester_count": 0, "power_provided": 0, "power_drained": 0, "refineries": 0}}
+{"event": "dispatch", "tick": 5, "roles": ["logistics"], "snapshot": {"cash": 5000, "ore": 0, "harvester_count": 0, "power_provided": 0, "power_drained": 0, "refineries": 0}}
+{"event": "apply", "tick": 435, "dispatch_tick": 5, "role": "strategy", "call": 1, "choice": "liquidity", "field": "reserve", "before": 100, "after": 450}
+{"event": "apply", "tick": 435, "dispatch_tick": 5, "role": "logistics", "call": 2, "choice": "liquidity", "field": "harvester_target", "before": 6, "after": 4}
+{"event": "dispatch", "tick": 755, "roles": ["strategy"], "snapshot": {"cash": 3810, "ore": 0, "harvester_count": 0, "power_provided": 100, "power_drained": 0, "refineries": 0}}
+{"event": "dispatch", "tick": 755, "roles": ["logistics"], "snapshot": {"cash": 3810, "ore": 0, "harvester_count": 0, "power_provided": 100, "power_drained": 0, "refineries": 0}}
+{"event": "apply", "tick": 970, "dispatch_tick": 755, "role": "strategy", "call": 3, "choice": "liquidity", "field": "reserve", "before": 450, "after": 450}
+{"event": "apply", "tick": 970, "dispatch_tick": 755, "role": "logistics", "call": 4, "choice": "liquidity", "field": "harvester_target", "before": 4, "after": 4}
+{"event": "dispatch", "tick": 1505, "roles": ["strategy"], "snapshot": {"cash": 2652, "ore": 288, "harvester_count": 1, "power_provided": 100, "power_drained": 50, "refineries": 1}}
+{"event": "dispatch", "tick": 1505, "roles": ["logistics"], "snapshot": {"cash": 2652, "ore": 288, "harvester_count": 1, "power_provided": 100, "power_drained": 50, "refineries": 1}}
+{"event": "apply", "tick": 1725, "dispatch_tick": 1505, "role": "logistics", "call": 6, "choice": "liquidity", "field": "harvester_target", "before": 4, "after": 4}
+{"event": "apply", "tick": 1745, "dispatch_tick": 1505, "role": "strategy", "call": 5, "choice": "liquidity", "field": "reserve", "before": 450, "after": 450}
+{"event": "dispatch", "tick": 2255, "roles": ["strategy"], "snapshot": {"cash": 1796, "ore": 189, "harvester_count": 2, "power_provided": 100, "power_drained": 80, "refineries": 2}}
+{"event": "dispatch", "tick": 2255, "roles": ["logistics"], "snapshot": {"cash": 1796, "ore": 189, "harvester_count": 2, "power_provided": 100, "power_drained": 80, "refineries": 2}}
+{"event": "apply", "tick": 2515, "dispatch_tick": 2255, "role": "strategy", "call": 7, "choice": "income", "field": "reserve", "before": 450, "after": 100}
+{"event": "apply", "tick": 2515, "dispatch_tick": 2255, "role": "logistics", "call": 8, "choice": "income", "field": "harvester_target", "before": 4, "after": 6}
+{"event": "dispatch", "tick": 3005, "roles": ["strategy"], "snapshot": {"cash": 845, "ore": 0, "harvester_count": 2, "power_provided": 100, "power_drained": 100, "refineries": 2}}
+{"event": "dispatch", "tick": 3005, "roles": ["logistics"], "snapshot": {"cash": 845, "ore": 0, "harvester_count": 2, "power_provided": 100, "power_drained": 100, "refineries": 2}}
+{"event": "apply", "tick": 3295, "dispatch_tick": 3005, "role": "strategy", "call": 9, "choice": "liquidity", "field": "reserve", "before": 100, "after": 450}
+{"event": "apply", "tick": 3310, "dispatch_tick": 3005, "role": "logistics", "call": 10, "choice": "income", "field": "harvester_target", "before": 6, "after": 6}
+{"event": "dispatch", "tick": 3755, "roles": ["strategy"], "snapshot": {"cash": 691, "ore": 714, "harvester_count": 2, "power_provided": 100, "power_drained": 120, "refineries": 2}}
+{"event": "dispatch", "tick": 3755, "roles": ["logistics"], "snapshot": {"cash": 691, "ore": 714, "harvester_count": 2, "power_provided": 100, "power_drained": 120, "refineries": 2}}
+{"event": "apply", "tick": 4000, "dispatch_tick": 3755, "role": "strategy", "call": 11, "choice": "income", "field": "reserve", "before": 450, "after": 100}
+{"event": "apply", "tick": 4000, "dispatch_tick": 3755, "role": "logistics", "call": 12, "choice": "income", "field": "harvester_target", "before": 6, "after": 6}
+{"event": "dispatch", "tick": 4505, "roles": ["strategy"], "snapshot": {"cash": 691, "ore": 2094, "harvester_count": 2, "power_provided": 100, "power_drained": 150, "refineries": 2}}
+{"event": "dispatch", "tick": 4505, "roles": ["logistics"], "snapshot": {"cash": 691, "ore": 2094, "harvester_count": 2, "power_provided": 100, "power_drained": 150, "refineries": 2}}
+{"event": "apply", "tick": 4730, "dispatch_tick": 4505, "role": "strategy", "call": 13, "choice": "income", "field": "reserve", "before": 100, "after": 100}
+{"event": "apply", "tick": 4730, "dispatch_tick": 4505, "role": "logistics", "call": 14, "choice": "income", "field": "harvester_target", "before": 6, "after": 6}
+{"event": "dispatch", "tick": 5255, "roles": ["strategy"], "snapshot": {"cash": 691, "ore": 904, "harvester_count": 2, "power_provided": 200, "power_drained": 150, "refineries": 2}}
+{"event": "dispatch", "tick": 5255, "roles": ["logistics"], "snapshot": {"cash": 691, "ore": 904, "harvester_count": 2, "power_provided": 200, "power_drained": 150, "refineries": 2}}
+{"event": "apply", "tick": 5485, "dispatch_tick": 5255, "role": "logistics", "call": 16, "choice": "steady", "field": "harvester_target", "before": 6, "after": 5}
+{"event": "apply", "tick": 5520, "dispatch_tick": 5255, "role": "strategy", "call": 15, "choice": "steady", "field": "reserve", "before": 100, "after": 200}
+{"event": "dispatch", "tick": 6005, "roles": ["strategy"], "snapshot": {"cash": 243, "ore": 252, "harvester_count": 3, "power_provided": 200, "power_drained": 180, "refineries": 3}}
+{"event": "dispatch", "tick": 6005, "roles": ["logistics"], "snapshot": {"cash": 243, "ore": 252, "harvester_count": 3, "power_provided": 200, "power_drained": 180, "refineries": 3}}
+{"event": "apply", "tick": 6290, "dispatch_tick": 6005, "role": "logistics", "call": 18, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 6350, "dispatch_tick": 6005, "role": "strategy", "call": 17, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 6755, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 73, "harvester_count": 3, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "dispatch", "tick": 6755, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 73, "harvester_count": 3, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "apply", "tick": 7010, "dispatch_tick": 6755, "role": "logistics", "call": 20, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 7040, "dispatch_tick": 6755, "role": "strategy", "call": 19, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 7505, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 498, "harvester_count": 4, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "dispatch", "tick": 7505, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 498, "harvester_count": 4, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "apply", "tick": 7715, "dispatch_tick": 7505, "role": "strategy", "call": 21, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 7715, "dispatch_tick": 7505, "role": "logistics", "call": 22, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 8255, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 553, "harvester_count": 5, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "dispatch", "tick": 8255, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 553, "harvester_count": 5, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "apply", "tick": 8480, "dispatch_tick": 8255, "role": "logistics", "call": 24, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 8495, "dispatch_tick": 8255, "role": "strategy", "call": 23, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 9005, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 1398, "harvester_count": 5, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "dispatch", "tick": 9005, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 1398, "harvester_count": 5, "power_provided": 300, "power_drained": 180, "refineries": 3}}
+{"event": "apply", "tick": 9215, "dispatch_tick": 9005, "role": "logistics", "call": 26, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 9225, "dispatch_tick": 9005, "role": "strategy", "call": 25, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 9755, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 2698, "harvester_count": 5, "power_provided": 300, "power_drained": 210, "refineries": 3}}
+{"event": "dispatch", "tick": 9755, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 2698, "harvester_count": 5, "power_provided": 300, "power_drained": 210, "refineries": 3}}
+{"event": "apply", "tick": 9920, "dispatch_tick": 9755, "role": "strategy", "call": 27, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 9920, "dispatch_tick": 9755, "role": "logistics", "call": 28, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 10505, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 2713, "harvester_count": 5, "power_provided": 300, "power_drained": 210, "refineries": 3}}
+{"event": "dispatch", "tick": 10505, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 2713, "harvester_count": 5, "power_provided": 300, "power_drained": 210, "refineries": 3}}
+{"event": "apply", "tick": 10765, "dispatch_tick": 10505, "role": "logistics", "call": 30, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 10785, "dispatch_tick": 10505, "role": "strategy", "call": 29, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 11255, "roles": ["strategy"], "snapshot": {"cash": 207, "ore": 2043, "harvester_count": 5, "power_provided": 300, "power_drained": 290, "refineries": 3}}
+{"event": "dispatch", "tick": 11255, "roles": ["logistics"], "snapshot": {"cash": 207, "ore": 2043, "harvester_count": 5, "power_provided": 300, "power_drained": 290, "refineries": 3}}
+{"event": "apply", "tick": 11550, "dispatch_tick": 11255, "role": "logistics", "call": 32, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 11570, "dispatch_tick": 11255, "role": "strategy", "call": 31, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 12005, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 230, "harvester_count": 5, "power_provided": 300, "power_drained": 370, "refineries": 3}}
+{"event": "dispatch", "tick": 12005, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 230, "harvester_count": 5, "power_provided": 300, "power_drained": 370, "refineries": 3}}
+{"event": "apply", "tick": 12270, "dispatch_tick": 12005, "role": "logistics", "call": 34, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 12285, "dispatch_tick": 12005, "role": "strategy", "call": 33, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 12755, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 1625, "harvester_count": 5, "power_provided": 300, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 12755, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 1625, "harvester_count": 5, "power_provided": 300, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 13025, "dispatch_tick": 12755, "role": "strategy", "call": 35, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 13025, "dispatch_tick": 12755, "role": "logistics", "call": 36, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 13505, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 2146, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 13505, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 2146, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 13705, "dispatch_tick": 13505, "role": "logistics", "call": 38, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 13715, "dispatch_tick": 13505, "role": "strategy", "call": 37, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 14255, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 1945, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 14255, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 1945, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 14440, "dispatch_tick": 14255, "role": "logistics", "call": 40, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 14445, "dispatch_tick": 14255, "role": "strategy", "call": 39, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 15005, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 1630, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 15005, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 1630, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 15205, "dispatch_tick": 15005, "role": "strategy", "call": 41, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 15205, "dispatch_tick": 15005, "role": "logistics", "call": 42, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 15755, "roles": ["strategy"], "snapshot": {"cash": 30, "ore": 1370, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 15755, "roles": ["logistics"], "snapshot": {"cash": 30, "ore": 1370, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 15970, "dispatch_tick": 15755, "role": "logistics", "call": 44, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 15990, "dispatch_tick": 15755, "role": "strategy", "call": 43, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 16505, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 710, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 16505, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 710, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 16720, "dispatch_tick": 16505, "role": "strategy", "call": 45, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 16720, "dispatch_tick": 16505, "role": "logistics", "call": 46, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 17255, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 345, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 17255, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 345, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 17435, "dispatch_tick": 17255, "role": "strategy", "call": 47, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 17435, "dispatch_tick": 17255, "role": "logistics", "call": 48, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 18005, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 890, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 18005, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 890, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 18270, "dispatch_tick": 18005, "role": "strategy", "call": 49, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 18270, "dispatch_tick": 18005, "role": "logistics", "call": 50, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 18755, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 150, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 18755, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 150, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 19000, "dispatch_tick": 18755, "role": "strategy", "call": 51, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 19000, "dispatch_tick": 18755, "role": "logistics", "call": 52, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 19505, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 630, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "dispatch", "tick": 19505, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 630, "harvester_count": 5, "power_provided": 500, "power_drained": 410, "refineries": 3}}
+{"event": "apply", "tick": 19740, "dispatch_tick": 19505, "role": "strategy", "call": 53, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 19740, "dispatch_tick": 19505, "role": "logistics", "call": 54, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 20255, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 630, "harvester_count": 5, "power_provided": 500, "power_drained": 390, "refineries": 3}}
+{"event": "dispatch", "tick": 20255, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 630, "harvester_count": 5, "power_provided": 500, "power_drained": 390, "refineries": 3}}
+{"event": "apply", "tick": 20455, "dispatch_tick": 20255, "role": "strategy", "call": 55, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "apply", "tick": 20455, "dispatch_tick": 20255, "role": "logistics", "call": 56, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 21005, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 545, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "dispatch", "tick": 21005, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 545, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "apply", "tick": 21195, "dispatch_tick": 21005, "role": "strategy", "call": 57, "choice": "liquidity", "field": "reserve", "before": 200, "after": 450}
+{"event": "apply", "tick": 21195, "dispatch_tick": 21005, "role": "logistics", "call": 58, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 21755, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 580, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "dispatch", "tick": 21755, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 580, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "apply", "tick": 21940, "dispatch_tick": 21755, "role": "strategy", "call": 59, "choice": "steady", "field": "reserve", "before": 450, "after": 200}
+{"event": "apply", "tick": 21940, "dispatch_tick": 21755, "role": "logistics", "call": 60, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 22505, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 555, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "dispatch", "tick": 22505, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 555, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "apply", "tick": 22745, "dispatch_tick": 22505, "role": "logistics", "call": 62, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "apply", "tick": 22765, "dispatch_tick": 22505, "role": "strategy", "call": 61, "choice": "steady", "field": "reserve", "before": 200, "after": 200}
+{"event": "dispatch", "tick": 23255, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 0, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "dispatch", "tick": 23255, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 0, "harvester_count": 5, "power_provided": 491, "power_drained": 390, "refineries": 3}}
+{"event": "apply", "tick": 23465, "dispatch_tick": 23255, "role": "strategy", "call": 63, "choice": "liquidity", "field": "reserve", "before": 200, "after": 450}
+{"event": "apply", "tick": 23465, "dispatch_tick": 23255, "role": "logistics", "call": 64, "choice": "liquidity", "field": "harvester_target", "before": 5, "after": 4}
+{"event": "dispatch", "tick": 24005, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 960, "harvester_count": 5, "power_provided": 350, "power_drained": 360, "refineries": 2}}
+{"event": "dispatch", "tick": 24005, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 960, "harvester_count": 5, "power_provided": 350, "power_drained": 360, "refineries": 2}}
+{"event": "apply", "tick": 24185, "dispatch_tick": 24005, "role": "strategy", "call": 65, "choice": "liquidity", "field": "reserve", "before": 450, "after": 450}
+{"event": "apply", "tick": 24195, "dispatch_tick": 24005, "role": "logistics", "call": 66, "choice": "steady", "field": "harvester_target", "before": 4, "after": 5}
+{"event": "dispatch", "tick": 24755, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 271, "harvester_count": 4, "power_provided": 270, "power_drained": 240, "refineries": 2}}
+{"event": "dispatch", "tick": 24755, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 271, "harvester_count": 4, "power_provided": 270, "power_drained": 240, "refineries": 2}}
+{"event": "apply", "tick": 24995, "dispatch_tick": 24755, "role": "strategy", "call": 67, "choice": "steady", "field": "reserve", "before": 450, "after": 200}
+{"event": "apply", "tick": 24995, "dispatch_tick": 24755, "role": "logistics", "call": 68, "choice": "steady", "field": "harvester_target", "before": 5, "after": 5}
+{"event": "dispatch", "tick": 25505, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 627, "harvester_count": 2, "power_provided": 77, "power_drained": 170, "refineries": 1}}
+{"event": "dispatch", "tick": 25505, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 627, "harvester_count": 2, "power_provided": 77, "power_drained": 170, "refineries": 1}}
+{"event": "apply", "tick": 25635, "dispatch_tick": 25505, "role": "strategy", "call": 69, "choice": "liquidity", "field": "reserve", "before": 200, "after": 450}
+{"event": "apply", "tick": 25635, "dispatch_tick": 25505, "role": "logistics", "call": 70, "choice": "liquidity", "field": "harvester_target", "before": 5, "after": 4}
+{"event": "dispatch", "tick": 26255, "roles": ["strategy"], "snapshot": {"cash": 0, "ore": 0, "harvester_count": 0, "power_provided": 0, "power_drained": 30, "refineries": 0}}
+{"event": "dispatch", "tick": 26255, "roles": ["logistics"], "snapshot": {"cash": 0, "ore": 0, "harvester_count": 0, "power_provided": 0, "power_drained": 30, "refineries": 0}}
+{"event": "apply", "tick": 26380, "dispatch_tick": 26255, "role": "strategy", "call": 71, "choice": "liquidity", "field": "reserve", "before": 450, "after": 450}
+{"event": "apply", "tick": 26380, "dispatch_tick": 26255, "role": "logistics", "call": 72, "choice": "liquidity", "field": "harvester_target", "before": 4, "after": 4}

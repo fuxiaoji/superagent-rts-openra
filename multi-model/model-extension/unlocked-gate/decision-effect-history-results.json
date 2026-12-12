@@ -1,0 +1,65 @@
+{
+  "runs": 5,
+  "seeds": 5,
+  "end_states": {
+    "terminal_lose": 4,
+    "terminal_win": 1
+  },
+  "original_logistics_requests": 100,
+  "logistics_with_provider_id": 100,
+  "distinct_logistics_receipts": 100,
+  "no_provider_attempt_record": 0,
+  "logistics_service_errors": {
+    "provider_error_code_unreported": 1
+  },
+  "wire_model_counts": {
+    "glm-5.3-flash": 100
+  },
+  "returned_model_counts": {
+    "glm-5.3-flash": 100
+  },
+  "exact_physical_endpoints": 5,
+  "known_terminal_results": 5,
+  "complete_for_process": 5,
+  "zero_request_runs": 0,
+  "no_recorded_unlock": 0,
+  "runs_with_unlock_instrumentation": 0,
+  "ordinary_changed_plans": 0,
+  "ordinary_plans_with_order": 0,
+  "ordinary_plans_with_net_growth": 0,
+  "stages": {
+    "historical": 5
+  },
+  "accepted_unlocked_by_stage": {
+    "historical": 5
+  },
+  "retained_logistics_results": 5,
+  "accepted_unlocked": 5,
+  "effective_changes": 5,
+  "increased_item_targets": 7,
+  "eligible_anchors_with_increase": 5,
+  "item_counts": {
+    "first_item_submission": 4,
+    "witness": 2,
+    "queue_entered": 2,
+    "placement_submission": 2,
+    "new_actor": 2,
+    "net_growth": 2
+  },
+  "anchor_counts": {
+    "first_item_submission": 4,
+    "witness": 2,
+    "queue_entered": 2,
+    "placement_submission": 2,
+    "new_actor": 2,
+    "net_growth": 2
+  },
+  "original_census": {
+    "games": 72,
+    "seeds": 24,
+    "strict_crossings": 949,
+    "unlocked_crossings": 196,
+    "accepted_unlocked_logistics": 56,
+    "changed_with_before_after_receipt": 5
+  }
+}

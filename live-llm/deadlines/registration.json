@@ -1,0 +1,2630 @@
+{
+  "arms": [
+    "EDF",
+    "Coverage"
+  ],
+  "scenarios": [
+    {
+      "seed": 97501,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 4,
+          "expected": "amber_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "amber_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 4,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97502,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "amber_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 5.5,
+          "expected": "azure_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 5.5,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97503,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 13,
+          "expected": "amber_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "jade_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 13,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97504,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 7,
+          "expected": "amber_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "azure_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 7,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97505,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "jade_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 4,
+          "expected": "amber_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 4,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97506,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "azure_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 15,
+          "expected": "jade_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 15,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97507,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 5.5,
+          "expected": "jade_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "azure_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 5.5,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97508,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "azure_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 7,
+          "expected": "amber_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 7,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97509,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 17,
+          "expected": "azure_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "amber_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 17,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97510,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 4,
+          "expected": "jade_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "amber_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 4,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97511,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "azure_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 5.5,
+          "expected": "amber_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 5.5,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97512,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "jade_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 13,
+          "expected": "jade_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 13,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97513,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 7,
+          "expected": "jade_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "azure_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 7,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97514,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 19,
+          "expected": "jade_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 4,
+          "expected": "amber_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 19,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 4,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 20,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97515,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 15,
+          "expected": "jade_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "amber_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 15,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97516,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 5.5,
+          "expected": "azure_circle"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 21,
+          "expected": "jade_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 5.5,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 21,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 22,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97517,
+      "family": "tight",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "jade_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 7,
+          "expected": "azure_circle"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 7,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    },
+    {
+      "seed": 97518,
+      "family": "generous",
+      "checkpoints": [
+        {
+          "role": "A",
+          "version": 1,
+          "release": 1,
+          "time": 23,
+          "expected": "amber_square"
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "release": 1,
+          "time": 17,
+          "expected": "azure_square"
+        }
+      ],
+      "events": [
+        {
+          "role": "A",
+          "version": 1,
+          "time": 1,
+          "deadline": 23,
+          "request": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles."
+        },
+        {
+          "role": "B",
+          "version": 1,
+          "time": 1,
+          "deadline": 17,
+          "request": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles."
+        }
+      ],
+      "duration": 24,
+      "starts": {
+        "A": [
+          8,
+          8
+        ],
+        "B": [
+          24,
+          8
+        ]
+      },
+      "checkpoints_by_role": {
+        "A": {
+          "amber_circle": [
+            5,
+            5
+          ],
+          "amber_square": [
+            8,
+            5
+          ],
+          "azure_circle": [
+            11,
+            5
+          ],
+          "azure_square": [
+            5,
+            11
+          ],
+          "jade_circle": [
+            8,
+            11
+          ],
+          "jade_square": [
+            11,
+            11
+          ]
+        },
+        "B": {
+          "amber_circle": [
+            21,
+            5
+          ],
+          "amber_square": [
+            24,
+            5
+          ],
+          "azure_circle": [
+            27,
+            5
+          ],
+          "azure_square": [
+            21,
+            11
+          ],
+          "jade_circle": [
+            24,
+            11
+          ],
+          "jade_square": [
+            27,
+            11
+          ]
+        }
+      },
+      "catalog": {
+        "amber_circle": {
+          "label": "amber circle",
+          "color": "amber",
+          "shape": "circle",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "a round outline, with no corners"
+        },
+        "amber_square": {
+          "label": "amber square",
+          "color": "amber",
+          "shape": "square",
+          "color_description": "a warm yellow-orange shade, named after fossilized tree resin",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "azure_circle": {
+          "label": "azure circle",
+          "color": "azure",
+          "shape": "circle",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "a round outline, with no corners"
+        },
+        "azure_square": {
+          "label": "azure square",
+          "color": "azure",
+          "shape": "square",
+          "color_description": "a clear daytime-sky blue shade",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        },
+        "jade_circle": {
+          "label": "jade circle",
+          "color": "jade",
+          "shape": "circle",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "a round outline, with no corners"
+        },
+        "jade_square": {
+          "label": "jade square",
+          "color": "jade",
+          "shape": "square",
+          "color_description": "the green shade named after a gemstone",
+          "shape_description": "an outline with four equal straight sides and four right angles"
+        }
+      }
+    }
+  ],
+  "call_cap": 1,
+  "weight": "cf44e402252ca8679d76e19ea20c20a56c2967e9376e3dddb7f031559bce5dac",
+  "calibration": {
+    "source": "separate 97101--97118 Qwen runs; median of 144 service returns and 90 timely role installations",
+    "service_s": 5.156,
+    "travel_s": 3.0
+  },
+  "primary": "native arrival count per seed, two-sided paired sign test across 12 tight cases; 6 generous controls",
+  "untouched": "hidden sign and destination are unavailable to dispatch. All questions distinct; 1 call, 2 goals, same executor.",
+  "only_difference": "candidate order on first release: earliest deadline vs count of feasible subscribers then deadline",
+  "load": "two engines, shared economy/checkpoint service at 33197. No fixed response fixtures.",
+  "runner_sha256": "21eae299cdbeb750234c202099aa8e9f6cdcbc0e7e0d65ff440a31ae17746f1f"
+}

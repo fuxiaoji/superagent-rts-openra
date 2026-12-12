@@ -1,0 +1,13 @@
+{
+  "registered_at": "2026-11-23T17:15:02+0800",
+  "games": [
+    [
+      880301,
+      "minimax-m3.1-flash"
+    ]
+  ],
+  "minimax_direct": [
+    "880301-minimax-m3.1-flash"
+  ],
+  "rule": "Complete a separate direct MiniMax endpoint for every autonomous seed whose primary and technical repeat both have an unknown native outcome and that has no scheduled 429 repeat. Selected before the direct match. Preserve all original attempts; score separately."
+}

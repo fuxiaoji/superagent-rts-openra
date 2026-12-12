@@ -1,0 +1,59 @@
+{
+  "all": {
+    "n": 32,
+    "goals": 128,
+    "completed": {
+      "local": 105,
+      "shared": 111
+    },
+    "calls": {
+      "local": 62,
+      "shared": 62
+    },
+    "delta95_per_template": [
+      0.03125,
+      0.34375
+    ],
+    "paired_win": 7,
+    "paired_loss": 1,
+    "cross_role_reuse": 12
+  },
+  "transfer-opportunity": {
+    "n": 16,
+    "goals": 64,
+    "completed": {
+      "local": 51,
+      "shared": 58
+    },
+    "calls": {
+      "local": 31,
+      "shared": 31
+    },
+    "delta95_per_template": [
+      0.1875,
+      0.6875
+    ],
+    "paired_win": 7,
+    "paired_loss": 0,
+    "cross_role_reuse": 12
+  },
+  "separate": {
+    "n": 16,
+    "goals": 64,
+    "completed": {
+      "local": 54,
+      "shared": 53
+    },
+    "calls": {
+      "local": 31,
+      "shared": 31
+    },
+    "delta95_per_template": [
+      -0.1875,
+      0
+    ],
+    "paired_win": 0,
+    "paired_loss": 1,
+    "cross_role_reuse": 0
+  }
+}

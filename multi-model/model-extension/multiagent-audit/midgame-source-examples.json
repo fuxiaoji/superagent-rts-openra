@@ -1,0 +1,207 @@
+[
+  {
+    "seed": 880301,
+    "arm": "periodic",
+    "request": "research-00050-logistics",
+    "sender_update": "research-00049-strategy",
+    "old": "Economy at 6 harvesters/3 refineries, balance 4221, power 500/430. Finish weap in build queue, keep v2rl rolling, then continue 3tnk plus e1/e3 toward stock floors; reserve 100.",
+    "new": "Economy at 6 harvesters/3 refineries, balance 1467, power 500/460. Finish 3tnk (88%), keep 3tnk/v2rl and e1/e3 replenishment rolling toward stock floors; reserve 100.",
+    "actual_receiver_reason": "Economy healthy: 6 harvesters, 3 refineries, fix+dome present, power positive, balance 1433 with 3tnk nearly done. Campaign unlock active; keep reserve 100 and floors, nudging 3tnk stock to 20 to reinforce the ACTIVE 35-unit assault cohort. Wake only on harvester/base loss, power deficit, or missing fix/dome.",
+    "prior_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    },
+    "accepted_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 20,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    }
+  },
+  {
+    "seed": 880312,
+    "arm": "periodic",
+    "request": "research-00056-logistics",
+    "sender_update": "research-00055-strategy",
+    "old": "Income is at 6 harvesters/3 refineries with dome+fix complete and staged economy unlocked. Keep both war factories producing 3tnk and v2rl, replenish e1/e3 toward floors, and rebuild toward 18 tanks/5 v2rl. Cash is low (50 spendable) so avoid reserve deadlock; production pays over time.",
+    "new": "Income is at 6 harvesters/3 refineries with fix+dome complete and staged economy unlocked. Keep both war factories producing 3tnk and v2rl, replenish e1/e3 toward floors, rebuild toward 18 tanks/5 v2rl. Spendable 711; production pays over time, keep queues unpaused.",
+    "actual_receiver_reason": "Economy is healthy: 6 harvesters, 3 refineries, fix+dome complete, staged unlock active, power balanced. Keep both factories on 3tnk/v2rl and replenish infantry toward floors; raised 3tnk stock to 20 to rebuild the depleted main force. No reserve deadlock risk with 627 spendable and production paying over time. No harvester or base damage, so no wake.",
+    "prior_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    },
+    "accepted_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 20,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    }
+  },
+  {
+    "seed": 880313,
+    "arm": "periodic",
+    "request": "research-00038-logistics",
+    "sender_update": "research-00037-strategy",
+    "old": "Hold reserve 100, advanced tech, 6 harvesters/3 refineries. Finish powr, keep 2tnk/e1 production, add dome for radar/repair unlock, then covered third refinery and more 2tnk/arty.",
+    "new": "Hold 6 harvesters/3 refineries, reserve 100, advanced tech. Keep 2tnk/arty/e1/e3 replenishment flowing; finish arty in queue, then more 2tnk and arty. Add fourth refinery only if income supports it.",
+    "actual_receiver_reason": "Economy is strong (3021 spendable, 6/6 harvesters, 3 refineries, full power). fix+dome exist and the V9 unlock is active with a launch-capable force (4 tanks, 1 arty, 30 infantry), so I raise targets to 8 harvesters/4 refineries to fund sustained 2tnk/arty replenishment while the main assault continues. Reserve stays 100; stock floors unchanged. Wake only on harvester or base damage.",
+    "prior_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    },
+    "accepted_effective": {
+      "harvester_target": 8,
+      "refinery_target": 4,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    }
+  },
+  {
+    "seed": 880320,
+    "arm": "periodic",
+    "request": "research-00038-logistics",
+    "sender_update": "research-00037-strategy",
+    "old": "Finish fix (32%), then dome to unlock staged economy. Keep e1/e3 replenishment, add 2tnk/arty at factory, then covered third refinery and defenses toward four. Income is strong: 7 harvesters, 3 refineries, 3018 ore.",
+    "new": "Economy is strong: 7 harvesters, 3 refineries, 3553 spendable, fix and dome already built. Keep replenishment floors (e1:18, e3:12, 2tnk:18, arty:5) and continue 2tnk/arty production at the factory; add a fourth gun/pbox coverage and keep reserve at 100.",
+    "actual_receiver_reason": "Economy healthy: 7 harvesters, 3 refineries, 3603 spendable, fix+dome online so campaign economy unlocked. Keep replenishment floors and continue arty production; main-assault is ACTIVE with 34 combat units and scout-1 recon is live. No base damage or harvester loss, so no wake needed; retain stable tasks and let the assault skill press the eastern contact.",
+    "prior_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    },
+    "accepted_effective": {
+      "harvester_target": 7,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    }
+  },
+  {
+    "seed": 880322,
+    "arm": "periodic",
+    "request": "research-00044-logistics",
+    "sender_update": "research-00043-strategy",
+    "old": "Economy is at 6 harvesters/3 refineries with 830 ore. Finish dome, keep 2tnk/e3 production, then add fix and push toward 8 harvesters/4 refineries and heavier armor (2tnk/3tnk/arty) once the launch force exists.",
+    "new": "Economy is at 6 harvesters/3 refineries with fix and dome built; keep 2tnk/arty/e1/e3 replenishment flowing, finish the in-progress 2tnk, then push toward 7-8 harvesters and a 4th refinery as the launch force exists.",
+    "actual_receiver_reason": "Economy healthy: 6 harvesters, 3 refineries, 1553 spendable, no visible enemies. Fix and dome exist and army (3x2tnk, 2x1tnk, 2 arty, 30 infantry) is near launch composition, so requesting staged unlock to 7 harvesters/4 refineries. Python program keeps campaign floors, unlocks expansion only after fix+dome plus a V52 launch force, and wakes on harvester loss or base damage.",
+    "prior_effective": {
+      "harvester_target": 6,
+      "refinery_target": 3,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    },
+    "accepted_effective": {
+      "harvester_target": 7,
+      "refinery_target": 4,
+      "reserve": 100,
+      "unit_targets": {
+        "e1": 18,
+        "e3": 12,
+        "1tnk": 2,
+        "2tnk": 18,
+        "3tnk": 18,
+        "arty": 5,
+        "v2rl": 5,
+        "ftrk": 2
+      },
+      "tech_level": "advanced"
+    }
+  }
+]

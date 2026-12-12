@@ -1,0 +1,1697 @@
+[
+  {
+    "seed": 880301,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "old": {
+        "receipt": "07589be03e7bd28ac9a88db1c03c824e",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589be963c2e43d639af743b6270147",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589bf033a8cfe0171a7eb0c56d583a",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880302,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "new": {
+        "receipt": "07589be0c091ae67b65a9ba290b774be",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589be74a6ca0d60b35c6f0f3ca1bd6",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589bf315d63e47310f29c79f075088",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880303,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "new": {
+        "receipt": "07589bf74ece4bc9f18b1cfa545a743c",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c0880006d162aa7d1baba454f06",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c109645ae12c320bfdd88688aeb",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880304,
+    "arm": "periodic",
+    "unlocked": true,
+    "outcomes": {
+      "repeat": {
+        "receipt": "07589bfad9bc4a3b2de50ce6d50d6521",
+        "error": null,
+        "proposal": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c03d66282afd5962dd2ccdc1887",
+        "error": null,
+        "proposal": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 20,
+            "e3": 14,
+            "1tnk": 2,
+            "2tnk": 20,
+            "3tnk": 18,
+            "arty": 6,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 20,
+            "e3": 14,
+            "1tnk": 2,
+            "2tnk": 20,
+            "3tnk": 18,
+            "arty": 6,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c099a58acbe7f4b14adc31f1c6d",
+        "error": null,
+        "proposal": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 0,
+          "unit_targets": {
+            "e1": 24,
+            "e3": 16,
+            "1tnk": 2,
+            "2tnk": 24,
+            "3tnk": 18,
+            "arty": 6,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 0,
+          "unit_targets": {
+            "e1": 24,
+            "e3": 16,
+            "1tnk": 2,
+            "2tnk": 24,
+            "3tnk": 18,
+            "arty": 6,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {
+          "harvester_target": {
+            "before": 8,
+            "after": 7,
+            "delta": -1
+          },
+          "reserve": {
+            "before": 0,
+            "after": 100,
+            "delta": 100
+          },
+          "unit_targets.e1": {
+            "before": 24,
+            "after": 20,
+            "delta": -4
+          },
+          "unit_targets.e3": {
+            "before": 16,
+            "after": 14,
+            "delta": -2
+          },
+          "unit_targets.2tnk": {
+            "before": 24,
+            "after": 20,
+            "delta": -4
+          }
+        },
+        "repeat": {
+          "harvester_target": {
+            "before": 8,
+            "after": 7,
+            "delta": -1
+          },
+          "reserve": {
+            "before": 0,
+            "after": 100,
+            "delta": 100
+          },
+          "unit_targets.e1": {
+            "before": 24,
+            "after": 18,
+            "delta": -6
+          },
+          "unit_targets.e3": {
+            "before": 16,
+            "after": 12,
+            "delta": -4
+          },
+          "unit_targets.2tnk": {
+            "before": 24,
+            "after": 18,
+            "delta": -6
+          },
+          "unit_targets.arty": {
+            "before": 6,
+            "after": 5,
+            "delta": -1
+          }
+        }
+      },
+      "effective": {
+        "new": {
+          "harvester_target": {
+            "before": 8,
+            "after": 7,
+            "delta": -1
+          },
+          "reserve": {
+            "before": 0,
+            "after": 100,
+            "delta": 100
+          },
+          "unit_targets.e1": {
+            "before": 24,
+            "after": 20,
+            "delta": -4
+          },
+          "unit_targets.e3": {
+            "before": 16,
+            "after": 14,
+            "delta": -2
+          },
+          "unit_targets.2tnk": {
+            "before": 24,
+            "after": 20,
+            "delta": -4
+          }
+        },
+        "repeat": {
+          "harvester_target": {
+            "before": 8,
+            "after": 7,
+            "delta": -1
+          },
+          "reserve": {
+            "before": 0,
+            "after": 100,
+            "delta": 100
+          },
+          "unit_targets.e1": {
+            "before": 24,
+            "after": 18,
+            "delta": -6
+          },
+          "unit_targets.e3": {
+            "before": 16,
+            "after": 12,
+            "delta": -4
+          },
+          "unit_targets.2tnk": {
+            "before": 24,
+            "after": 18,
+            "delta": -6
+          },
+          "unit_targets.arty": {
+            "before": 6,
+            "after": 5,
+            "delta": -1
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 880305,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "new": {
+        "receipt": "07589c133bef735336aa1ab77d39b344",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c190714dd12e1c836871517165e",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c1f7a2ce666fe00f7086ccaf70d",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880306,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "old": {
+        "receipt": "07589c17d63e243ab529bca50d6d00d4",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c25000dcd201939d5dd5c86e595",
+        "error": null,
+        "proposal": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c2f75fb60dfe27d34106490d90e",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {
+          "harvester_target": {
+            "before": 6,
+            "after": 8,
+            "delta": 2
+          },
+          "refinery_target": {
+            "before": 3,
+            "after": 4,
+            "delta": 1
+          }
+        }
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880307,
+    "arm": "periodic",
+    "unlocked": true,
+    "outcomes": {
+      "old": {
+        "receipt": "07589c27c088b27cccb10040383983cb",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c47dfc991fb22a4797694ff3023",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c596817c1bc21eb730326c1c89c",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880308,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "new": {
+        "receipt": "07589c35c57accdaddf09efee5afa57f",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c3fc35a7ce9764b1a2d06d1b3cb",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c470e433cefbf94764d57e36a29",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880309,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "repeat": {
+        "receipt": "07589c4f99726829c9cea3ec96f7fac6",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c584b49a38e74b7bf4617d6dc2b",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c5eb20984051bb9f119f5e54a74",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880310,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "repeat": {
+        "receipt": "07589c67d31594ba8eae518fa793722f",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c6dee0bb66a5d1f0f5d5227255c",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c7783831d3d0c489e8afc978c62",
+        "error": null,
+        "proposal": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {
+          "harvester_target": {
+            "before": 6,
+            "after": 7,
+            "delta": 1
+          },
+          "refinery_target": {
+            "before": 3,
+            "after": 4,
+            "delta": 1
+          }
+        },
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  },
+  {
+    "seed": 880311,
+    "arm": "periodic",
+    "unlocked": false,
+    "outcomes": {
+      "repeat": {
+        "receipt": "07589c7101272a99cf2095c7bc146e2b",
+        "error": null,
+        "proposal": {
+          "harvester_target": 8,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c7aa4625a5f4324138449fe1994",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "old": {
+        "receipt": "07589c9acd3f4c9d7dbb0c67a20303d5",
+        "error": null,
+        "proposal": {
+          "harvester_target": 7,
+          "refinery_target": 4,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 18,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 8,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 18,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 8,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {
+          "harvester_target": {
+            "before": 7,
+            "after": 6,
+            "delta": -1
+          },
+          "refinery_target": {
+            "before": 4,
+            "after": 3,
+            "delta": -1
+          },
+          "unit_targets.e3": {
+            "before": 18,
+            "after": 12,
+            "delta": -6
+          },
+          "unit_targets.v2rl": {
+            "before": 8,
+            "after": 5,
+            "delta": -3
+          }
+        },
+        "repeat": {
+          "harvester_target": {
+            "before": 7,
+            "after": 8,
+            "delta": 1
+          },
+          "unit_targets.e3": {
+            "before": 18,
+            "after": 12,
+            "delta": -6
+          },
+          "unit_targets.v2rl": {
+            "before": 8,
+            "after": 5,
+            "delta": -3
+          }
+        }
+      },
+      "effective": {
+        "new": {
+          "unit_targets.e3": {
+            "before": 18,
+            "after": 12,
+            "delta": -6
+          },
+          "unit_targets.v2rl": {
+            "before": 8,
+            "after": 5,
+            "delta": -3
+          }
+        },
+        "repeat": {
+          "unit_targets.e3": {
+            "before": 18,
+            "after": 12,
+            "delta": -6
+          },
+          "unit_targets.v2rl": {
+            "before": 8,
+            "after": 5,
+            "delta": -3
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 880312,
+    "arm": "program",
+    "unlocked": false,
+    "outcomes": {
+      "old": {
+        "receipt": "07589c7e488cedad74763a9c447ac4a7",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "repeat": {
+        "receipt": "07589c87a3ab0921f429e624e2046971",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      },
+      "new": {
+        "receipt": "07589c9353132b6b9dfce7bd3d79893d",
+        "error": null,
+        "proposal": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        },
+        "effective": {
+          "harvester_target": 6,
+          "refinery_target": 3,
+          "reserve": 100,
+          "unit_targets": {
+            "e1": 18,
+            "e3": 12,
+            "1tnk": 2,
+            "2tnk": 18,
+            "3tnk": 18,
+            "arty": 5,
+            "v2rl": 5,
+            "ftrk": 2
+          },
+          "tech_level": "advanced"
+        }
+      }
+    },
+    "differences": {
+      "proposal": {
+        "new": {},
+        "repeat": {}
+      },
+      "effective": {
+        "new": {},
+        "repeat": {}
+      }
+    }
+  }
+]

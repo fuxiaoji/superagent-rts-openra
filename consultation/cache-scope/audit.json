@@ -1,0 +1,13 @@
+{
+  "verified": {
+    "sessions": 64,
+    "goals": 256,
+    "observations": 12160,
+    "calls": 124
+  },
+  "cross_role_only_hits": 12,
+  "cross_role_final_goals": 6,
+  "later_final_goals_after_budget_release": 1,
+  "direct_repeated_queries_avoided": 1,
+  "final_goals_completed_only_under_team_after_reuse": 5
+}

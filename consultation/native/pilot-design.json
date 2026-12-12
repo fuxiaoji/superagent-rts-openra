@@ -1,0 +1,86 @@
+{
+  "design": "Native original two-courier civilian map. The first eligible test templates in two frozen families, counted irrespective of results. Budget two, one worker, identical archived typed answers and delays per request. Simulated estimator uses publicly forecast event probability, independent of realized revision.",
+  "fit": [
+    [
+      1,
+      1.0
+    ]
+  ],
+  "cases": [
+    {
+      "seed": 81100,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "amber_circle",
+        "B": "amber_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee263a76b8dc5b07b43898e046d5",
+          "bank_seed": 892115,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.7660000000000764,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-232279ed6254ddc95b8390758fecfac1",
+          "bank_seed": 892124,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.8279999999999745,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81116,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "azure_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-4b697797f0a550b716cbc49bd21a7fe9",
+          "bank_seed": 892115,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.0779999999999745,
+          "service": 1
+        }
+      }
+    }
+  ],
+  "arms": [
+    "reserve",
+    "rollout"
+  ],
+  "discretization": "4 s per slot at 25 native ticks/s. Raw archived delays are rounded up to service slots. The controller charges measured decision wall time by delaying dispatch to a later native observation tick.",
+  "primary": "Native final continuous dwell completions, paired by template, rollout minus budget reservation. Both use same memo and validity. Prospective test distinct from engineering pilot.",
+  "note": "This is a replay of real unambiguous provider responses into continuing native actors. It conditions on valid correct interpretations."
+}

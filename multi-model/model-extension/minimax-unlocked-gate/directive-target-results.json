@@ -1,0 +1,160 @@
+{
+  "suite": "minimax-unlocked-gate",
+  "acquired_cases": 48,
+  "by_arm": {
+    "StrictWait": {
+      "acquired_cases": 24,
+      "rejected": 43,
+      "fresh_observed": 38,
+      "accepted": 27,
+      "changed_current_returns": 4,
+      "changed_named_fields": 3,
+      "away_from_exact_target": 3
+    },
+    "StrictRefresh": {
+      "acquired_cases": 24,
+      "rejected": 41,
+      "fresh_observed": 41,
+      "accepted": 38,
+      "changed_current_returns": 4,
+      "changed_named_fields": 5,
+      "away_from_exact_target": 5
+    }
+  },
+  "details": [
+    {
+      "game": "938402-StrictRefresh",
+      "id": "research-00029-logistics",
+      "receipt": "0758b5a3d834e7cf8f819daa48259e49",
+      "fields": {
+        "harvester": {
+          "before": 7,
+          "after": 8,
+          "explicit": {
+            "target": 7,
+            "clause": "Maintain the effective campaign economy of 7 harvesters, 4 refineries, reserve 100, and advanced technology"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain the effective campaign economy of 7 harvesters, 4 refineries, reserve 100, and advanced technology. Preserve the requested replenishment floors and mixed force, with priority on the required 2tnk, 3tnk, artillery, and infantry stocks while keeping income covered."
+    },
+    {
+      "game": "938403-StrictWait",
+      "id": "research-00011-logistics",
+      "receipt": "0758b72a0c11dabcae2fb940bb512e49",
+      "fields": {
+        "harvester": {
+          "before": 7,
+          "after": 8,
+          "explicit": {
+            "target": 7,
+            "clause": "Maintain the unlocked advanced campaign economy with 7 harvesters, 4 refineries, and reserve 100"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain the unlocked advanced campaign economy with 7 harvesters, 4 refineries, and reserve 100. Sustain stock floors, prioritize missing 2tnk and arty, and rebuild damaged defenses while preserving infantry screens."
+    },
+    {
+      "game": "938411-StrictWait",
+      "id": "research-00010-logistics",
+      "receipt": "07596e4e464a6981eb8f34eccb8b5ff3",
+      "fields": {
+        "harvester": {
+          "before": 7,
+          "after": 8,
+          "explicit": {
+            "target": 7,
+            "clause": "Maintain 7 harvesters, 4 refineries, 100 reserve, and advanced tech"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain 7 harvesters, 4 refineries, 100 reserve, and advanced tech. Use the ample 9436 balance to replenish campaign stock floors, especially 2tnk, artillery, 1tnk, and anti-armor, while protecting the income base and repairing the damaged power plant."
+    },
+    {
+      "game": "938411-StrictRefresh",
+      "id": "research-00007-logistics",
+      "receipt": "07596eb4c33f6c97a6004fb4e4cccb05",
+      "fields": {
+        "harvester": {
+          "before": 6,
+          "after": 7,
+          "explicit": {
+            "target": 6,
+            "clause": "Maintain the advanced 6-harvester, 3-refinery economy with 100 reserve and campaign stock floors"
+          },
+          "status": "away_from_exact_target"
+        },
+        "refinery": {
+          "before": 3,
+          "after": 4,
+          "explicit": {
+            "target": 3,
+            "clause": "Maintain the advanced 6-harvester, 3-refinery economy with 100 reserve and campaign stock floors"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain the advanced 6-harvester, 3-refinery economy with 100 reserve and campaign stock floors; prioritize another artillery and 18 medium tanks so the main force can launch with at least 6 tanks and 2 artillery."
+    },
+    {
+      "game": "938413-StrictRefresh",
+      "id": "research-00007-logistics",
+      "receipt": "0759705a497d95db72062f7ecaa08d63",
+      "fields": {
+        "harvester": {
+          "before": 6,
+          "after": 8,
+          "explicit": {
+            "target": 6,
+            "clause": "Maintain 6 harvesters, 3 refineries, reserve 100, and advanced tech"
+          },
+          "status": "away_from_exact_target"
+        },
+        "refinery": {
+          "before": 3,
+          "after": 4,
+          "explicit": {
+            "target": 3,
+            "clause": "Maintain 6 harvesters, 3 refineries, reserve 100, and advanced tech"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain 6 harvesters, 3 refineries, reserve 100, and advanced tech. Use the 10536 spendable balance to close campaign armor and artillery gaps, prioritizing 2tnk/3tnk and arty while retaining the required infantry, AA, and power coverage."
+    },
+    {
+      "game": "938422-StrictRefresh",
+      "id": "research-00008-logistics",
+      "receipt": "0759ba795929a11ae0388fd84ba4b54d",
+      "fields": {},
+      "directive": "Maintain 7 harvesters, 4 refineries, 100 reserve, advanced tech, and campaign stock floors; prioritize artillery and armor production while preserving income and base power."
+    },
+    {
+      "game": "938423-StrictWait",
+      "id": "research-00042-logistics",
+      "receipt": "0759bd4d7b044b13fca47ef1ea2ea789",
+      "fields": {},
+      "directive": "Maintain 8 harvesters, 4 refineries, reserve 100, advanced tech, and campaign stock floors e1 18/e3 12/1tnk 2/2tnk 20/3tnk 18/arty 6. Spend surplus on parallel infantry and armor production while preserving the damaged tank repair and refinery capacity."
+    },
+    {
+      "game": "938424-StrictWait",
+      "id": "research-00012-logistics",
+      "receipt": "0759f66fb6a739ca27c9cea5c3daf1ed",
+      "fields": {
+        "harvester": {
+          "before": 7,
+          "after": 8,
+          "explicit": {
+            "target": 7,
+            "clause": "Maintain advanced covered growth at 7 harvesters and 4 refineries with 100 reserve"
+          },
+          "status": "away_from_exact_target"
+        }
+      },
+      "directive": "Maintain advanced covered growth at 7 harvesters and 4 refineries with 100 reserve; sustain e1 18, e3 12, 1tnk 2, 2tnk 18, and arty 5 while funding factory production without reducing the campaign stock floors."
+    }
+  ]
+}

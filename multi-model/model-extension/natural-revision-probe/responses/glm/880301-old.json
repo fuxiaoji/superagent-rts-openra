@@ -1,0 +1,24 @@
+{
+  "seed": 880301,
+  "arm": "old",
+  "route": "glm",
+  "endpoint": "https://opencode.ai/inference/go/openai/v1/chat/completions",
+  "settings": {
+    "model": "glm-5.3-flash",
+    "max_tokens": 8192,
+    "temperature": 0,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "37dc76a457506f371d30f059a6ebc9fca56fc234cffb33801801f4ca5def1317",
+  "request_sha256": "8802b975c5a4237c0c7e899a1f26ee9c4395c202cf175717e8541b71f8b0c93d",
+  "started_utc": "2026-11-27T11:26:22.200506+00:00",
+  "error": "HTTP 400",
+  "provider_error_type": "MissingSessionID",
+  "provider_error_message": "Request is missing x-opencode-session and cannot be routed efficiently. Please see https://opencode.ai/v2/docs/console/go/#where-can-i-use-it",
+  "finished_utc": "2026-11-27T11:26:23.324681+00:00",
+  "elapsed_s": 1.125
+}

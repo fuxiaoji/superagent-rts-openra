@@ -1,0 +1,39 @@
+{
+  "seed": 880311,
+  "arm": "new",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00044-logistics",
+  "messages_sha256": "932bad4f8713082199b17f45813be586d8a8096794104a70cfeaf11e7cbd9fa1",
+  "request_sha256": "f21c22e86dc66f100a46099c90a978e3eb003f6887aab596d9f641ba15ddb14b",
+  "started_utc": "2026-11-27T11:28:57.651404+00:00",
+  "reply": {
+    "id": "07589c7aa4625a5f4324138449fe1994",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 12557,
+      "total_characters": 0,
+      "prompt_tokens": 11463,
+      "completion_tokens": 1094,
+      "completion_tokens_details": {
+        "reasoning_tokens": 461
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00044-logistics\",\"episode_id\":\"e6bba4b4ca07\",\"observation_tick\":15655,\"role\":\"logistics\",\"task_version\":15,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    econ = state.get(\\\"economy\\\", {})\\n    bal = econ.get(\\\"spendable_balance\\\", 0)\\n    m = state.get(\\\"metrics\\\", {})\\n    wake = False\\n    if econ.get(\\\"harvester_count\\\", 0) < 6:\\n        wake = True\\n    if bal < 300:\\n        wake = True\\n    if m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0:\\n        wake = True\\n    te = state.get(\\\"task_execution\\\", {})\\n    if isinstance(te, dict):\\n        for t in te.values():\\n            if t.get(\\\"stalled\\\") and t.get(\\\"blocked_readiness\\\") is None:\\n                wake = True\\n    return {\\\"plan\\\": plan, \\\"wake\\\": bool(wake)}\",\"valid_for_seconds\":120,\"reason\":\"Economy already at campaign floors: 6 harvesters, 3 refineries, advanced tech with own fix+dome present, 3498 spendable, no enemies visible and no harvester loss. Keep harvesters 6, refineries 3, reserve 100 and the required stock floors so the war factory and barracks can mass 3tnk/v2rl to reach the V52 launch mix (3 tanks/1 arty/16 inf present, 20 combat arrived). One barracks at 69% HP needs repair but is not blocking production; production queues (weap 86%, v2rl 60%, e1 35%) already have paid costs so no extra reserve. Program re-issues the same clamped plan and wakes only on harvester loss, base damage, low balance, or a stalled task.\"}"
+  },
+  "finished_utc": "2026-11-27T11:29:28.164627+00:00",
+  "elapsed_s": 30.516
+}

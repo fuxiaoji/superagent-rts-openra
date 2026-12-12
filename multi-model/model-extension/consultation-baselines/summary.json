@@ -1,0 +1,29 @@
+{
+  "stratified": {
+    "Coverage": 32,
+    "Feasible EDF": 24,
+    "Fanout": 24,
+    "EDF": 24,
+    "Maximum slack": 31,
+    "Feasible least slack": 26,
+    "Expected timely count": 32
+  },
+  "independent": {
+    "Coverage": 28,
+    "Feasible EDF": 28,
+    "Fanout": 27,
+    "EDF": 21,
+    "Maximum slack": 25,
+    "Feasible least slack": 27,
+    "Expected timely count": 29
+  },
+  "total": {
+    "Coverage": 60,
+    "Feasible EDF": 52,
+    "Fanout": 51,
+    "EDF": 45,
+    "Maximum slack": 56,
+    "Feasible least slack": 53,
+    "Expected timely count": 61
+  }
+}

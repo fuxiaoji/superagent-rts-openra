@@ -1,0 +1,39 @@
+{
+  "seed": 880305,
+  "arm": "repeat",
+  "route": "minimax",
+  "endpoint": "https://api.minimax.cn/v1/chat/completions",
+  "settings": {
+    "model": "MiniMax-M3.1-Flash",
+    "max_tokens": 8192,
+    "temperature": 1,
+    "response_format": {
+      "type": "json_object"
+    },
+    "reasoning_effort": "low"
+  },
+  "recipient_request_id": "research-00008-logistics",
+  "messages_sha256": "fc68394f6826041383c762fd046ec801261a364b3c908d410ea3559827ed3398",
+  "request_sha256": "6d377bfa2c0968a96b4fd1b7f6ef549860c1241d84129c3eb782926cb40e60de",
+  "started_utc": "2026-11-27T11:27:20.872973+00:00",
+  "reply": {
+    "id": "07589c190714dd12e1c836871517165e",
+    "model": "MiniMax-M3.1-Flash",
+    "usage": {
+      "total_tokens": 8071,
+      "total_characters": 0,
+      "prompt_tokens": 7223,
+      "completion_tokens": 848,
+      "completion_tokens_details": {
+        "reasoning_tokens": 175
+      },
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      }
+    },
+    "finish_reason": "stop",
+    "final_content": "{\"request_id\":\"research-00008-logistics\",\"episode_id\":\"11eec2eea0b0\",\"observation_tick\":2210,\"role\":\"logistics\",\"task_version\":3,\"plan\":{\"harvester_target\":6,\"refinery_target\":3,\"reserve\":100,\"unit_targets\":{\"e1\":18,\"e3\":12,\"1tnk\":2,\"2tnk\":18,\"3tnk\":18,\"arty\":5,\"v2rl\":5,\"ftrk\":2},\"tech_level\":\"advanced\"},\"python_program\":\"def decide(state):\\n    plan = state.get(\\\"economy_plan\\\", {}).copy()\\n    units = state.get(\\\"units\\\", []) or []\\n    blds = state.get(\\\"buildings\\\", []) or []\\n    harv = sum(1 for u in units if u.get(\\\"type\\\") == \\\"harv\\\")\\n    procs = sum(1 for b in blds if b.get(\\\"type\\\") == \\\"proc\\\")\\n    fix = any(b.get(\\\"type\\\") == \\\"fix\\\" for b in blds)\\n    dome = any(b.get(\\\"type\\\") == \\\"dome\\\" for b in blds)\\n    combat = sum(1 for u in units if u.get(\\\"can_attack\\\") and u.get(\\\"type\\\") not in (\\\"harv\\\", \\\"mcv\\\", \\\"husk\\\"))\\n    unlock = state.get(\\\"v9_campaign_unlock\\\", {}) or {}\\n    unlocked = bool(unlock.get(\\\"unlocked\\\"))\\n    plan[\\\"harvester_target\\\"] = 6\\n    plan[\\\"refinery_target\\\"] = 3\\n    plan[\\\"reserve\\\"] = 100\\n    plan[\\\"tech_level\\\"] = \\\"advanced\\\"\\n    plan[\\\"unit_targets\\\"] = {\\\"e1\\\": 18, \\\"e3\\\": 12, \\\"1tnk\\\": 2, \\\"2tnk\\\": 18, \\\"3tnk\\\": 18, \\\"arty\\\": 5, \\\"v2rl\\\": 5, \\\"ftrk\\\": 2}\\n    if unlocked and fix and dome and combat >= 20:\\n        plan[\\\"harvester_target\\\"] = 7\\n        plan[\\\"refinery_target\\\"] = 4\\n    m = state.get(\\\"metrics\\\", {}) or {}\\n    wake = m.get(\\\"harvester_loss\\\", 0) > 0 or m.get(\\\"base_hp_drop\\\", 0) > 0 or harv < 2\\n    return {\\\"plan\\\": plan, \\\"wake\\\": wake}\",\"valid_for_seconds\":120,\"reason\":\"Allied base is healthy but income is immature: one harvester, one refinery, and only six rifles are present. Keep the required campaign floors, reserve 100, and continue covered growth toward 6 harvesters and 3 refineries while the factory and advanced infrastructure are developed. The script preserves the full stock plan, wakes logistics after losses or critically low harvester coverage, and requests 7 harvesters/4 refineries only after the permanent campaign unlock.\"}"
+  },
+  "finished_utc": "2026-11-27T11:27:26.707910+00:00",
+  "elapsed_s": 5.844
+}

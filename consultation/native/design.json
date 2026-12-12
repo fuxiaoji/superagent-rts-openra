@@ -1,0 +1,1179 @@
+{
+  "design": "Native original two-courier civilian map. The first eligible test templates in two frozen families, counted irrespective of results. Budget two, one worker, identical archived typed answers and delays per request. Simulated estimator uses publicly forecast event probability, independent of realized revision.",
+  "fit": [
+    [
+      1,
+      1.0
+    ]
+  ],
+  "cases": [
+    {
+      "seed": 81801,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-b2217dd6e9b36295508b687ea0cfbf8a",
+          "bank_seed": 892116,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.1089999999999236,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81802,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "amber_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-b0143abb",
+          "bank_seed": 892116,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.3130000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81805,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "amber_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81808,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-a255274b",
+          "bank_seed": 892115,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.4380000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81810,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "azure_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fc10086718ce8ea4b6297af5e70c0b6d",
+          "bank_seed": 892118,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 0.9220000000000255,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-f0054b60",
+          "bank_seed": 892123,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.3290000000001783,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81811,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "amber_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81812,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee247287293ebead834a8dc69222",
+          "bank_seed": 892114,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 2.0160000000000764,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        },
+        "2": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee289567f3a41e0f1f3c59366ef1",
+          "bank_seed": 892117,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 3.8600000000001273,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81815,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "amber_square",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2903cc74ec9c3e4604487c4f1d",
+          "bank_seed": 892118,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.9380000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81818,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee263a76b8dc5b07b43898e046d5",
+          "bank_seed": 892115,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.7660000000000764,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81820,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-232279ed6254ddc95b8390758fecfac1",
+          "bank_seed": 892124,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.8279999999999745,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81822,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_circle",
+        "B": "azure_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-c6039d7f0233f5252ba34a845166c6aa",
+          "bank_seed": 892119,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.6089999999999236,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-24a10f3a",
+          "bank_seed": 892119,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.4220000000000255,
+          "service": 1
+        },
+        "2": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-a255274b",
+          "bank_seed": 892115,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.4380000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81823,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3840deaacb2a601ad8719b364c141d89",
+          "bank_seed": 892122,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.0470000000000255,
+          "service": 1
+        },
+        "2": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2ebac46a66ee7ab5ee71d2e22e",
+          "bank_seed": 892121,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 3.907000000000153,
+          "service": 1
+        },
+        "3": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81826,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2396f6d7dd2ce18b8d8cb99eea",
+          "bank_seed": 892113,
+          "bank_role": "A",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 3.25,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-c0caa6caae3fc5370ac29a098c75848e",
+          "bank_seed": 892114,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.1410000000000764,
+          "service": 1
+        },
+        "2": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-a255274b",
+          "bank_seed": 892115,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.4380000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81833,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-a8aa6b8add94d312dae7ab80b4b1912d",
+          "bank_seed": 892117,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.8279999999999745,
+          "service": 1
+        },
+        "3": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81836,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_circle",
+        "B": "azure_square"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2ebac46a66ee7ab5ee71d2e22e",
+          "bank_seed": 892121,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 3.907000000000153,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3fbf426cba6f5396c4217c6d3e56dd9b",
+          "bank_seed": 892113,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 0.9690000000000509,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-c50d23a99410c6ed0d037ff4fbaaba42",
+          "bank_seed": 892123,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.0160000000000764,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81837,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fa2baf96",
+          "bank_seed": 892122,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.219000000000051,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        },
+        "2": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-b2217dd6e9b36295508b687ea0cfbf8a",
+          "bank_seed": 892116,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.1089999999999236,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81841,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-b0143abb",
+          "bank_seed": 892116,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.3130000000001019,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81842,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_circle",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2b43f2011b9baa43c2a6f30ec2",
+          "bank_seed": 892119,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 2.905999999999949,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee23df26d80fffcf6c6dc1e8ca03",
+          "bank_seed": 892113,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.280999999999949,
+          "service": 1
+        },
+        "2": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81845,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "amber_circle",
+        "B": "amber_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81846,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-5e38a978",
+          "bank_seed": 892117,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.5,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3840deaacb2a601ad8719b364c141d89",
+          "bank_seed": 892122,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.0470000000000255,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81848,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-208eabb9",
+          "bank_seed": 892114,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.4369999999998981,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81850,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "amber_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee30b04553e18d9228e9786f12e4",
+          "bank_seed": 892123,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 2.2029999999999745,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3fbf426cba6f5396c4217c6d3e56dd9b",
+          "bank_seed": 892113,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 0.9690000000000509,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fa2baf96",
+          "bank_seed": 892122,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.219000000000051,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81852,
+      "family": "cross-role",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "azure_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2b43f2011b9baa43c2a6f30ec2",
+          "bank_seed": 892119,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 2.905999999999949,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81854,
+      "family": "separate",
+      "order": [
+        "rollout",
+        "reserve"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee26f833c6ceebfa957a98641127",
+          "bank_seed": 892116,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 4.375,
+          "service": 2
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-6e98ca8846465794f9a7d8abb0b1b696",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.094000000000051,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fa2baf96",
+          "bank_seed": 892122,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.219000000000051,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81855,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "amber_square",
+        "B": "jade_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-71fbb909b1d56d81d10d66880fc39053",
+          "bank_seed": 892121,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.625,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81860,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-24a10f3a",
+          "bank_seed": 892119,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.4220000000000255,
+          "service": 1
+        },
+        "1": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c15f27af3e3d9194517990faa",
+          "bank_seed": 892120,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with a boundary whose points are equally far from its center.",
+          "label": "amber_circle",
+          "latency_s": 1.8119999999998981,
+          "service": 1
+        },
+        "3": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2907771b6914ea1614c825316a",
+          "bank_seed": 892118,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "azure_square",
+          "latency_s": 1.6089999999999236,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81862,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "amber_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-b2217dd6e9b36295508b687ea0cfbf8a",
+          "bank_seed": 892116,
+          "bank_role": "B",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.1089999999999236,
+          "service": 1
+        },
+        "2": {
+          "model": "minimax-m3.1-flash",
+          "provider_id": "0752ee2c277cc19f596c2168066c24f1",
+          "bank_seed": 892121,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.344000000000051,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81869,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3840deaacb2a601ad8719b364c141d89",
+          "bank_seed": 892122,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.0470000000000255,
+          "service": 1
+        },
+        "2": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fe9f7148",
+          "bank_seed": 892118,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.25,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81873,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_square",
+        "B": "jade_square"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-f0054b60",
+          "bank_seed": 892123,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.3290000000001783,
+          "service": 1
+        },
+        "2": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3fbf426cba6f5396c4217c6d3e56dd9b",
+          "bank_seed": 892113,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 0.9690000000000509,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81877,
+      "family": "separate",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "amber_square",
+        "B": "azure_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-fe9f7148",
+          "bank_seed": 892118,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.25,
+          "service": 1
+        },
+        "1": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-d320fed9",
+          "bank_seed": 892120,
+          "bank_role": "A",
+          "text": "Please visit the sign with the hue of the daytime heavens on a cloudless day, shaped with a boundary whose points are equally far from its center.",
+          "label": "azure_circle",
+          "latency_s": 1.5,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81879,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "jade_circle",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-3840deaacb2a601ad8719b364c141d89",
+          "bank_seed": 892122,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with a boundary whose points are equally far from its center.",
+          "label": "jade_circle",
+          "latency_s": 1.0470000000000255,
+          "service": 1
+        },
+        "3": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-232279ed6254ddc95b8390758fecfac1",
+          "bank_seed": 892124,
+          "bank_role": "B",
+          "text": "Please visit the sign with the shade named for the ornamental mineral used in carved pendants, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "jade_square",
+          "latency_s": 1.8279999999999745,
+          "service": 1
+        }
+      }
+    },
+    {
+      "seed": 81889,
+      "family": "cross-role",
+      "order": [
+        "reserve",
+        "rollout"
+      ],
+      "resident": {
+        "A": "azure_square",
+        "B": "jade_circle"
+      },
+      "replies": {
+        "0": {
+          "model": "glm-5.3-flash",
+          "provider_id": "chatcmpl-24a10f3a",
+          "bank_seed": 892119,
+          "bank_role": "A",
+          "text": "Please visit the sign with the shade named for ancient fossilized sap, shaped with four edges of the same length meeting at perpendicular angles.",
+          "label": "amber_square",
+          "latency_s": 1.4220000000000255,
+          "service": 1
+        }
+      }
+    }
+  ],
+  "success_threshold_per_100": 5,
+  "cpu_cap_s": 0.08,
+  "sample_size_reason": "Simulation with two roles gave 0/19 discordant paired count differences in the cross-role family and SD 0.441 visits in 29 separate templates. At 16 seeds per family the normal 95% half width in the latter is about 10.8 visits per 100 goals. This fixed native screen targets large effects, not equivalence around a 5-per-100 threshold.",
+  "arms": [
+    "reserve",
+    "rollout"
+  ],
+  "discretization": "4 s per slot at 25 native ticks/s. Commands use the raw archived duration and the observed native return tick, and are checked against the actual release and cutoff. The worker is reconsidered at the following four-second decision boundary. The controller charges measured decision wall time before dispatch.",
+  "primary": "Native final continuous dwell completions, paired by template, rollout minus budget reservation. Both use same memo and validity. Prospective test distinct from engineering pilot.",
+  "note": "This is a replay of real unambiguous provider responses into continuing native actors. It conditions on valid correct interpretations."
+}
